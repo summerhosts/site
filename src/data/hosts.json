@@ -1760,7 +1760,7 @@
       {
         "name": "11",
         "slug": "11",
-        "bannerUrl": "https://summerhosts.github.io/media/altare/11/welcome.webp",
+        "bannerUrl": "https://archive.org/download/summerhosts-attachments/5072f1acacc720d250de68306a28c7b203efeed33a5eb101680fa133a76ef25c.png",
         "info": {
           "Discord": {
             "value": "https://discord.gg/bMSKVN63w5",
@@ -4364,7 +4364,7 @@
   {
     "name": "NA1",
     "slug": "na1.host",
-    "bannerUrl": "https://summerhosts.github.io/media/na1/banner.webp",
+    "bannerUrl": "https://archive.org/download/summerhosts-attachments/e504f8b97bf66cf5ec11bb7b856b79b4cc716d912364a196743e8fb33000e1e4.png",
     "description": "Free host.",
     "info": {
       "Source code": {
