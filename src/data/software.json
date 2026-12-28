@@ -188,7 +188,9 @@
       "Heliactyl Next 16 (supported until 2027)",
       "Heliactyl Next 16.1 (Palo Alto)",
       "Heliactyl Next 16.3.1 (New Palo Alto) [Altare 10]",
-      "Heliactyl Next 17 (Sierra Vista) (rewrite) [Altare 11]"
+      "Heliactyl Next 17 (Sierra Vista) (rewrite) [Altare 11]",
+      "Heliactyl Next 18 [Altare 12]",
+      "Heliactyl Next 22 (Buena Vista) [Altare 15]"
     ],
     "links": {
       "Websites (down/taken)": {
@@ -408,7 +410,9 @@
     "slug": "skyport",
     "description": "Skyport (formerly Tazor) is an alternative to Pterodactyl Panel made by Matthew James in JavaScript.",
     "versions": [
-      "Skyport 1 (Anima Vestra)"
+      "Skyport 1 (Anima Vestra)",
+      "Skyport 2",
+      "Altport [Altare 11]"
     ],
     "links": {
       "Documentation": {
