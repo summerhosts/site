@@ -3,7 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import LinksList from "../../components/LinksList.astro";
 import EventsList from "../../components/event/EventsList.astro";
 import type { Company } from "../../types/companies";
-import { applyReferences } from "../../utils/references";
+import { formatEventText } from "../../utils/formatEvent";
 import rCompanies from "../../data/companies.json";
 
 export function getStaticPaths() {
@@ -22,7 +22,7 @@ const { company } = Astro.props;
 const { name, bannerUrl, shortDescription, description, info, events, references } =
   company;
 const linkedDescription = description
-  ? applyReferences(description, references)
+  ? formatEventText(description, references)
   : undefined;
 ---
 

@@ -5,6 +5,7 @@
     "shortDescription": "One of matt's exes who does hosting and anarchy stuff.",
     "attributes": [
       "Ether's ex-girlfriend",
+      "Comes from the anarchy community",
       "Owner of d2s9.org"
     ],
     "socials": {
@@ -60,5 +61,418 @@
         }
       }
     }
+  },
+  {
+    "name": "Chelsea",
+    "slug": "chelsea",
+    "shortDescription": "Ether's ex-girlfriend.",
+    "attributes": [
+      "Born in 2007 in Germany",
+      "Ether's ex-girlfriend"
+    ],
+    "socials": {
+      "discord": [
+        {
+          "id": "601741150705025035",
+          "usernames": [
+            "rtle (suspended)"
+          ],
+          "displayNames": [
+            "C"
+          ]
+        },
+        {
+          "id": "86647683015528448",
+          "usernames": [
+            "herzstich"
+          ],
+          "displayNames": []
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ciph",
+    "slug": "ciph",
+    "shortDescription": "A dude who wanted to buy xeh.sh.",
+    "attributes": [
+      "Owner of Nexio Cloud",
+      "Owns Valex Cloud LLC"
+    ],
+    "socials": {
+      "discord": [
+        {
+          "id": "875373207895572530",
+          "usernames": [
+            "valex.cloud"
+          ],
+          "displayNames": [
+            "Ciph",
+            "as.valex",
+            "valex.cloud"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Landon West",
+    "slug": "landon-west",
+    "shortDescription": "A dude who got scammed out of $120.",
+    "attributes": [
+      "AKA cooldragon12346",
+      "Allegedly scammed out of $120 by Ether"
+    ],
+    "events": {
+      "1739558368681": {
+        "title": "Media provided",
+        "value": "[Ether's message logs (video)](https://summerhosts.github.io/media/xeh/cooldragon12346's%20message%20logs.mp4)\n![Dashboard overview](https://summerhosts.github.io/media/xeh/Octant/xeh%205.1%20dashboard.png)\n![swastika XEH](https://summerhosts.github.io/media/xeh/swastika%20xeh.png)"
+      }
+    }
+  },
+  {
+    "name": "Sabrina Goom",
+    "slug": "sabrina-goom",
+    "shortDescription": "a real person",
+    "attributes": [
+      "Her name is not actually Sabrina Goom",
+      "From Salisbury",
+      "Owner of Octant",
+      "Founder and ex-CEO of Sylant",
+      "Founder and ex-CEO of Momanic",
+      "Founder of Ryth"
+    ],
+    "socials": {
+      "discord": [
+        {
+          "id": "1083790513112612906",
+          "usernames": [
+            "sabrinagoom"
+          ],
+          "displayNames": [
+            "Sabrina Goom"
+          ]
+        },
+        {
+          "id": "784513403137818664",
+          "usernames": [
+            "sabova"
+          ],
+          "displayNames": [
+            "sabova"
+          ]
+        }
+      ],
+      "github": "https://github.com/sabrinagoom/",
+      "x": "https://x.com/sabrinagoom",
+      "webpages": {
+        "Portfolio": {
+          "value": "https://sabrinagoom.com",
+          "link": true
+        },
+        "Sylant": {
+          "value": "https://sylant.net",
+          "link": true
+        },
+        "Momanic": {
+          "value": "https://momanic.com",
+          "link": true
+        },
+        "Ryth": {
+          "value": "https://ryth.sh",
+          "link": true
+        }
+      }
+    },
+    "events": {
+      "1714241527755": {
+        "title": "rm -rf'd Halex 15 dashboard",
+        "value": "rm -rf'd the Halex 15 dashboard and got banned for it.\n![rm rf result](https://summerhosts.github.io/media/halex/15/sabrina_rm.png)\n![rm rf consequence](https://summerhosts.github.io/media/halex/15/sabrina_ban.png)"
+      }
+    }
+  },
+  {
+    "name": "Matthew James",
+    "slug": "matthew-james",
+    "shortDescription": "Someone who makes \"free\" hosts.",
+    "attributes": [
+      "Owner of the majority of the hosts mentioned here",
+      "Lives in Nottingham, UK",
+      "Born in ~2009",
+      "Had a place in Nottingham (presumably his mom's place) where some nodes for XEH were located (they got bricked by a data breach, then revived for Altare 1)",
+      "Travels by train regularly",
+      "Owns SRYDEN and ZTL",
+      "Previous owner of Octant",
+      "Developer of Skyport, Argon, Heliactyl, Palladium, Radar, Watchtower, Cryogenic and Terra",
+      "Other names: atqr1 (telegram), halex (npm), badsk, mark brown, atqr, am5z, ampere, ararat, King Tino, eth, Matt James Garcia Iwayan Taglinao the Third, Etherealized, Inter, plex, layerxbt, layer"
+    ],
+    "socials": {
+      "discord": [
+        {
+          "id": "1199789031320465448",
+          "usernames": [
+            "twochamberedcokehead"
+          ],
+          "displayNames": [
+            "eth²"
+          ]
+        },
+        {
+          "id": "287810414094450699",
+          "usernames": [
+            "ethzr",
+            "etherxr"
+          ],
+          "displayNames": [
+            "eth",
+            "eth0",
+            "Ether",
+            "matt"
+          ]
+        },
+        {
+          "id": "1041840149115453450",
+          "usernames": [
+            "1tqr",
+            "qqq471o847"
+          ],
+          "displayNames": [
+            "atqr",
+            "ampere",
+            "1tqr",
+            "ethqzr",
+            "Cenotaph"
+          ]
+        },
+        {
+          "id": "863873771592220742",
+          "usernames": [
+            "atqr"
+          ],
+          "displayNames": [
+            "Atqr",
+            "Dr. Kai-Fu Lee"
+          ]
+        },
+        {
+          "id": "1191169023346483300",
+          "usernames": [
+            "mattj20"
+          ],
+          "displayNames": [
+            "mattj",
+            "Dr. Kai-Fu Lee",
+            "Dr. Lu-Fee"
+          ]
+        },
+        {
+          "id": "1049816501567373383",
+          "usernames": [
+            "araratxt",
+            "arsxnxc",
+            "ethxzr",
+            "ethpr",
+            "mattjzmes"
+          ],
+          "displayNames": [
+            "ararat",
+            "Arsenic",
+            "Ether²",
+            "Ether",
+            "matt james"
+          ]
+        },
+        {
+          "id": "1173194704003805248",
+          "usernames": [
+            "2tqr"
+          ],
+          "displayNames": [
+            "KingTino"
+          ]
+        },
+        {
+          "id": "1024300865949024387",
+          "usernames": [
+            "layerxbt",
+            "altaregg",
+            "kni47"
+          ],
+          "displayNames": [
+            "Layer",
+            "Erlich Bachman",
+            "KineticNibbler47"
+          ]
+        },
+        {
+          "id": "1200117964825956383",
+          "usernames": [
+            "sryden.tenon"
+          ],
+          "displayNames": [
+            "Tenon 4"
+          ]
+        },
+        {
+          "id": "899707217626947624",
+          "usernames": [
+            "hateniggers193"
+          ],
+          "displayNames": [
+            "Inter"
+          ]
+        },
+        {
+          "id": "1439996314749239316",
+          "usernames": [
+            "ethzr"
+          ],
+          "displayNames": [
+            "Ether"
+          ]
+        }
+      ],
+      "github": "https://github.com/ethzr",
+      "youtube": "https://www.youtube.com/@etherxr/",
+      "instagram": "https://instagram.com/mzttjames",
+      "x": "https://x.com/ethqzr",
+      "webpages": {
+        "GitHub accounts": {
+          "value": [
+            {
+              "name": "ethzr (main)",
+              "value": "https://github.com/ethzr"
+            },
+            {
+              "name": "amperext (alt)",
+              "value": "https://github.com/amperext"
+            },
+            {
+              "name": "markb143 (probably alt)",
+              "value": "https://github.com/markb143"
+            }
+          ],
+          "link": true
+        },
+        "npm": {
+          "value": "https://npmjs.com/~halex",
+          "link": true
+        },
+        "Portfolio": {
+          "value": [
+            {
+              "name": "ether.pizza",
+              "value": "https://www.ether.pizza/"
+            },
+            {
+              "name": "ether.z1.software",
+              "value": "https://ether.z1.software/"
+            }
+          ],
+          "link": true
+        },
+        "Blog": {
+          "value": [
+            {
+              "name": "ether.ztl.sh",
+              "value": "https://ether.ztl.sh/"
+            },
+            {
+              "name": "atqr.pages.dev",
+              "value": "https://atqr.pages.dev/"
+            },
+            {
+              "name": "27-02-2025",
+              "value": "https://atqr.pages.dev/27-02-2025"
+            },
+            {
+              "name": "statement",
+              "value": "https://atqr.pages.dev/statement"
+            }
+          ],
+          "link": true
+        },
+        "ASCII portrait": {
+          "value": "https://z1.software/",
+          "link": true
+        },
+        "ghost.io site": {
+          "value": "https://ether-1.ghost.io/",
+          "link": true
+        },
+        "hPanel": {
+          "value": "https://github.com/h-panel",
+          "link": true
+        },
+        "Heliactyl Archive": {
+          "value": "https://github.com/Heliactyl-Archive",
+          "link": true
+        },
+        "Steam profile": {
+          "value": "https://steamcommunity.com/profiles/76561198866779039",
+          "link": true
+        },
+        "Spotify": {
+          "value": "https://open.spotify.com/user/31sbkqawzhhui2cnkkh6spfdfl4e",
+          "link": true
+        },
+        "badsk on Urban Dictionary": {
+          "value": "https://www.urbandictionary.com/define.php?term=Badsk",
+          "link": true
+        }
+      }
+    },
+    "events": {
+      "1739832451974": {
+        "title": "lowestoft (music album)",
+        "value": "\"and i probably wont ever release it because it's shit\" - Matthew James. Announced for May 31.\nSee more on [Octant](/hosts/octant.gg).\n![the matt james album cover](https://summerhosts.github.io/media/ether/music_album_cover.png)"
+      }
+    }
+  },
+  {
+    "name": "Melly",
+    "slug": "melly",
+    "shortDescription": "Ether's ex-girlfriend.",
+    "attributes": [
+      "Ether's ex-girlfriend"
+    ]
+  },
+  {
+    "name": "Oliver Nielsen",
+    "slug": "oliver-nielsen",
+    "shortDescription": "Ether's \"enemy\" ? ish ?",
+    "attributes": [
+      "Management at NorthVM",
+      "CEO of InstanceHost (offline/shut down)"
+    ],
+    "socials": {
+      "discord": [
+        {
+          "id": "924677272257036349",
+          "usernames": [
+            "oliverdotdotdot"
+          ],
+          "displayNames": [
+            "Oliver"
+          ]
+        }
+      ],
+      "webpages": {
+        "InstanceHost (offline)": {
+          "value": "https://instancehost.com/",
+          "link": true
+        }
+      }
+    }
+  },
+  {
+    "name": "Wesley Schokker",
+    "slug": "wesley-schokker",
+    "shortDescription": "A dude from the Netherlands who often worked with Ether.",
+    "attributes": [
+      "Owner of SyntexOrigins",
+      "Helped with Altare 10",
+      "From the Netherlands"
+    ]
   }
 ]

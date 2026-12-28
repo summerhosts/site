@@ -1,1 +1,249 @@
-[]
+[
+  {
+    "name": "Foundry",
+    "slug": "foundry",
+    "shortDescription": "Company that develops Heliactyl, Radar, Skyport and other software developed by ether.",
+    "description": "Company formed by Ether and some people from Altare and Sryzen's team to develop Heliactyl, Radar, Skyport and other open source software.",
+    "info": {
+      "Discord": {
+        "value": "https://discord.gg/uw5YD6PKRA",
+        "link": true
+      },
+      "GitHub": {
+        "value": "https://github.com/foundry-sh",
+        "link": true
+      }
+    },
+    "events": {
+      "1761141716343": {
+        "title": "Announcement",
+        "value": "Announced in the Sryzen Discord server:\n@everyone Things have been a little delayed recently as I have a job now and not as much time. Regardless, development is progressing\nTo help speed things up, we have formed Foundry, the company that will develop Heliactyl, Radar, Skyport and so on. It's made of me and Achul, and some people from Altare and Sryzen's core team, I will also see if Intol would like to help us over there\nI believe that at least for now, this will act as the company in between Sryzen and Altare and so that our software can be unified better\nIf you would like to have a look: https://discord.gg/SBzm6b89zF\nWhat we're also working on is Skyport 2, a completely rewritten version of Skyport/Argon that will truly be a competitor to Pterodactyl and it has a daemon built in Rust and lots of nice upcoming features"
+      }
+    }
+  },
+  {
+    "name": "Matthew James Foundation",
+    "slug": "mjf",
+    "shortDescription": "A non-profit foundation also known as MJF.",
+    "description": "A non-profit foundation owned by Matthew James for maintaining Heliactyl Next and a lot of OSS projects.",
+    "references": {
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Heliactyl Next": {
+        "pageURL": "/software/heliactyl"
+      }
+    }
+  },
+  {
+    "name": "Matthew James Industries",
+    "slug": "mji",
+    "shortDescription": "Company operated as MJI, owned by Matthew James.",
+    "description": "Matthew James Industries operated as MJI. It was a company owned by Matthew James.",
+    "info": {
+      "Website": {
+        "value": "https://matthewjamesindustries.dev",
+        "link": true
+      }
+    },
+    "references": {
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
+      }
+    }
+  },
+  {
+    "name": "Mantle Industries LLC",
+    "slug": "mantle",
+    "shortDescription": "Now dissolved. All projects were transferred to Metropolis.",
+    "description": "Now dissolved, all projects managed by this entity were transferred to Metropolis. Managed by Ether and Chelsea.",
+    "info": {
+      "AZCC": {
+        "value": "https://ecorp.azcc.gov/PublicBusinessSearch/PublicBusinessInfo?entityNumber=23831235",
+        "link": true
+      }
+    },
+    "references": {
+      "Metropolis": {
+        "pageURL": "/companies/metropolis"
+      },
+      "Ether": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Chelsea": {
+        "pageURL": "/people/chelsea"
+      }
+    }
+  },
+  {
+    "name": "Metropolis",
+    "slug": "metropolis",
+    "shortDescription": "Managed by Ether. Previously managed Sryzen, manages Mantle and ZTL.",
+    "description": "Managed by Ether. Previously managed Sryzen. Manages Mantle and ZTL.",
+    "info": {
+      "Website": {
+        "value": "https://metropolis.sv",
+        "link": true
+      }
+    },
+    "references": {
+      "Ether": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Sryzen": {
+        "pageURL": "/hosts/sryzen.cloud"
+      },
+      "Mantle": {
+        "pageURL": "/companies/mantle"
+      },
+      "ZTL": {
+        "pageURL": "/companies/ztl"
+      }
+    }
+  },
+  {
+    "name": "Octant",
+    "slug": "octant",
+    "shortDescription": "Previously known as the fourth reich, created by Ether, owned XEH.",
+    "description": "Previously known as the fourth reich, it was created by Ether and it owned XEH.\n![Fourth Reich](https://summerhosts.github.io/media/octant/fourth%20reich.png)",
+    "bannerUrl": "https://summerhosts.github.io/media/octant/fourth%20reich.png",
+    "references": {
+      "Ether": {
+        "pageURL": "/people/matthew-james"
+      },
+      "XEH": {
+        "pageURL": "/hosts/xeh.sh"
+      }
+    }
+  },
+  {
+    "name": "SRYDEN",
+    "slug": "sryden",
+    "shortDescription": "Cloud computing company operated by Ether from 2019 to 2024.",
+    "description": "SrydenCloud Limited operated as SRYDEN is a cloud computing company founded by Matthew James in 2019. The company operated from 2019 till 2024 and its successor is ZenCore Technologies. It is now shut down. Owned Halex, gridway (AKA VerseVM), Fractal, PlutoNodes, and PolarisNode, and developed Skyport, Heliactyl, and Radar.\n\nDisclaimer: Sryden offered VPS services, with concerns raised on Trustpilot about credibility, inexperienced management, alleged use of free tier VPS services, carding, SEPA abuse, crypto scams, and significant downtime linked to unpaid AWS trials. Users also reported service suspensions without refunds after abuse by other tenants.",
+    "info": {
+      "Websites": {
+        "value": [
+          {
+            "name": "sryden.com",
+            "value": "https://www.sryden.com/"
+          },
+          {
+            "name": "sryden.cloud",
+            "value": "https://sryden.cloud"
+          },
+          {
+            "name": "sryden.co.uk",
+            "value": "https://sryden.co.uk"
+          },
+          {
+            "name": "archive",
+            "value": "https://web.archive.org/web/*/sryden.com"
+          },
+          {
+            "name": "pages.dev",
+            "value": "https://sryden.pages.dev"
+          },
+          {
+            "name": "vercel",
+            "value": "https://sryden.vercel.app"
+          }
+        ],
+        "link": true
+      },
+      "YouTube": {
+        "value": [
+          {
+            "name": "@SRYDEN",
+            "value": "https://www.youtube.com/@SRYDEN"
+          },
+          {
+            "name": "@sryden.official",
+            "value": "https://youtube.com/@sryden.offical"
+          },
+          {
+            "name": "Halex.gg hidden video",
+            "value": "https://www.youtube.com/watch?v=Pyir_RsiaFw"
+          }
+        ],
+        "link": true
+      },
+      "GitHub": {
+        "value": [
+          {
+            "name": "sryden",
+            "value": "https://github.com/sryden"
+          },
+          {
+            "name": "sryden-organization",
+            "value": "https://github.com/sryden-organization"
+          }
+        ],
+        "link": true
+      },
+      "npm": {
+        "value": "https://npmjs.com/~sryden",
+        "link": true
+      },
+      "Trustpilot": {
+        "value": "https://trustpilot.com/review/sryden.com",
+        "link": true
+      }
+    },
+    "references": {
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Halex": {
+        "pageURL": "/hosts/halex.gg"
+      },
+      "gridway": {
+        "pageURL": "/hosts/gridway.io"
+      },
+      "PolarisNode": {
+        "pageURL": "/hosts/polarisnode.com"
+      },
+      "Skyport": {
+        "pageURL": "/software/skyport"
+      },
+      "Heliactyl": {
+        "pageURL": "/software/heliactyl"
+      },
+      "Radar": {
+        "pageURL": "/software/radar"
+      },
+      "ZenCore Technologies": {
+        "pageURL": "/companies/ztl"
+      }
+    }
+  },
+  {
+    "name": "ZenCore Technologies LLC",
+    "slug": "ztl",
+    "shortDescription": "AKA ZTL, a Metropolis company.",
+    "description": "Previously known as Matthew James Industries and zencore. Managed by Metropolis.",
+    "info": {
+      "Website": {
+        "value": [
+          {
+            "name": "ztl.sh",
+            "value": "https://www.ztl.sh/"
+          },
+          {
+            "name": "vercel",
+            "value": "https://ztl.vercel.app"
+          }
+        ],
+        "link": true
+      }
+    },
+    "references": {
+      "Matthew James Industries": {
+        "pageURL": "/companies/mji"
+      },
+      "Metropolis": {
+        "pageURL": "/companies/metropolis"
+      }
+    }
+  }
+]

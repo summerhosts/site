@@ -3,6 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import EventsList from "../../components/event/EventsList.astro";
 import HostInfo from "../../components/host/HostInfo.astro";
 import type { Host, Parent } from "../../types/hosts";
+import { formatEventText } from "../../utils/formatEvent";
 import rHosts from "../../data/hosts.json";
 
 export function getStaticPaths() {
@@ -31,8 +32,11 @@ interface Props {
 }
 
 const { host, parent } = Astro.props;
-const { name, info, events } = host;
+const { name, description, info, events, references } = host;
 const bannerUrl = host.bannerUrl ?? parent?.bannerUrl;
+const linkedDescription = description
+  ? formatEventText(description, references)
+  : undefined;
 
 const fullName = parent ? [parent.name, name].join(" ") : host.name;
 ---
@@ -46,8 +50,9 @@ const fullName = parent ? [parent.name, name].join(" ") : host.name;
     ) : null
   }
   <h1>{fullName}</h1>
+  {linkedDescription && <p><Fragment set:html={linkedDescription} /></p>}
   <HostInfo info={info} />
-  {events && Object.keys(events).length > 0 && <EventsList events={events} />}
+  {events && Object.keys(events).length > 0 && <EventsList events={events} references={references} />}
 </BaseLayout>
 
 <style>

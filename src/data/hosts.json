@@ -36,6 +36,373 @@
               }
             ],
             "link": true
+          },
+          "Status page": {
+            "value": "https://status.altare.pro",
+            "link": true
+          }
+        },
+        "events": {
+          "1741185500687": {
+            "value": "delayed",
+            "title": "Delayed by DHL"
+          },
+          "1741187135912": {
+            "value": "delayed is delayed"
+          },
+          "1741205988602": {
+            "value": "no release today apologies i'm having some personal issues right now"
+          },
+          "1741351864680": {
+            "value": "We are fine now\n\nRelease is on time and will happen within the next 3 days"
+          },
+          "1741363955491": {
+            "value": "A poll was started asking if altair should rebrand to altare make it easier to find domains or continue searching for altaire.\\* domains",
+            "title": "Rebrand"
+          },
+          "1741375356968": {
+            "value": "A dashboard screenshot was sent along with an ETA:\n\nTomorrow, who knows when\nCurrently 80% done\nWe are releasing features pretty fast right now\n![dashboard preview](https://summerhosts.github.io/media/altare/1/dashboard_preview.png)",
+            "title": "New dashboard"
+          },
+          "1741406692930": {
+            "value": "The launch nodes were announced\n\nAltare will launch with the following locations (fully confirmed):\n\n- London, GB\n- Nottingham, GB\n- Warsaw, PL\n- Marseille, FR\n- Mexico City, MX\n- Tokyo, JP\n\n4 of which are old XEH locations that are still online. Some London nodes are from old Octant\n\nAltare launched with the `console.altare.pro` URL\n\nAll services are available now, get started @ https://console.altare.pro\n\nMore software types will be available later. Meanwhile, if you would like to see our rewards, you may do so via #rewards\nThe Nottingham nodes are located in my house. If they get overloaded, I'll probably hear it pretty quickly. If you use these nodes, you at least don't need to worry about your data as it's... literally in my room and stored on brand new SSDs\n\nImage sent 2025-03-12 00:42 UTC in #updates\n![radar false flag](https://summerhosts.github.io/media/altare/1/radar_false_flag.png)",
+            "title": "Altare launch"
+          },
+          "1741414931486": {
+            "value": "The dashboard is rebooting",
+            "title": "Dashboard reboot"
+          },
+          "1741528733382": {
+            "value": "We released a new version of the Plugins manager, fixed panel/SFTP credentials, updated some layouts and updated the Overview page",
+            "title": "Small panel update"
+          },
+          "1741550648889": {
+            "value": "JS and Python coming soon. Radar is finally able to handle it without suspending the servers falsely\n![dashboard preview](https://summerhosts.github.io/media/altare/radar_false_flag.png)\n\n@here There is a severe shortage of capacity in Tokyo\n\nDue to this, the single node we have there (jp-tky-1) is extremely overloaded. We apologize for this, please use an alternative location when possible\n\nYou can see the usage of each node via https://status.altare.pro by looking at the bars below the name of each machine"
+          },
+          "1741801580076": {
+            "value": "`Lisa NightShade` made a profile picture for the Mari bot apparently\n![mari bot pfp](https://summerhosts.github.io/media/altare/1/mari_bot_pfp.jpg)",
+            "title": "Mari bot got a profile picture"
+          },
+          "1741818583971": {
+            "value": "**Service maintenance**\n\nAltare will be unavailable from 2025-03-12 23:59 UTC / 2025-03-12 23:59 UTC to 2025-03-13 03:59 UTC\n\nThe host will fully migrate from Pterodactyl to Argon and finish the move. All nodes are currently running Krypton already instead of Wings and will not require any downtime to migrate\n\npanel.altare.pro will no longer be available. You will be required to use the dashboard/console from now on, we will re implement schedules there and start introducing new features.\n\nInstall times will improve by up to 10x as we switch from the Pterodactyl egg system to Argon Units + Cargo and Radar will now have much deeper control into servers once we update all the nodes to Radar 10\n\nWe chose not to announce any of the progress on Argon to make it clear very quickly to our competitors that they're cooked",
+            "title": "Altare maintenance"
+          },
+          "1741825657216": {
+            "value": "All users are being migrated to Argon, please give us another 30 mins\nFinished\nTurning panel off"
+          },
+          "1741827045435": {
+            "value": "**Maintenance complete**\n\nWe have finished the migration from Pterodactyl to Argon, it has gone as planned with no issues. We also fixed a few bugs, moved edit resources & delete and added a few features\n\npanel.altare.pro is no longer available as we no longer use Pterodactyl, please use the console/dashboard\n![dashboard preview](https://summerhosts.github.io/media/altare/dashboard_preview_2.png)"
+          },
+          "1741875184994": {
+            "value": "Emergency maintenance on jp-tky-1"
+          },
+          "1741875636308": {
+            "value": "Maintenance is being performed on the webserver"
+          },
+          "1741960821934": {
+            "value": "Altare reached 1000 members",
+            "title": "1k members"
+          },
+          "1741967264742": {
+            "value": "We will be performing maintenance on the console & API to move it to a new machine\n\nThis will resolve all of the performance issues. It may go down for a short amount of time during the next hour\nThe migration will improve avg API response times from ~4.5 seconds to <20ms",
+            "title": "console & API moving to a new machine"
+          },
+          "1741968632010": {
+            "value": "Migration completed"
+          },
+          "1741975310787": {
+            "value": "Singapore and Chile nodes were added\n\n![nodes 1](https://summerhosts.github.io/media/altare/1/chile_singapore_availability.png)",
+            "title": "New nodes"
+          },
+          "1741984270017": {
+            "value": "Amsterdam and US nodes were added\n\n![nodes 2](https://summerhosts.github.io/media/altare/asmterdam_us_availability.png)"
+          },
+          "1742037775776": {
+            "value": "We’re investigating issues with the dashboard, please wait\n\nUnfortunately I was asleep, I’m still in bed so I need 10 mins to get up before I can have a look",
+            "title": "Dashboard things"
+          },
+          "1742046358673": {
+            "value": "Outage was caused by a memory leak in the dashboard, it has been fixed"
+          },
+          "1742053811271": {
+            "value": "Dashboard is being moved to a new machine"
+          },
+          "1742080821972": {
+            "value": "Apologies for the outage with the main website, it has been fixed\n\nTomorrow, we'll launch subdomains a few other nice features (:\nDeployment demand is currently high in Singapore and Tokyo, please use other locations when possible"
+          },
+          "1742082830635": {
+            "value": "kurol was hired for support"
+          },
+          "1742128466093": {
+            "value": "We expect to launch ~15TB of capacity in Singapore (roughly 30 nodes) and additional capacity elsewhere over the next few days. As compute is available now, resource prices will decrease to make better use of our hardware\n\nThe update to Altare is slightly delayed as we want to redesign how deployment works\nThe following store prices will go into effect as soon as capacity is deployed:\n\n200 coins per GB RAM\n50 coins per 5GB storage\n175 coins per 100% CPU\n175 coins per server slot\n\nAlongside this, AFK page and rewards rates will increase",
+            "title": "New bigass nodes"
+          },
+          "1742138936617": {
+            "value": "Alright, I have had enough of the ongoing Chinese invasion of Altare. I know a solid amount of you people here are Chinese and using our platform to run Nezha + Argo to bypass your country's firewall, I see everything that is happening\n\nI'm kindly asking you all to either leave the host or move to only US-MIA, NL-AMS and US-NYC. These nodes can support your traffic, they aren't blocked by any sites and will be perfect for your usage. Please stop hammering our other nodes with poor network connectivity with VPN traffic\n\nThank you\n\nI don't care that you are all trying to bypass Radar and obfuscate the code, I understand what the app does. We will disable Radar Nezha detection on those locations so you can all peacefully move over\nAltare understands the intentions behind such activities, we do not care, we simply ask that you move to a location that will not affect us",
+            "title": "Chinese invasion ?"
+          },
+          "1742305254002": {
+            "value": "Decreased store prices will officially go into effect later today\n\nCapacity is expected to go from 476GB -> 5.2TB temporarily, we'll expand this to closer to 12TB towards the end of March\n\nUsers are recommended to use our new nodes once available, we will announce each one here as they come online\nsg-sgp-3 has capacity for over 1200 servers (as it has 760GB RAM) and sg-sgp-4 can support 2800 servers (1.5TB RAM on machine)\nThis alongside several other new nodes will bring our capacity in line with demand, we expect to need to be able to support roughly ~24,000 online servers by the start of April",
+            "title": "Alot more capacity coming soon"
+          },
+          "1742385016897": {
+            "value": "All services are functional again\n\nYesterday we saw the largest DDoS attack I’ve ever seen in my time in hosting of over 6 years. Despite this, our protection and backend handled it very well. The outage over the last few hours was in fact caused by the dashboard being blocked from accessing the API because it thought it was malicious\n\nI have no clue what went down this morning, apparently there was a raid but luckily @Ceo (love you 🤍) and @Jaixr handled it\n\nThere have unfortunately been several coordinated attacks including the use of vulnerabilities in the last 48 hours against Altare. We immediately noticed this and pushed an update to the dashboard, we are currently watching things very closely at the moment",
+            "title": "Bigass ddos"
+          },
+          "1742403101933": {
+            "value": "**All done, as promised**\n\nWe have deployed over 2.2TB of RAM to our Singapore location and upgraded all of the core locations (Mexico City and Tokyo), deployed huge amounts of capacity in the US and introduced a new Frankfurt, DE location\n\nStore prices are **down ~70%**. You can buy a GB of RAM for only 225 coins now, other resource prices have been updated to reflect capacity as well\n\nAll new nodes:\n\n- sg-sgp-3 (770GB RAM ⚡)\n- sg-sgp-4 (1.5TB RAM ⚡)\n- de-fra-1\n- de-fra-2\n- mx-cmx-2\n- jp-tky-2\n- jp-tky-3\n- us-chi-1\n- us-dal-1 (500GB RAM ⚡)\n- br-sao-1",
+            "title": "Bigass added"
+          },
+          "1742470430649": {
+            "value": "I'm taking a break from running Altare for the next day or two due to my anxiety being pretty bad, currently a bit difficult to function\n\nThe next console update will come on the 22nd instead now",
+            "title": "Anxiety hits"
+          },
+          "1742528467579": {
+            "value": "Virtual machines and RDPs (desktop environments that u can connect to) are now available at Altare and are billed hourly with coins. Their resources come in _\"presets\"_ that cost different amounts of coins/hour and are separate from the resources that you can buy for the store.\n\nFull virtual machines and RDPs. Now available at Altare.\n\nBilled hourly with coins, full VM performance, support for Linux, macOS and Windows, 10Gbps networking and EPYC CPUs in Singapore\n\nPowered by 3rd-gen Terra, our custom daemon for VMs/RDPs\n![RDPs and VMs announcement image](https://summerhosts.github.io/media/altare/1/RDPs_VMs_support.png)",
+            "title": "RDPs and VMs are released"
+          },
+          "1742572703856": {
+            "value": "Altare's VM platform is being put into maintenance. All VMs will be shut down temporarily",
+            "title": "RDPs and VMs are put into maintenance"
+          },
+          "1742606418446": {
+            "value": "We are investigating a loss of connectivity within ZTL’s Asia Pacific region and sg-sgp-1/2 being unavailable"
+          },
+          "1742646188597": {
+            "value": "We are investigating a loss of connectivity within ZTL’s MIA1 region and us-mia-1 being unavailable\n\nBoth of the previous events' ETAs were 45 mins"
+          },
+          "1742647265780": {
+            "value": "sg-sgp-1 is back\nsg-sgp-2 is back"
+          },
+          "1742655309605": {
+            "value": "We will be cancelling the VM/RDP platform\n\nIt was a good concept, but due to issues with it and the fact it does not align with our plans, we will be shutting it down. Our focus is on stability with the free hosting service",
+            "title": "VMs and RDPs cancelled"
+          },
+          "1742667713497": {
+            "value": "We are performing emergency maintenance on Altare web infrastructure to migrate to a new machine. This will temporarily affect the console and website",
+            "title": "Web maintenance"
+          },
+          "1742669287681": {
+            "value": "New machine acquired, moving over now"
+          },
+          "1742670168888": {
+            "value": "All services online. We have moved web infra to Frankfurt\nRotated API keys and bot tokens"
+          },
+          "1742674424440": {
+            "value": "We made a slight mistake with how authentication works on the dashboard, for a lot of people it may have been stuck loading when you manage a server\n\nIt was relying on session data and not pulling the fresh server list. This had been fixed in the past but was rolled back accidentally when we launched VMs"
+          },
+          "1742684899137": {
+            "value": "**Altare is changing direction**\n\nToday, we have fired the majority of our staff team due to several internal conflicts that took place earlier. From now on, the host will be led by only me and Miłosz (@schizophrenic (cadbdhejxshjwjdjdue 859054888369127454)) for the forseeable future\n\nWe believe we have not focused on core features enough, we will be adding subdomains, schedules and other such features as promised to the console over the next few days. We have implemented 20+ security patches to fix vulnerabilities in the console already and will keep going if we find more issues. For now, everything seems secure\n\nVMs will also be fully removed from our platform in the next few hours once the next console update has been pushed. We also moved the API/panel back onto Altare's network (with a Ryzen 9 5900X to power it). We will fully abandon ZTL & Valex and will not rely on them to power our infrastructure in any way\n\nFollowing this, Altare and ZTL will fully separate into different entities in order to ensure the stability of the host\n\nSince the start of the host, I've developed the console, website, branding and so on by myself, managed all of the infrastructure, paid for the nodes, did support in the beginning, managed the Discord, pretty much everything. Currently, I don't think I need help with this and I can probably do all of it myself again. As such, we are not looking for staff\n\nMiłosz has been with us since 2018 - before I was in hosting. If we do hire anyone, it will be a paid position and you must have been in this industry for at least a few years and know me. This is to ensure the integrity of the host and so our mission remains in line\n\nAs of today, roughly 2 weeks after our launch, we are the world's largest free 24/7 host and growing by up to thousand users per day at the peak. Despite this, the host can pretty much operate on it's own with occasional maintenance and support needing to be done thanks to our console actually being very robust (security was pretty much the only issue as we didn't test it much)\n\nWe have ran about 100 hosts in the last few years, we understand very well how to operate one, what we haven't been able to do is keep one stable - primarily due to my own issues. We're changing that this time, we have set up Altare with long term operation in mind, we have lots of monitoring, a decent console, stable nodes and so on. If you don't believe me, leave the host and come back in 6 months (:",
+            "title": "\"Altare is changing direction\""
+          },
+          "1742932778122": {
+            "value": "The following locations are now deprecated and scheduled to be shut down next month:\n\n- London, GB\n- Nottingham, GB\n- Miami, US\n- Sao Paulo, BR",
+            "title": "Location deprecation"
+          },
+          "1742986733624": {
+            "value": "Tickets will be resolved today, ETA: 1-2 hours\n![ticketz](https://summerhosts.github.io/media/altare/1/tickets.png)"
+          },
+          "1743128662088": {
+            "value": "_from eth²_\n\nYes I’m currently limited, use this account if you need me\n\nHe started sending messages from his normal account on 2025-03-28 02:54 UTC",
+            "title": "owner got limited 🙏"
+          },
+          "1743270326875": {
+            "value": "Altare's Discord server will transition to being community based rather than entirely dedicated to the host\n\nWe'll be introducing more roles, level rewards for coins and many other things\n\nAll of the work for upgrading the Discord server is mostly being done by @C (rtle 601741150705025035), so thank her ❤️",
+            "title": "Discord server transition"
+          },
+          "1743291524340": {
+            "value": "We‘ve added some Community roles.\nList:\n@Kuromi\n@Cute\n@Playboy\n@Gangsta\n@Barbie\n@xox\n@mario\n@Hot\n@Meme\n@Star\n@Pengu\n@marvin beak\n@Butterfly\n@Kirby\n(coming more soon yall can also request)\nif you want any of these ask our Staff team."
+          },
+          "1743300870558": {
+            "value": "Altare update is delayed due to personal issues",
+            "title": "Personal issues"
+          },
+          "1743333635986": {
+            "value": "Altare has finished the transition to a non-profit entity (Altare Foundation)\n\nDue to a lack of on hand funds, the following locations will be shut down on the 1st:\nLondon, GB\nMiami, US\nAll users are required to back up their data if you have servers on gb-lon-1, gb-lon-2, gb-lon-3, us-mia-2\n\nThese locations are fairly small and will not affect our total capacity by much"
+          },
+          "1743358620436": {
+            "value": "A poll was posted with the title `Should it?`",
+            "title": "Reset"
+          },
+          "1743358622280": {
+            "value": "**Big decision: should Altare reset?**\nHere's what we've realized:\n\n- We let resource prices get far too cheap, the economy is pretty much in a collapsed state\n- Our quality control and ability to maintain nodes is slipping\n- The majority of the nodes are overloaded. It's only SGP with an excess amount of capacity (by 2TB...), meaning it has pretty much 0 load (relatively)\n- Whatever else\n\nPlease provide your thoughts in #general (1348517539730292778)"
+          },
+          "1743358725960": {
+            "value": "This would mean a full wipe of all nodes, new nodes added to replace some old ones, an upgraded dashboard, all coins, servers & resources reset\nWe would announce before it happens. Do not worry\n\nTo clarify: we can run the host fine without a reset. But it would be a considerable idea to reset it. So we'll leave it up to you all"
+          },
+          "1743359150978": {
+            "value": "This is literally the problem\n![problem](https://summerhosts.github.io/media/altare/1/problem.png)\n\nWe let this happen"
+          },
+          "1743366977634": {
+            "value": "If we don't proceed with the reset, Altare will continue to face increasing problems becoming more unstable. Eventually a reset will be unavoidable or we may be forced to shut down due to our inability to keep up. The logical decision is to reset now and avoid the risk of total data loss and a potential shutdown of Altare.\nWe respect your choices and we will not proceed with the reset now if you decide not to.\n\n(Another poll was made `Should we reset?`, \"yes\" won at 2025-03-30 21:53 UTC)\n\nOnly negative change after reset will be that we'll put resource limits on the small locations. If you want to run a big server, use Singapore as we have a ton of capacity there, we always will",
+            "author": {
+              "id": "859054888369127454",
+              "username": "cadbdhejxshjwjdjdue",
+              "displayName": "schizophrenic"
+            }
+          },
+          "1743372778657": {
+            "value": "Since the majority voted \"Yes\" we will be proceeding with the reset. Here's what to expect:\n\n- All data on every node will be erased.\n- User resources will be reset to default\n- User coin balances will be set to 0.\n- We will change resource store prices\n- Some nodes will be replaced with new ones.\n- The dashboard will be upgraded.\n\nWe will do our best to make sure we don't need to do any more resets.",
+            "author": {
+              "id": "859054888369127454",
+              "username": "cadbdhejxshjwjdjdue",
+              "displayName": "schizophrenic"
+            }
+          },
+          "1743372830147": {
+            "value": "⚠️ You have 72 hours to backup your data. We will start the reset 2025-04-02 22:00 UTC",
+            "author": {
+              "id": "859054888369127454",
+              "username": "cadbdhejxshjwjdjdue",
+              "displayName": "schizophrenic"
+            }
+          },
+          "1743390678124": {
+            "value": "According to some people the vote is invalid as it was open for only an hour so I am only making another one to prove the result will be the same\n\n(Another poll was made `Should we reset?`, \"yes\" won at 2025-04-01 03:11 UTC)\n\n_from @schizophrenic_\n\nno reset = total instability of the entire host\njust reminding",
+            "author": {
+              "id": "859054888369127454",
+              "username": "cadbdhejxshjwjdjdue",
+              "displayName": "schizophrenic"
+            }
+          },
+          "1743391419614": {
+            "value": "i should have made the no choice say \"no i am completely uncapable of sympathy as i am a diagnosed psychopath and manually editing over a thousand users and servers to make changes is totally acceptable to me\"\nwould have been way funnier"
+          },
+          "1743417793380": {
+            "value": "Due to database corruption on the console, servers are not showing for many users\n\nIf you can't see your server, please use our backup/secondary panel:\n\n1.  Go to https://panel.altare.pro\n2.  Use your **SFTP** username/email and password\n3.  Your servers will be there\n\nThis is our legacy panel, due to it running Krypton in Pterodactyl Wings imitation mode, many features may be broken but you'll be able to control your server and backup any files",
+            "title": "Database corruption"
+          },
+          "1743418129551": {
+            "value": "The timing of this is unfortunate, at this point we don't really have a choice but to reset because of Heliactyl's poor database architecture meaning we can't just use a backup of it\n\nA lot of user data is broken which is making some Altare accounts detatched from their panel side account, so it generates a new one and as such servers are missing. Some users are missing coins or never got AFK rewards due to broken coins balance values"
+          },
+          "1743452446491": {
+            "value": "To clarify, she is my gf and I love her. Seriously one of the most amazing people I’ve met, she’s staying with me & in Altare’s management permanently\n![girlfrien](https://summerhosts.github.io/media/altare/girlfrien.png)",
+            "title": "I Love Her"
+          },
+          "1743456484222": {
+            "value": "**Altare console update**\n\nWe finally updated the console:\n\n- Updated backend to Heliactyl Next 9 (Namek)\n- Removed VMs, billing\n- Refined UI a bit\n- Fixed some issues with files and plugins\n- Fixed WS connection issues\n- Added backend for subdomains system (available soon)\n- Changed legal info\n- Fixed performance issues (mostly)\n- Fixed several security issues\n- Added love messages to the source code\n- Fixed deployment issues\n\nThe console now runs 9.0 (Namek) instead of 8.0.x (Pistolero)",
+            "title": "Console changelog"
+          },
+          "1743479353755": {
+            "value": "_from @schizophrenic_\n\nReset 2025-04-02 22:00 UTC",
+            "title": "Reset"
+          },
+          "1743505765020": {
+            "value": "**Altare has been acquired by Aternos**\n\nToday, Aternos GmbH has acquired Altare Global IBC. As per instructions from their team, the following changes will be implemented:\n\n- SFTP will be removed\n- Servers will now shut down after 5 minutes of inactivity\n- All locations will be removed except Dallas\n- The UI will experience a process called “enshittification”\n- Custom server software will no longer be allowed\n- Servers will now have a mandatory 10 TPS, our system will ensure nothing above that\n- All resources will be removed. We’ll now give 1GB RAM by default and you’ll have to pay $149.99/month to get your resources back\n\nThe console update will occur later today\n\nThank you for using Altare",
+            "title": "April fools"
+          },
+          "1743505904860": {
+            "value": "Yes we’ll actually update the console for the day, the version number is “9.0.0-aprilfools.b2” and it’s an actual Heliactyl version"
+          },
+          "1743506084294": {
+            "value": "Check the date you absolute melts, do you notice what day it is"
+          },
+          "1743510250488": {
+            "value": "Nothing\n![new dash](https://summerhosts.github.io/media/altare/3_dashboard_preview.png)"
+          },
+          "1743518473357": {
+            "value": "Altare is raising capital\n\nIf you have relations to any investors or anyone / any entity that may be interested, please email funding@altare.pro\n\nWe are putting our plan in place to scale up to being the world's largest free host. Despite our april fools announcement earlier, we are going to compete with them at their size, without compromising on our quality"
+          },
+          "1743548538866": {
+            "value": "Reset reminder by schizophrenic (cadbdhejxshjwjdjdue, 859054888369127454)"
+          },
+          "1743601223025": {
+            "value": "@everyone Interested in more Asia Pacific locations after the reset? We’re looking at a few options, we may be able to deploy machines in India, Thailand, Hong Kong and such\n\nIf no, we will do US instead\n\n👍 ended up winning (115 - 25)"
+          },
+          "1743614969783": {
+            "value": "Reset reminder by 3z4k (.3z.4k., 1242809475648196681)"
+          },
+          "1743628839120": {
+            "value": "@here All services will be back online tomorrow once the reset is done",
+            "title": "Reset started"
+          },
+          "1743674687604": {
+            "value": "@here We are working on it\n\nWe need to replace our web infrastructure first which may take some time, expect services to be up later"
+          },
+          "1743684762728": {
+            "value": "@everyone All services are back online\n\nFor now, we have only deployed the Singapore location. This is because the bulk of our capacity is there, we will slowly re introduce all the other locations once they have been upgraded\n\nWe are trying to avoid a situation where some locations are overloaded due to lack of resources, we want stable load across all regions & nodes\n\nWe'll announce over the next few hours/days as other locations return"
+          },
+          "1743685165481": {
+            "value": "Fixed AFK page"
+          },
+          "1743702406650": {
+            "value": "@everyone\n\n**What just happened**\n\nWe have unfortunately lost our infrastructure in Singapore and several other locations. This is because Altare has been terminated from 4 of our upstreams in the timespan of a day due to abuse, primarily caused by Radar being out of production and insufficient to do the job of protecting the nodes. As such, there has been a huge amount of malicious use on the Altare platform\n\nWe are grateful that it happened at this time while everyone has backups. We're sorry for disappointing everyone, we are going to have to switch out a lot of the nodes\n\nExpected service recovery time is <2h\n\nUnfortunately, I develop and operate the host entirely by myself, I own and maintain the console, website, panel, nodes and so on. It's currently getting difficult and tiring to develop Radar and all of the side products that we need to operate the host. The host is also a constant burning ship that needs putting out 24/7 because of our scale and the fact we're literally the largest free 24/7 host\n\nI apologize for thinking I could run this by myself and such has had the consequence of the console being unstable and slow a lot of the time, nodes going down and so on. I spend the majority of my time fixing the host because of this\n\nWe will hire more people to Altare's operational team over the next few days to improve reliability. We are committed to keeping Altare running well\n\n||I also thank [@C](/people/chelsea) for being here, I'd be dead from my anxiety by now, I really love her if it's not obvious enough (:||"
+          },
+          "1743704573155": {
+            "value": "Back in February, I promised everyone a host that would stay permanently, would be stable and have great performance and support\n\nI believe we've delivered on this - we have thousands of users, yet we've kept our infrastructure mostly stable and performant. Our console has issues sometimes but that's pretty much it\n\nI see no reason of slowing down here, we'll sort out the capacity loss and continue from where we were\n\nThank you for using Altare"
+          },
+          "1743763390413": {
+            "value": "@here Services will be online again today, we have acquired new capacity\n\nWe apologise for the outage and we don’t expect anything like this to happen in the future"
+          },
+          "1743777856654": {
+            "value": "@everyone All services are back online\n\nWe had to reset the console once again as we lost the previous database, apologies. Currently available in Tokyo, will add more locations later\n\nI slightly decreased resource prices by 100 or so as well"
+          },
+          "1743844154026": {
+            "value": "@here Since the console is still unstable, we are bringing back the panel and will make it an additional feature again soon & we’ll theme it\n\nLater today if I have time, more locations and software types will also launch"
+          },
+          "1743844250217": {
+            "value": "The issue is primarily Pterodactyl\n\nWe will admit that we haven’t been running Argon, we have only used Krypton + Wings. Unfortunately the panel isn’t really complete yet and we couldn’t move, Argon is still expected to be finished by May 2025"
+          },
+          "1743844932751": {
+            "value": "I’m out for the majority of today so don’t expect many updates please but we’ll sort all of this out. We want Altare to support every single game and discord bot that we can physically add support for"
+          },
+          "1743882622939": {
+            "value": "We also have an actual staff team now for the Discord, it used to be that we only had the operations team and that’s it"
+          },
+          "1743933796997": {
+            "value": "Altare is now the largest free server host in several countries within South America\n\nWe are slowly making our way into the regular free host market, we’re already the largest free 24/7 host globally"
+          },
+          "1743943718853": {
+            "value": "2.9K members 🎉\n\nApologies for lack of node availability, as per the all mighty queen [@C](/people/chelsea)’s instructions, we shall deploy new nodes today"
+          },
+          "1744026545848": {
+            "value": "@here We do not intend to deploy any infrastructure in Singapore. This is due to a shortage of available capacity and on-hand funds\n\nThe redeployment of other locations & nodes has been postponed due to lack of time"
+          },
+          "1744056659943": {
+            "value": "@here Unfortunately, we do not expect to have node availability sorted today\n\nPlease understand that Altare is currently facing internal issues, we apologise for this but it will be sorted in the next 2-3 days\nDue to the collapse of our side company ZTL, we cannot offer enterprise services + nodes in NYC, AMS, LON will be removed from our plans for now"
+          },
+          "1744140441091": {
+            "value": "@everyone\n\n**We're back** - now with capacity in Warsaw, PL\n\nCapacity will continue to scale back up to how it was over the next day or two, 20+ nodes will be set up (still no Singapore unfortunately though)\n\nc2-tko4, c2-tko5 at some point soon, then we'll re enable Tokyo, JP too",
+            "title": "Warsaw, PL capacity"
+          },
+          "1744125526714": {
+            "value": "@here It seems that Pterodactyl panel yolks aren't really being updated anymore\n\nIf you own a host like we do and need newer images, you can switch to Argon images\n`ghcr.io/argon-foss/images:java_23`\n`ghcr.io/argon-foss/images:nodejs_22`\n\nSince it looks like no one at Pterodactyl cares anymore, you can use our images with Pterodactyl and they work fine: https://github.com/argon-foss/images\n\nOur repo is forked from pterodactyl/yolks fyi",
+            "title": "Argon stuff"
+          },
+          "1744196056563": {
+            "value": "@everyone Our replacement for Pterodactyl, Argon is coming. If you want to have a look: https://www.youtube.com/watch?v=dhyxKJBMdik"
+          },
+          "1744209386406": {
+            "value": "@everyone Thank you all for 3000 Members we are growing so fast and its making us really happy ❤️",
+            "title": "3k members"
+          },
+          "1744400348754": {
+            "value": "@here we are adding 4 new nodes today powered by bay leaves\n\nc2-cmx1, c2-cmx2, something or other\n\nprobably nottingham too",
+            "title": "New nodes"
+          },
+          "1744409589637": {
+            "value": "@everyone\n\nAltare Global IBC (since our Discord community is separate to the host, we use this in the context of the company/host itself) will undergo restructuring due to financial concerns and management issues\n\nWe plan to construct a new board (what we call the consortium) and fix the lack of operations team to ensure service stability\n\nWe currently have 51 nodes online but only 4 are actually set up, we apologise for this mismanagement and the inconvenience caused by it\n\nConsole updates will continue per previously as usual as soon as possible since there hasn’t been a new update deployed in over a week\n\nApologies for issues, we will fix this as soon as possible\n\nHeliactyl Next 10 exists now, but Altare has not received it yet due to Altare’s changes still not being ported to it, we apologise for this as well\n\nWe actually have more on hand capacity than we did when we had the Singapore nodes (7.64 TB vs 3.76 TB)\n\nHowever, none of it is deployed due to lack of time, no team and the fact it takes ages to set up our monitoring system so Altare’s backend doesn’t complain. So we couldn’t be bothered\n\nWe expected a full switch to native Argon by now and we planned to deploy all the nodes then. But Argon has not reached 1.0 and the ETA is the end of April\n\nWe cancelled this plan and will stay with Heliactyl Next since it’s more stable and the platform is significantly more developed",
+            "title": "Staffing up"
+          },
+          "1744586090350": {
+            "value": "@everyone\n\nI have realised the absolute state that I’ve let Altare, Argon/Krypton, Heliactyl Next, Radar and all of our other products get into. I am sorry for my mismanagement and laziness, I have had close to no motivation towards anything for most of this year and it’s been quite obvious by the decline in our innovation and how far the quality of everything has fallen\n\nThere’s no longer any team behind everything, I’ve fired everyone or let them resign. We can’t find anyone because no one is willing to work for us anymore after XEH, Altare’s community does not have any staff that have sufficient knowledge to work at the company itself unfortunately\n\nThe realistic truth is that Altare’s continued existence despite the fact our hosts usually last less than a month is because of my extremely elevated self worth, whatever sort of power trip this host gives me and because of a certain someone making me feel good. We do not have any business strategy and the host hasn’t really been maintained in weeks\n\nI will try and do my best to maintain everything, I have sole ownership of Altare’s company and it’s the primary reason I haven’t been forced out by now\n\nI announced Altare v2 earlier, apologies for disappointing everyone but I don’t have any of it done, I intended to throw the whole thing together in one night like I did with the original Altare release but I don’t think it will work so well, our backend (Heliactyl Next) is aging and has security issues and isn’t very fast or stable\n\nI’ll figure it out from here, apologies for the amount of things we’ve promised and not delivered on and the nodes’ deployment constantly being pushed back\n\nI apologise for the power trip I’ve had for the last month and my inability to recognise my mismanagement of everything",
+            "title": "Apologies"
+          },
+          "1744588634334": {
+            "value": "You can all thank the current existence of Altare on [@C](/people/chelsea) pretty much, I love her as always ❤️\n\nXEH, Pluto, Fractal, so on was sold because I broke down and erratically decided to get rid of the host, it hasn't happened here because she keeps me feeling good enough to not do so. In most other cases when I realise I've mismanaged this I probably would've just resigned or sold the host\n\nhttps://ether.ztl.sh/articles/fur-immer - read this I wrote it a few days ago"
+          },
+          "1740006000000": {
+            "title": "Server creation",
+            "value": "The Discord server was created on this day."
+          },
+          "1741141326750": {
+            "title": "First announcement",
+            "value": "greetings people. it is ether\nwhy another host\nyou lads make me happy and fill my time in. i am pretty unstable and depressed or whatever, unfortunately my method over the last 3 weeks to calm myself may not be working soon. so lets make a new host\nwhen will it die\nwho knows. why trust me? the last 3 hosts have winded down peacefully, no one lost data or anything, most people got refunded if they paid\neta\nno eta, it will be done when its done. it will have singapore location yes. yes it will be 24/7 and have high resources and a coins system and yes it will run heliactyl/prism like usual, based on old octant",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
           }
         }
       },
@@ -74,6 +441,135 @@
             ],
             "link": true
           }
+        },
+        "events": {
+          "1744646718974": {
+            "value": "Altare 2.0 - more information coming later\n![branding](https://summerhosts.github.io/media/altare/2/branding.png)\n30+ new nodes, new console powered by Heliactyl Next 10, new features, new branding, colours and site, support for Discord Bots and more games\nNo data loss, all servers/resources/etc stay as they are"
+          },
+          "1744720338984": {
+            "value": "we are removing all rules",
+            "title": "The beginning of The Beginning of The End"
+          },
+          "1744720356048": {
+            "value": "Damn",
+            "author": {
+              "id": "601741150705025035",
+              "username": "rtle",
+              "displayName": "Chelsea"
+            }
+          },
+          "1744720379411": {
+            "value": "except 9\n\nFor context:\n\n- important rule #9: @C (601741150705025035, rtle) i love you 💖\n\n_from Ether_",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1744721104446": {
+            "value": "@everyone This server is not associated with Altare Technologies Inc, nothing written here reflects the views or opinions of the parent company"
+          },
+          "1744720929902": {
+            "value": "General chat was deleted by ether\n\n_from rtle_"
+          },
+          "1744721706181": {
+            "value": "To clear this.\nI didnt even wanted it from the start i just doesnt wanted him to not love me anymore bc of my past relationships where i got used for it.\n![response 2](https://summerhosts.github.io/media/altare/response_1.png)\n![nude allegations](https://summerhosts.github.io/media/altare/nude_allegations.png)\n\nThat the second image is apparently from Ether -> Sabrina DMs\n\n_from Ether_"
+          },
+          "1744721818382": {
+            "value": "kindly don't blame her for this it's also my fault as well, i could have made it clear she doesn't need to\n\nI am writing a large announcement on my position on all of this madness and how we will proceed. Altare will remain operational and as it is to clarify, these are personal matters\n\nI also should not have said that to [Sabrina](/people/sabrina-goom), I apologise for saying the messages on the right\n\nI love him more than anything else and just want to make him happy with everything i can.\nIm scared to get left once again bc i dont provide what he wants in this case (nudes).\nI did it one time and never again he can confirm it.\n![allegations](https://summerhosts.github.io/media/funnies/allegations_1.png)\n![itznan simping](https://summerhosts.github.io/media/altare/2/itznan_dms.png)\n\nIdk what yall tried with this but yea"
+          },
+          "1744722836881": {
+            "value": ",,gold digger“ val only talked to him when she wanted money what ru all on about😹\nBesides this val ignored him for hours while he was trying everything for her, she didnt cared about him in any case thats why he left her.\n![Chelsea -> Ether whatsapp dms](https://summerhosts.github.io/media/altare/2/response_5.png)\n![Chelsea -> Ether whatsapp dms](https://summerhosts.github.io/media/altare/2/response_4.png)\n\nval is [CEO](/people/ceoofyt), Ether's ex-girlfriend",
+            "author": {
+              "id": "601741150705025035",
+              "username": "rtle",
+              "displayName": "Chelsea"
+            }
+          },
+          "1744721565464": {
+            "value": "Support was locked (it was being used as general)\n\n_Sent in ether channel_"
+          },
+          "1744722760164": {
+            "value": "I don't care if you all hate me and leave Altare, I disagree with everything currently going on\n\nI'm not leaving her, I don't care what happens, I don't know if I've made it clear enough:\n\n1.  The existence of Altare is literally because of her. Do you all not realise how much she helps me in regards to my mental issues? I break down pretty often, don't you all think it's strange that it never ends up with Altare collapsing like what happened at XEH and prior\n2.  Regarding the nudes, it was literally one time and we both realised it was a bad idea. We are also both minors, and it's also not you lads' issue...\n3.  How exactly is she a gold digger? I've spent about 20 euros on her in total\n4.  We both act very much different in Altare vs in private, I fail to see what basis you all use for saying she's such an awful person\n\nI'm not happy that you all are trying to dictate my relationship and say \"val was better\" because it's not true imo. This is a fucking host, why do you all care about this so much? I give you all free servers and a community, that's it\n\nTell me how she's the one with the big ego, I literally act like an evil Nazi dictator that runs the hosting industry. You all don't complain about me\n\nYou're all only acting in your own interests, you prefered Val because she was from the same industry. Just fuck off for once and leave this to me\n\nStop assuming things and get away from my relationship. What is the point of protesting? We provide our services for free. I'm fine as I am, stop protesting and doing this shit supposedly for me\n\n_Sent in ether channel_"
+          },
+          "1744722774240": {
+            "value": "\"she takes my time\" no I've just been out a lot, I was literally out for 10 hours yesterday. I don't have as much time anymore, she hasn't really affected how much I have\n\n_Sent in ether channel_"
+          },
+          "1744722819501": {
+            "value": "Altare v2 is on the way and is on schedule, so is Next 10 and Argon\n\n_Sent in ether channel_"
+          },
+          "1744722884678": {
+            "value": "#⁠ether I'll fight all of you I don't care enough, I've been 2 sided against Altare's \"consortium\" to try and make everything fine but I don't care now\nShe is the only reason you all got c2-waw1 or any console updates... yet you all say she takes my time? I was losing motivation for Altare, she got me to work on it. She is also the reason V2 is in progress, I didn't have any motivation to work on Altare again because I'm lazy"
+          },
+          "1744723243289": {
+            "value": "_from chelsea_\n\nI would say its yall owns fault now if he doesnt provide anything anymore.\nso dont blame me.\nI told him to add nodes and work on altare the whole time when hes lazy"
+          },
+          "1744724726318": {
+            "value": "**Altare's Discord will shut down**\n\nDue to recent events, we are no longer using this Discord server and will cease using it. All official communication from Altare will be sent via email to our users. The same will apply to Argon and any of my other projects, I will also be closing DMs\n\nTo our community, thank you for absolutely nothing\nWe understand there are thousands of Altare users that simply use it for it's hosting services and aren't interested in all of this drama, you're all welcome to stick with us",
+            "title": "The Beginning of The End"
+          },
+          "1744724988928": {
+            "value": "Support was unlocked"
+          },
+          "1744725004402": {
+            "value": "Last thing that I leave for you all: https://www.youtube.com/watch?v=dqRZDebPIGs < banger song"
+          },
+          "1744753549852": {
+            "value": "An embed was sent in all of the channels by the altare bot:\n\n@everyone\n\n#### EMERGENCY ANNOUNCEMENT\n\n⚠️ URGENT: Altare systems will be shutting down soon. Please immediately backup all your important data to avoid permanent loss.\n_This is an official Altare announcement.• 2025-04-15 21:45 UTC_\n\nAbout 64 pings were sent. Then Ether sent a message in announcements",
+            "title": "The End"
+          },
+          "1744753918986": {
+            "value": "really didnt need to go for every single channel but that works i guess alright\ni'm sure our members will appreciate the 64 pings\n\nthank schizophrenic/milosz for the announcements\n\ni'll be around elsewhere if anyone needs me\n\nThe End."
+          },
+          "1744828010645": {
+            "value": "Altare operations will continue per usual",
+            "title": "nuh uh"
+          },
+          "1744836496899": {
+            "value": "Is everything currently working as normal (except for server performance, we’re working on that)?\n\n(👍 won 73 / 13)"
+          },
+          "1744885256546": {
+            "value": "@everyone\n\nI'm adding all of the new nodes and fixing some issues with the console today, then I'm taking a break for a solid week or so - I cannot handle all this relationship shit and the constant conflict within Altare and the rest of my life anymore, apologies, I need a bit of a break\n\nServices have remained somewhat stable for the last month despite my laziness and lack of time. Unfortunately, all of the drama has very much demotivated me but I am committed to keeping Altare alive. I hope you can all forgive me for not managing the host very well this month, I'm sorry\n\nI said I would keep this host forever when I launched it, I will fulfill that as always. We have had some bad times recently but once all the nodes are up everything should be back to normal, especially considering Singapore is returning\n\nETA is today, I'm working on nodes right now. Planned to do it last night but had to go"
+          },
+          "1744917706695": {
+            "value": "The panel is currently down, theres no ETA for it to be fixed.\nWe will announce it once it has been fixed.",
+            "author": {
+              "id": "548272770522284033",
+              "username": "kurol",
+              "displayName": "kurol"
+            }
+          },
+          "1744918969466": {
+            "value": "@everyone\n\n**A temporary goodbye to everyone**\n\nI'm taking a break for a while, I won't be around. I'm focusing on other projects and my life for now. I'll work on refining our products (Heliactyl, Radar, so on) in the mean time and bringing the quality back up and sorting out any conflict within my side of people\n\n_How did Altare exist?_\n\nThe unfortunate truth is that we didn't pay for any of our nodes. A good amount of people know this and still follow us after all these hosts. This is the only reason we can provide such good free hosting, we don't have any costs\n\nWe can't really maintain the nodes anymore and keep them stable unfortunately, it was difficult enough trying to keep data backed up with 20+ nodes at old Altare\n\nAll capacity has been turned off except the current existing nodes. Altare will stay operational for the forseeable future but I won't be touching it much I'll just make sure the platform works. If I can't, I'll hand everything over to one of the other members of Altare's remaining team\n\n_The hosting industry_\n\nI joined the industry in 2020, almost 5 years ago. A lot has changed since then, but it's become extremely competitive in recent years. We've struggled to keep up, we developed Heliactyl Next for the reason of trying to be ahead and have been successful at it. Yet again, here we are falling behind\n\nI don't really have much time or motivation for everything unfortunately, I've done this for long enough I don't really care what the rest of the market thinks of us, or what our reputation is. I just like running a community\n\n**Altare remains functional despite all of this**. We'll exist forever.",
+            "title": "o7"
+          },
+          "1744918976179": {
+            "value": "Wasn't able to sort nodes, apologies\nThis is our console (dashboard)'s source code, the last version of Next 9\n[image.tar.gz](https://summerhosts.github.io/media/altare/2/image.tar.gz)"
+          },
+          "1744919174931": {
+            "value": "To clarify, we don't card (Altare does nothing illegal), we just use exploits to obtain the machines\nAltare's community will stay as it is. We know you all like using this as a place to talk"
+          },
+          "1745020893396": {
+            "value": "_from @a (cadbdhejxshjwjdjdue 859054888369127454 previously known as schizophrenic)_\n\n@everyone\n\n**Our final goodbye**\n\n**Altare** will be ceasing all operations and discontinuing our services within the next 24 hours.\n\nTo avoid any data loss, please make sure to backup any important data ASAP.\n\nAccess to our platform, services, and support will no longer be available after this period.\n\nWe are incredibly grateful for the support you’ve given us throughout our time together.\nThank you for being part of our community.",
+            "title": "The end for now"
+          },
+          "1745021424214": {
+            "value": "@everyone april fools\ni dont fucking know anymore\nnevermind the funny long message"
+          },
+          "1745021634398": {
+            "value": "bit late but oh well"
+          },
+          "1745021684600": {
+            "value": "its still april dont worry\n\nEther has left the server and changed his display name to `エーテル`.\nHe joined back in April 19 2025.",
+            "author": {
+              "id": "548272770522284033",
+              "username": "kurol",
+              "displayName": "kurol"
+            }
+          },
+          "1745234520550": {
+            "value": "@everyone\n\n**Altare 2**\n\nMore information on 23rd. It is in the works"
+          }
         }
       },
       {
@@ -96,6 +592,31 @@
             "value": "https://panel.altare.cv/",
             "link": true
           }
+        },
+        "events": {
+          "1752593244130": {
+            "value": "Altare 3 is announced and a few people are \"appointed\" as staff"
+          },
+          "1753653287603": {
+            "value": "After some delays and ether getting drunk an url to the altare 3 beta testrun is released. Theres also a pterodactyl panel available other than the heliactyl dashboard\n\nThe first nodes were 4 in Germany, FSN"
+          },
+          "1755014943770": {
+            "value": "Altare reaches 1500 members"
+          },
+          "1755708141198": {
+            "value": "Helsinki, FI and Ashburn, US deployed",
+            "title": "A few more nodes"
+          },
+          "1755812102143": {
+            "value": "gb-cam1 (Cambridge, GB - Regional) was deployed\n\n@everyone I have identified the root cause of the outages today and it has been permanently fixed\n\nThere will be major changes. ZTL and Altare will move closer. Altare will begin using IPs and more services from ZTL. Management will be shared and we will begin offering more paid and enterprise services alongside Altare’s free hosting for extra revenue. This contrasts to the previous system of ZTL being by Altare and just being a subsidiary but a completely separate thing\n\nControl over Altare & ZTL will more evenly split. Other team members will have access to infrastructure and core assets so that outages like today cannot reoccur\n\nAll new nodes have been deployed. Pending to be added to the dashboard, ETA tomorrow depending on team availability\n\ngb-cam1 (Cambridge, GB - Regional) is also now available"
+          },
+          "1756471957482": {
+            "value": "@everyone Services will continue, operated by @#1 fag (sophieonmc) [ 614377824505167872 ] - I will be exiting the company. Thank you",
+            "title": "Ownership transfer"
+          },
+          "1756502044932": {
+            "value": "He announced he added a new big node in paris (64 cores, 256gb of ram). This node was originally meant to be only for the database and panel (the subdomain the node used is `par-dc1.core.altr.cc`)."
+          }
         }
       },
       {
@@ -115,6 +636,23 @@
             "value": "https://panel.altr.cc/",
             "link": true
           }
+        },
+        "events": {
+          "1756571074472": {
+            "value": "Ether announced that Altare 6 is in development"
+          },
+          "1756921145778": {
+            "value": "The consequences of altare 6 were announced by the \"Fourth Reich of Altare\" bot _(1412059671555997696)_\n\n@everyone\n\n**It's time for Altare 6**\n\nThis will be a :warning: **full reset** :warning: of the host, with the exception of coins and resources. This has not happened since Altare 3, so it's overdue. Please **backup your server data**. Thank you (:\n\n_What's coming_\n\n- Huge new nodes with up to 512GB RAM, in all locations. All performance and uptime issues will be completely gone.\n- Major improvements to Arc, introduction of the Arc 2.1 family of models, access to deep search, tools and more.\n- Heliactyl Next 14 and an improved status page, significantly better console uptime, better mobile support and more.\n- Better, faster support. More giveaways, events, rewards and such\n\nOur domain will change from `altare.cv` to `altr.cc` as well\n\nComing this week. Thank you for sticking with Altare\n[attachment](https://summerhosts.github.io/media/altare/6/6.png)\n\n_The following messages were announced by the Altare bot (1412059671555997696)_"
+          },
+          "1757014810139": {
+            "value": "[attachment](https://summerhosts.github.io/media/altare/6/dashboard.png)"
+          },
+          "1757180572168": {
+            "value": "Altare v6 is on hold\n\n@everyone\n\nPlease note that Altare 6 is on schedule, the reset will be completed tomorrow - the new console has finished development and will be privately tested today.\n\nThe Asia nodes will not be available while we source a new provider. They will be upgraded to our new standards to ensure decent enough performance.\n\nKarlskrona, SE, Stockholm, SE, Amsterdam, NL, so on will be available, ALL locations on Altare v6 are what we would consider \"High Performance - Max\" locations by v5 standards. This means they have several hundred GBs of RAM and enough capacity for thousands of servers."
+          },
+          "1757241043739": {
+            "value": "@here The reset will be complete by 11 PM BST today"
+          }
         }
       },
       {
@@ -131,8 +669,210 @@
             "link": true
           },
           "Pterodactyl panel": {
-            "value": "https://panel.altr.cc/",
+            "value": "https://control.altr.cc/",
             "link": true
+          }
+        },
+        "events": {
+          "1758669644995": {
+            "value": "The new console and **Altare 7** is coming (don’t worry no servers etc will be lost) and I have to say I’ve never been so confident in the host and our team (:",
+            "title": "Pre-Release"
+          },
+          "1758993331736": {
+            "value": "Altare 7 was available for some users and Cryogenic\n\nThe eligibility is random and limited to <6% of users, there’s no way you can change your chances of getting access\n\n@everyone Over the next few hours, we will begin releasing Altare 7 powered our 15th generation software to a select number of users, alongside Arc 4 Agent\n\nLet us know what you think and if you encounter (you probably will) any bugs. Please DM me in such case. Avoid sending any screenshots anywhere of the new console please, keep it to yourself or I will personally suspend your account. Thank you (:\n\nThe eligibility is random and limited to <6% of users, there’s no way you can change your chances of getting access"
+          },
+          "1758993331737": {
+            "value": "It was announced that a large amount of nodes will be available in altare 7. Along with the message came a poll `Reset Altare?` `Yes` `No`.\n\n- **Yes** 114 votes 53%\n- **No** 101 votes 47%\n\n@everyone With Altare 7, we are getting access to over 5x the amount of hardware we currently have, we can deploy up to 300 nodes and scale the host up now\n\nOur new console, website, help center and panel are also about to go into production\n\nWould you all be happy with a reset to clear up the nodes and so we can set up our infrastructure a bit better?"
+          },
+          "1759163223845": {
+            "value": "A sneak peek of the design system was published"
+          },
+          "1759106673782": {
+            "value": "![img 1](https://summerhosts.github.io/media/altare/7/design_1.png)"
+          },
+          "1759107163401": {
+            "value": "![img 2](https://summerhosts.github.io/media/altare/7/design_2.png)"
+          },
+          "1759444240677": {
+            "value": "The new pterodactyl panel was announced\n\nv7's pterodactyl panel is completed (: we are getting closer. the game specific features will be kept to the panel, then the console will be sort of the general purpose panel\n\n![ptero 1](https://summerhosts.github.io/media/altare/7/ptero_1.png)\n![ptero 2](https://summerhosts.github.io/media/altare/7/ptero_2.png)"
+          },
+          "1759447556631": {
+            "value": "A discord bot to manage servers was announced\n\nUsers can manage their servers through three platforms: our Discord bot, the dashboard console, and the V7 Pterodactyl panel.\n\n![bot 1](https://summerhosts.github.io/media/altare/7/bot_1.png)"
+          },
+          "1759490402490": {
+            "value": "Good morning @everyone\n\nHeliactyl Next 15's development will be delayed, and Next 14's 1st generation codebase will be extended to 2028-2029\n\nv7 will launch with Next 14.2 instead but with many patches made to the API to make it stable and usable\n\nAltare 7 will launch in the next 36 hours"
+          },
+          "1759664524164": {
+            "value": "@here Altare 7 was delayed due to issues with the deployment of Radar 15. We’ll let everyone know when the new release date is available\nIt will likely be today or tomorrow ^"
+          },
+          "1759664524165": {
+            "value": "In order to get the host out as fast as possible for people, we’ll release with less nodes and then add them over the next few hours\n\nCore regions (London, Frankfurt, Singapore, Mumbai, etc) will be present immediately"
+          },
+          "1759767162178": {
+            "value": "Altare 7 is released. Its running on Heliactyl Next 14 2510 Manzanera\n\n@everyone\n\n<:altare:1415667527320600699> **Altare 7 (beta) is here.**\n\nhttps://console.altr.cc/\nhttps://control.altr.cc/ _(new panel)_\n\nNot all locations are available yet. We're working adding the rest of the locations in South America and Falkenstein/Helsinki from Altare 6. This will be available later today.\n\nThe console is much more stable yet, even though we haven't pushed the rewrite yet. This will happen in the next few days when we're confident in it.\n\nElsewhere, we're aware of the huge amount of allegations and accusations against Altare due to misconduct from a former team member. We addressed this a few days and expect no disruption to Altare's operations or to our reputation.\n\nYou can also manage your server via the bot now - try the link command.\n\nThis is just the start of Altare 7, we just wanted to get it out. There is a LOT more coming over the next few hours and days.\n![bot 1](https://summerhosts.github.io/media/altare/branding.png)",
+            "title": "Release!"
+          },
+          "1759954818104": {
+            "value": "@everyone\n\nThe first part of the new console update is here (:\n\nYou can try out the Casino, currently it's in beta with 6 games. It's completely fair, the backend is fairly simple and the chances are essentially 50 50. There is now a new layout, and lots of small improvements and bug fixes including to the AFK page and editing a server's package.\n\nMobile support is also a lot better now, although still not entirely usable. All of the other new features will come tomorrow\n![new dashboard 1](https://summerhosts.github.io/media/altare/new_dashboard_1.png)\n![new dashboard 2](https://summerhosts.github.io/media/altare/new_dashboard_2.png)",
+            "title": "Console update"
+          },
+          "1760977733080": {
+            "value": "@everyone\n\n- _The latest news from Altare's open source software & AI company, Foundry_\n\nSkyport `panel@2.0.0` and `skyportd@2.0.0` will be joining Radar 15, Heliactyl Next 15 (and Cryogenic 15), Arc 4 next month\n\nWe aren't entirely there yet, but skyportd 2 is complete. It will replace Argon and Skyport 0.x as the true replacement for Pterodactyl. skyportd now works seamlessly with Heliactyl Next, Pterodactyl and Skyport. Everything is unified and will work together\n\nSkyport 2 inherits the Units system from Argon, now with Units v4, but now with the new skyportd daemon built in Rust for much better stability. And it also comes with perfect 1:1 support for Pterodactyl eggs, Pelican eggs, Argon v2/v3 Units and Skyport 0.x images\n\n- _Skyport 2 vs Pterodactyl_\n\nSkyport has a much better, faster and more stable daemon. A new unified client & application API built from the ground up, with the legacy Pterodactyl compatible API too. Better monitoring, statistics for nodes. Built in (optional) Radar 15 for anti abuse. A better, easier to use frontend, a much faster and easier to scale backend built in TypeScript.\n\n- _What happens at Altare_\n\nAltare 8 is planned, and will make the move to Skyport and Heliactyl Next 15 as promised. Everything is on schedule for November. It will happen. All of our poor performance problems will be gone thanks to the full rewrite of the console (that runs Next 15). You'll all have a much better experience after this",
+            "title": "Less time and a new company"
+          },
+          "1760961803319": {
+            "value": "This means that by Altare 8, we will be running entirely Altare built software with close to nothing external\n\nEther also said he was probably going to take a step back from working on Altare."
+          },
+          "1760977733081": {
+            "value": "@everyone\n\nbesides this:\n\nI'm probably taking a step back from working on Altare. A lot has been going on recently, and I've been mainly focusing on upgrading our stack of software and making it open source in order to resolve the frequent issues people experience\n\nSince the host began last year I've been the one that designs everything, maintains the console and all of the nodes and it's quite time consuming. I don't have much time anymore due to personal reasons ex. the fact I probably have a full time job soon\n\nThe host itself currently doesn't earn anything, we primarily operate through startup funds & credits. Subsequently Altare will spend $80,000/mo on hardware and operational costs next month and Altare 8 is on time for release\n\nFor me, despite the host being the largest in it's segment of the industry, this is really just a project I like working on, I am not paid as the CEO. So for me, this is not a good source of income\n\nI still want to follow the promise I made in February of Altare being the forever free 24/7 host with no ads so don't expect me to ever resign or the host to shut down or change from it's current position\n\nthank you (:\n\nThe primary goal for November/December is scaling up."
+          },
+          "1760977879298": {
+            "value": "For Nov/Dec, the primary goal is 1. a completely refactored backend stack and new console and 2. to scale up to ~$130,000/mo in compute so that we have at minimum 220 nodes"
+          },
+          "1760199016501": {
+            "value": "@everyone The next console update will be later, and then a major one tomorrow\n\nAll performance issues will be fixed finally, as clustering will be fully functional\n\n- **Introducing Altare AI**\n\nWe are launching many new AI and developer focused products including the Altare Arc 4 family, Altare AI Gateway & SDK powered by Altare edge inference, powered by our own TPUs and inference machines\n\nThe Arc 4 family is multimodal, trained on text, video, audio. Our largest, flagship model Arc 4 Max is the first SOTA (or close to) model from Altare. The whole family of models is the strongest in coding and agentic use we’ve ever had, with Altare Arc 4 (Thinking) beating Claude Sonnet 4.5 in most agentic tasks. The base model is a full fine tune, and includes new data from Parabola 3\n\nAll models are unified under our AI Gateway, with access to over 30+ open source models running on our fast inference alongside Arc, with external OpenAI and Anthropic models coming soon too. Our TS SDK for Altare AI will be available next week too plus some other nice things we’ve been working on at the host side\n\n- **Introducing Altare KV1**\n\nWe have quite a lot of experience with key value databases considering since 2020 our dashboard has completely relied on it. I accidentally made an extremely fast regional key value database in Rust while experimenting so we’re turning it into a service. It will be completely free for your first billion queries\n\n- **New unified billing**\n\nCoins will be renamed to Credits and remain exactly how they are. Now we will also introduce account balance in either USD, GBP or EUR. Each month, in order to give our normal users access to our paid services, you will have a quota and be able to convert some of your credits to account balance to try Arc, AI Gateway/SDK, KV1, etc. Gems will be moved to be specifically under the free hosting, and so will most economy features. We may use credits for other services in the future that would be offered for free\n\nInvoices for paid services are automatically issued on the 1st of each month and will automatically take from your account balance. There is quota and a negative balance limit to prevent abuse",
+            "title": "Update coming soon or something"
+          },
+          "1760305790195": {
+            "value": "@everyone The console is now at least 10x faster\n\nAll requests are now routed between two different console instances (plato and aristotle), and then it is routed between 4 different panel API instances (eistein, hawking, curie, tesla)\n\nThis is between two different FRA regions in the event of an outage, it will fall back to the other region. And it's significantly faster than before",
+            "title": "Console clustering"
+          },
+          "1761744462658": {
+            "value": "Altare, Sryzen, Foundry and ZTL will merge to form the new Foundry brand. We will have another announcement later",
+            "title": "Foundry brand announcement"
+          },
+          "1761915145897": {
+            "value": "Would you all rather just 4-5 locations and a very high performance and stable service?\n\n@everyone for altare 8, which will probably just become foundry free hosting or something;\n\nwould you all rather just 4-5 locations (nyc, london, frankfurt, singapore, something else) and a very high performance and stable service? the absolute best possible performance we could offer and likely multiple months of 100% uptime\n\n_Yeah Altare 8 was not called foundry free hosting_\n\nthe economy would need to be limited a lot to prevent the disaster of altare 7's economy but its possible\n\nhappy halloween to anyone who celebrates it",
+            "title": "Question"
+          },
+          "1762177454648": {
+            "value": "@everyone Heliactyl Next 15 reaches general availability / stable release on 19 November. I promise Altare 8 before then as we’ve always ran the developer preview version of our software in production",
+            "title": "Heliactyl 15 is \"generally available\""
+          },
+          "1762213940664": {
+            "value": "@everyone\n\n**Everything is going to become integrated under the Foundry brand**\n\nThe Discord server isn't entirely set up yet nor have we got boosts for it, but everyone will soon be autojoined and moved here: https://discord.gg/9MCWSMYTwW\n\nNext week, we're launching our NeoProtect alternative called AltProtect, and the Foundry AI console, with Altare 8, Heliactyl Next 15 this month too. Everything is likely going to make use of specialised Foundry Arc 4 AI models where possible, with as much of our software unified as possible\n\nA notice: Foundry's Discord only has our open source software available right now. It will be updated for Altare & all our other things soon",
+            "title": "Foundry announcement"
+          },
+          "1762438834792": {
+            "value": "@everyone\n\n- a completely rebuilt console from the ground up with a new UI + light/dark mode, no more freezing up and constantly outages\n- a much more fun economy with a better leaderboard and transaction system\n- a new service called Altare Pay which lets you pay for many other things (10+ launch partners) with your Altare balance\n- a points system so you get rewards for spending your balance\n- a whole new plans system and a new Altare Plus system with way more benefits than the old Altare Pro\n- ability to upgrade and buy things with actual money instead of using one of the (unfortunately) many black markets 🤣\n- way more nodes per location and much better performance\n- new coupons system for free coins and we'll hide them around the place. perhaps `THISISTHEFIRSTCOUPON` will work after launch (:\n- ai chat is back now with the Arc 4.1 family of models\n- sftp credentials and everything actually make sense now and the whole console isn't the most inconsistent thing ever\n- referrals 2.0 where it actually shows who you invited and you get extra if they actively use the host\n- _there's loads more that's just what i can remember off the top of my head_\n\nhow does that sound for altare 8? or not enough",
+            "title": "Altare 8 features"
+          },
+          "1762507805272": {
+            "value": "Development is progressing nicely, we are taking the time to get this right\n\n@everyone\n**Altare 8**\n\nGood morning.\nI wanted to take a moment to follow up regarding the previous announcement on Altare 8 as we continue preparing it for release. Development is progressing nicely; we're currently focusing on ensuring our new console and infrastructure are as stable and secure as they are fast. We are taking the time to get this right.\n\nThat said, we recognize one of the biggest challenges we currently face is abuse.\nOver the past few weeks, we've seen a heavy increase in bots and malicious users on our platform. Incidents such as these can and have caused instability and downtime, so fighting this is our top priority. We are upping our verification systems, improving our monitoring, and constantly expanding to keep Altare reliable for genuine users.\n\nAs for me, to those who may or may not already know me - I have recently joined Altare as Chief Operating Officer, and I will personally be overseeing all operations and community improvements.\nOver the coming days, I'll be going through every suggestion you've shared. If you haven't already posted any suggestions, now is the perfect time to. I'd love to hear what you want to see in Altare next.\n\nAltare 8 is going to be the biggest and best version yet, and your feedback makes that possible.\nThank you for trusting Altare and standing with us as we build something stronger.\n\n- Sabrina Goom\n  Chief Operating Officer",
+            "title": "Altare 8 status update"
+          },
+          "1762643180356": {
+            "value": "![1](https://summerhosts.github.io/media/altare/8/dash_preview_1.png)",
+            "title": "Dashboard previews"
+          },
+          "1762646008574": {
+            "value": "![2](https://summerhosts.github.io/media/altare/8/dash_preview_2.png)"
+          },
+          "1762697376955": {
+            "value": "![3](https://summerhosts.github.io/media/altare/8/dash_preview_3.png)"
+          },
+          "1762698262243": {
+            "value": "![mobile](https://summerhosts.github.io/media/altare/8/dash_preview_mobile.png)"
+          },
+          "1762704708982": {
+            "value": "@here Just a note for new Altare: the Pterodactyl panel has been deprecated and it will be shut down on January 1, 2026. Accounts that originally registered for Altare after July 1, 2025 will no longer be able to access the panel on Altare 8",
+            "title": "Pterodactyl deprecation"
+          },
+          "1762704818347": {
+            "value": "The Pterodactyl panel is a huge contribution to our instability issues and we would rather only expose the API. As more and more features are built directly into Heliactyl and our Cryogenic daemon moves further away from supporting Pterodactyl, it becomes more difficult to maintain support"
+          },
+          "1762713032577": {
+            "value": "@everyone Would you all be fine with Altare having ads? They would be non obtrusive, powered by our own in-house Altare Ads platform and be dismissible. It wouldn't cover any part of the console so you can use everything as normal\n\nWe would have a publisher platform to allow people to use our ads network, and we will partner with as many hosts as we can to offer them access to our ads network to publish on it or have ads shown on their sites\n\nWe have found a lot of interest and a few launch partners for this. If you're a host, any sort of site or someone who wants to run ads on our network, please DM me if interested\n\nThis means we could expand our infrastructure and have potentially 4x the amount of nodes, able to pay our staff in the future if this expands well, so on\nWe are already beginning to build the economy that will power the free hosting industry, with a unified economy network and Altare Pay\n\nThis would launch alongside it to help fund what we want to build",
+            "title": "Altare Ads"
+          },
+          "1762868830060": {
+            "value": "@everyone Altare 8 will officially release on 13 Nov 2025 at 16:00 GMT 2025-11-13 16:00 UTC\n\nAltare 8 is the **biggest update we've ever had**. In 7 years, we have never replaced our original codebase in it's entirety and been successful at it. We have never had such a stable, well designed and fast console before, nor have we ever had as many features as we do now.\n\nEverything works seamlessly. The console, file manager, everything just loads almost instantly, even at high demand and scale. We have both dark and light mode now and the whole console and brand has been redesigned.\n\nSubusers has been deprecated in favor of Tenants. All of your credits (formerly coins), servers, resources and so on are housed under your tenant, and you can invite members to it to manage it. Now if you're running a server, your other team members can earn credits and upgrade the server, so on or do anything that you could do.\n\nThere's lots more, including both Google & Discord OAuth, our ads platform, things via emails actually working, full tenant & account wide audit logs, so on.\n![1](https://summerhosts.github.io/media/altare/8/8.png)",
+            "title": "Altare 8 release announcement"
+          },
+          "1762944404842": {
+            "value": "Hi @everyone\n\nWe will be changing the way our economy works for the most part. Until now, the most profitable and easiest way to earn was via the AFK page. However, this does not make sense as the AFK page earns us nothing. Currently, our goal is to offer the best possible services in the long term and keep our promise of providing high performance free 24/7 hosting. To do this, we would like to begin turning a profit by the end of the year\n\nThe updates rates are:\n\n- 0.35 credits per minute on AFK page\n- 85 credits for you per referral, 350 for the user who signed up\n- If your referral code is used in checkout when buying credits, you also earn 40% of it\n- 30-95 credits per day (more via streak per usual)\n- Invites/boosts unknown right now, invites may stay the same\n\nIt's not that huge of a change as the store prices have also decreased and the economy is a lot more balanced. And we also expect performance to increase by a very noticeable amount, even on Asia locations, likely more than the industry standard",
+            "title": "Updated economy"
+          },
+          "1763026903711": {
+            "value": "It’s delayed because I fell asleep and didn’t do enough yesterday",
+            "title": "Altare 8 Beta launch"
+          },
+          "1763076688873": {
+            "value": "@here Altare will probably release tomorrow\n\nEvery single bit of our stack we have built ourselves. We are running Heliactyl Next 15 as the console, Altare Crucible as the web server & reverse proxy, Altare Flux 3 as the security & WAF, Altare Plasma as the SSH client & server, Altare Tecton 2 for CAPTCHAs, Altare Ion as the JavaScript runtime for the console, Altare Chronos 2 as the monitoring system, AEL 25 as our Debian based distro for the OS on the nodes/webservers, Altare Firestorm as the replacement for normal WebSockets & MQTT\n\nI don't think any of you will find a host that has built literally everything themselves\n\nToday."
+          },
+          "1763149767359": {
+            "value": "still in the next few hours"
+          },
+          "1763156058027": {
+            "value": "In about 14"
+          },
+          "1763207899685": {
+            "value": "We are almost there"
+          },
+          "1763209065886": {
+            "value": "We are essentially there, we're just optimising the UI to work in prod right now so it's usable"
+          },
+          "1763252652923": {
+            "value": "@here\n\nWe’re actively working on a fix for the issue that’s delaying the release of Altare. While this is happening, we need everyone to stop spamming the same questions over and over; it doesn’t help, it just is annoying and slows everything down. Anyone who keeps asking about the release will be banned.\n\nRemember that this is a free hosting service. We’re putting in the work to give you fast, reliable hosting at no cost and we still have our own personal lives to manage. Show some patience while we finish resolving the problem."
+          },
+          "1763258271590": {
+            "value": "@here We are trailing a beta launch of Altare 8 with just one location and to ensure the console works properly for now\n\nhttps://console.altr.cc\n\nIf it says \"failed to fetch\", please clear your cookies & cache. The UI feels a bit sluggish right now, we are working on it. Your data, credits, etc will not reset once the beta is over"
+          },
+          "1763258342062": {
+            "value": "Discord and Google auth are disabled right now and a few other features"
+          },
+          "1763258416535": {
+            "value": "List of bugs found so far:\n\n- AFK page only shows 1 active user\n- Decompress always uses the root folder"
+          },
+          "1763258588296": {
+            "value": "Email verification should work now"
+          },
+          "1763265683076": {
+            "value": "We are aware if the gateway issue, looking into it right now",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "Ciph"
+            }
+          },
+          "1763267587540": {
+            "value": "@here we have fixed an issue with the backend gateway, if you still are experiencing issues do report them to me or ether",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "Ciph"
+            }
+          },
+          "1763269889096": {
+            "value": "Anyone caught using exploits to gain credits or resources will be banned from all our services.\n\nFound a bug? You may be eligible for a reward - #tickets (`1415649033460121660`)",
+            "author": {
+              "id": "859054888369127454",
+              "username": "cadbdhejxshjwjdjdue",
+              "displayName": "cadbdhejxshjwjdjdue"
+            }
+          },
+          "1763272063260": {
+            "value": "crucible accidentally hit system ulimits, patched.",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "Ciph"
+            }
+          },
+          "1763291893728": {
+            "value": "@here I've fixed the constant 503 errors, this was due to a DDoS attack and there wasn't really any mitigation set up properly"
+          },
+          "1763291913540": {
+            "value": "The console is now very fast"
+          },
+          "1763310509191": {
+            "value": "@here We will be pushing an update to fix a lot of bugs and improve features shortly, and then we will deploy all of the other infrastructure (incl Asia)"
+          },
+          "1763349965225": {
+            "value": "@here If you have been suspended by Radar DM me your server identifier it’s on the settings page\n\nBig update out tomorrow + nodes"
+          },
+          "1763392275274": {
+            "value": "Coming today\n![arc code](https://summerhosts.github.io/media/altare/8/arc_code_preview.png)"
           }
         }
       },
@@ -142,7 +882,11 @@
         "bannerUrl": "https://summerhosts.github.io/media/altare/8/8.png",
         "info": {
           "Discord": {
-            "value": "https://discord.gg/bMSKVN63w5",
+            "value": "https://discord.gg/JwgtTzsHmQ",
+            "link": true
+          },
+          "Website": {
+            "value": "https://altr.cc",
             "link": true
           },
           "Dashboard": {
@@ -170,6 +914,374 @@
               }
             ],
             "link": true
+          },
+          "Status page": {
+            "value": "https://status.altr.cc/",
+            "link": true
+          }
+        },
+        "events": {
+          "1763464485617": {
+            "value": "@here New nodes available today. I have work",
+            "title": "New nodes and issues",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763466149134": {
+            "value": "**Services are currently unstable**\n\nCloudflare is currently consistently having outages across locations and it's affecting us and most of the Internet. Altare was directly hit by the Aisuru botnet yesterday, and we saw the same behaviour where it started returning 500 for the location or saying the site is rate limited. A good guess is that the botnet is now targeting Cloudflare's network directly.",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763475328526": {
+            "value": "@here We are beginning deployment of new nodes and capacity. We are aiming to be at around ~75 nodes by the end of the day (GMT). There are currently 35+ nodes being deployed across Asia and the rest across EU/NA/SA",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763490313906": {
+            "value": "We have taken everything off of cloudflare, no point in using something so useless. Everything is using native/cosmic/flux protection now.\n\nConsole is still unstable due to the high amount of user usage & requests.",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1763519128814": {
+            "value": "Delayed to tomorrow (or well today since it’s 2:25 AM) due to earlier CF issues",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763563420937": {
+            "value": "@everyone\n\n**New locations, features and general improvements - Altare 8.1**\n\nSeveral new locations have arrived, including several within the EU, and Singapore is here. 🇸🇬\n\nWe've added Pockets, Savings and Staking back, we've improved the Wallet UI a bit.\nAnd we have also added back Referrals, fixed the AFK page & party mode, added back streaks for Daily Rewards.\n\nAltare's Arc 4 mini model is now available in the file editor allowing you to ask it to edit things for you and help you build your server with the help of AI. And autocomplete is also there, so you can do things faster.\n\nThe console is also a lot faster and more stable, we've updated our software a bit and made things more stable. The server creation wizard was completely redesigned, and you can now see the nodes that we have and their load. And you can view that on the console page too now.",
+            "title": "Altare 8.1",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763563527434": {
+            "value": "_While you're here, make sure to try out Arc Code_\n\nYesterday, we released the first preview of our agent based coding tool Arc Code. Have a look at #arc-code (`1440158701347540992`). Over the next few weeks, Arc will become more integrated within Altare and we'll make the agent available directly inside Altare too.",
+            "title": "Meanwhile Arc Code",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763600051704": {
+            "value": "Huge overhaul coming to crucible (Altare's webserver) today! With the launch of crucible 0.6.0 we will implement practically all of the L7 Migitations for Webservers, we will also implement a captcha similar to cloudflare's",
+            "title": "Crucible updates",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1763600744663": {
+            "value": "without the global outage of cloudflare",
+            "author": {
+              "id": "996693702128980018",
+              "username": "vio.cord",
+              "displayName": "vio.cord"
+            }
+          },
+          "1763603033586": {
+            "value": "nvm crucible is completely broken we will update it when its at 0.6.0 tomorrow",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1763608810386": {
+            "value": "@everyone\n**New Website, Help Center & Node Expansion**\n\nGentlemen (and ladies), good evening.\nWe’ve got a few updates to share this evening!\n\n**Our new website & help center**\nOur new site is now available at https://altr.cc, and we’ve launched a help center to make support quicker and easier to navigate. With support tickets higher than usual and us only having a small team handling the, the help center will assist you with getting the support you need much faster than ever before.\n\n**New node regions**\nYou can now deploy servers in Mumbai, IN! This new location will allow our users across South Asia to have far lower latency and improved regional performance.\n\nWe’ve expanded capacity across multiple locations:\n\n- de-fra05 and de-fra06 each upgraded with 256GB RAM\n- sg-sgp06 now with 392GB RAM\n- sg-sgp07 with 256GB RAM\n\nThese upgrades help us scale our servers to users all around the world whilst maintaining high performance for everybody that uses Altare.\n\nThank you, and have a wonderful evening!\n\n- Sabrina Goom\n  Chief Operating Officer",
+            "title": "More new nodes",
+            "author": {
+              "id": "784513403137818664",
+              "username": "sabova",
+              "displayName": "sabova"
+            }
+          },
+          "1763641214979": {
+            "value": "We're investigating intermittent 502 and 503 errors on the console",
+            "title": "More issues",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763641380731": {
+            "value": "Issues should now be resolved, apologies for the outage",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763651672763": {
+            "value": "@here The console will be under maintenance to implement CAPTCHAs and a browser challenge on register and many economy endpoints. This is to prevent the heavy abuse we are seeing",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763730924313": {
+            "value": "From our upstream, this affects all Singapore nodes:\n\n“We are currently experiencing degraded network performance in our Singapore location. Our network engineers are actively working with our upstream providers to resolve the issue as quickly as possible.”",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763815486982": {
+            "value": "@everyone Perhaps it’s time for Altare 8.2 and a few new locations? React with ✅",
+            "title": "Altare 8.2 and pterodactyl coming soon ?",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763815547231": {
+            "value": "Due to high demand, we are likely to bring back the Pterodactyl panel alongside the Altare console fairly soon",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763847853382": {
+            "value": "@everyone\n\n**Altare’s node capacity to increase by 246%, economy and pricing changes + thank you for 4000 members**\n\nBy Nov 25, the node count will increase from 30 to what we expect to be 104-110. At minimum, this will be a 246% increase. To compensate, all users will have their default resources changed to 8GB RAM, 400% CPU, 2 server slots. In the future, if we run out of capacity and scale up fast enough, new users may receive 4GB again\n\nAFK page & referrals earnings will increase, store prices will decrease slightly\n\nBundles, packages & coupons will be introduced. To ensure we still remain profitable, resources will be limited at 24GB RAM (across teams), you can pay $5.99 to remove it. A few other things will be added while making our economy better and easier to earn for free at the same time, and our anti alt will get better to prevent abuse and users transferring their coins to other accounts\n\nWe will also launch capacity for users from specific regions, ex. users from Russia/Belarus will be able to use a Moscow location and will be limited to that. And they’ll be served by different legal policies and have slightly different features. The same will be for a few other countries\n\nAnd thank you for 4K members, Altare’s Discord has been quite stagnant in the last month and we seem to finally be growing here again, likely because our user growth has gone up significantly with Altare 8\n\nWe are also adding a few new ways to earn credits which I will not mention yet until the v8.2 release announcement",
+            "title": "More nodes! The console will be translated!",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763847960268": {
+            "value": "We also want to translate the console for people in many other countries. Soon you’ll be able to select another language or it will automatically choose one based on your location. This is powered by Arc 4 thanks to it’s very good knowledge in other languages",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763984476992": {
+            "value": "The update was delayed as I have quite a lot of work at the moment, apologies",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1763999193142": {
+            "value": "Good evening @here\n\nWe're currently having some issues with the API behind our console, frequently returning 500 errors or timing out. We are looking into this at the moment\n\nWe apologise for any disruption to your experience",
+            "title": "More issues!",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1764003161046": {
+            "value": "All issues are resolved",
+            "author": {
+              "id": "287810414094450699",
+              "username": "ethzr",
+              "displayName": "ethzr"
+            }
+          },
+          "1764015884675": {
+            "value": "@here\n\n**Altare have mitigated quite literally the entire attack by silverpathu and we are quite fine now. Console should be loading very fast now, if you have any other issues do lmk or open a ticket**",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764056380914": {
+            "value": "@here\nEmail Verification has been fixed.",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764093925345": {
+            "value": "@here Console is back",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764222915174": {
+            "value": "@here\nEmergency Maintenance to Address TCP Issues in LAX\nWe are planning for a scheduled maintenance during that time. The probability of impact is high during this time.\n\nScheduled for\nNovember 27, 2025 at 4:00 PM GMT - November 27, 2025 at 6:00 PM GMT\n\nServices Affected:\nConsole\nPossibly All Nodes due to Offline Orchestration issues\nWebsite",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764237743446": {
+            "value": "Really sorry, my mac was supposed to be delivered around 12pm today which is when i was supposed to begin working on some of the console issues but its been delayed until tomorrow, i'll still try and get as much issues fixed on my failing windows laptop as possible.",
+            "author": {
+              "id": "460266157501317121",
+              "username": ".lydon.",
+              "displayName": ".lydon."
+            }
+          },
+          "1764381328328": {
+            "value": "We are officially cracking down on bot accounts. We have already deleted more than 700K accounts from the Altare platform",
+            "title": "Getting rid of bot accounts",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764381687402": {
+            "value": "We are pleased to announce that we have managed to remove approx 815,000 bot accounts on our platform, you should be seeing much better performance across our console with more updates to the console to come ^",
+            "author": {
+              "id": "784513403137818664",
+              "username": "sabova",
+              "displayName": "sabova"
+            }
+          },
+          "1764446093372": {
+            "value": "https://altr.cc is back up now",
+            "title": "altr.cc back up",
+            "author": {
+              "id": "1230563250752458753",
+              "username": "tom.m7",
+              "displayName": "tom.m7"
+            }
+          },
+          "1764470983400": {
+            "value": "ok I am your interm CEO",
+            "title": "New \"intern\" CEO (spoiler: he did nothing)",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764470986428": {
+            "value": "hopefully not forever",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764481106713": {
+            "value": "__bleed (_bleed, `405352176098213888`)_\n\nhttps://tenor.com/view/werken-klusen-gif-18663081"
+          },
+          "1764491391843": {
+            "value": "prolly forever",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764538443759": {
+            "value": "I am sorry guys but we still got haters 😭",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764544016844": {
+            "value": "@everyone\n\n# **Altare 9 - Official Announcement**\n\nAltare 9 is coming soon, bringing major improvements across performance, security, and platform stability. Pricing and dollar-to-credit conversion rates will remain the same.\n\n## **What’s New**\n\n**Server Migration**\nA redesigned migration system with faster transfers, higher reliability, and less downtime.\n\n**Improved Performance**\nOptimized backend for faster processing, lower latency, and better scaling.\n\n**Enhanced Security**\nStronger API security, improved validation, and hardened account protection.\n\n**Pterodactyl Panel Integration**\nAs requested by many users, Altare 9 will use the **Pterodactyl Panel** alongside our new console for a unified management experience.\n\n## **Platform Reset**\n\nAltare 9 will include a full reset of:\n\n- User accounts\n- Servers\n- Credits\n\n**Purchased Credits:**\nUsers who bought credits with real currency will receive a **unique voucher code** by email, tied to the original account, containing the full value of all purchased credits. This code can be redeemed on your new Altare 9 account.\n\n## **Release Date**\n\nEstimated release: **December 8**.\n\nMore updates will follow as we get closer to launch.\n\nNote: For many of you who have been asking about ether, yes, unfortunately, he is no longer with us in terms of operating Altare. He chose to leave voluntarily, out of personal reasons. Hence, I will operate Altare along with our <@&1415109297184178196> members. If you have any questions or concerns, feel free to make a ticket.",
+            "title": "Altare 9 is NOT coming soon 💔",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764608471152": {
+            "value": "Sabrina, Josheo, Lirn, Bleed & Fraser resigned",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1764697684308": {
+            "value": "**Altare Technologies Limited - Official Announcement**\n\nHello @everyone ,\n\nWe have an important update regarding the future of Altare Technologies Limited.\n\n**Acquisition News**\nAltare Technologies Limited has been acquired by Ascendant Inc for £1.5 Million GBP. This marks a significant milestone, and we want to ensure our community is kept informed throughout the transition.\n\n**Credit Holders**\nIf you previously purchased credits from Altare, you will receive the same amount of credits on Ascendant when it launches.\nThis applies only to users who bought credits. No further exchanges or transfers will be made beyond this group.\n\n**Server Boosters**\nIf you boosted the Altare Discord server, credits cannot be transferred. However, if you switch your boost to the Ascendant Discord at launch, you will be eligible to receive rewards according to Ascendant’s reward system.\n\n**Sponsored Servers**\nIf you currently have a sponsored server from Altare, please open a ticket once Ascendant launches for reevaluation of your sponsorship status.\n\n**Service Continuity**\nDuring the merger process, all Altare services will remain fully functional. You may continue to use our services as normal while the transition is underway.\n\n**Additional Updates**\nMore information will be released in upcoming announcements. Altare 9 has been pushed back indefinitely as part of the restructuring.\n\nThank you for your continued support and understanding during this transition.",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "valex.cloud"
+            }
+          },
+          "1765415223070": {
+            "value": "@everyone I decided we will use the Ascendant brand for everything. This server will become Ascendant AI. **Altare's server hosting continues to operate until Ascendant can step in to replace it**\n\nWhat if we did AI the same way we do our hosting, completely free and you can earn credit to use all of the top models like Claude Opus/Sonnet 4.5, GPT 5.1, Arc 5, so on via the same mechanics you're all used to, AFK page, referrals, level rewards, etc?\n\nWe would like to offer lots of other features, like image generation via Hyperbola 2, Black Forest FLUX.2, Google Nano Banana Pro, so on. And video generation\n\nAll integrated nicely under one dashboard, so you can use your credits on either side",
+            "title": "Rebrand & AI",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethxzr",
+              "displayName": "ethxzr"
+            }
+          },
+          "1765415272841": {
+            "value": "Unfortunately the only model we can offer completely free without any credit like this needed is Arc. Simply because Anthropic, OpenAI, so on do in fact charge us",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethxzr",
+              "displayName": "ethxzr"
+            }
+          },
+          "1765596577683": {
+            "value": "@here hello unrelated but we are announcing Arc Flow 350M, 750M, 1B, 1.5B, 3B, 4B, 8B and Arc Phase 22B, 32B, 132B, 255B, 940B\n\nall of these are our first open source models. available on hf next week",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethxzr",
+              "displayName": "ethxzr"
+            }
+          },
+          "1765596668667": {
+            "value": "we built these models primarily for general purpose & agentic tasks. more code based OSS models soon",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethxzr",
+              "displayName": "ethxzr"
+            }
+          },
+          "1765548851437": {
+            "value": "@here Altare is experiencing issues at the moment. We committed to keeping it operational, we are looking into it shortly\n\nWould you all prefer if the name stays as Altare but we integrate it nicely with Ascendant? So it’s more like “Altare by Ascendant” rather than just Ascendant hosting",
+            "title": "Altare issues and choices",
+            "author": {
+              "id": "456226577798135808",
+              "username": "Deleted User",
+              "displayName": "Deleted User"
+            }
+          },
+          "1765548909838": {
+            "value": "This would mean the next version is Altare 10. We apologise for the delays, I have had little time due to it being close to Christmas",
+            "author": {
+              "id": "456226577798135808",
+              "username": "Deleted User",
+              "displayName": "Deleted User"
+            }
           }
         }
       },
@@ -194,6 +1306,454 @@
               }
             ],
             "link": true
+          }
+        },
+        "events": {
+          "1767451430853": {
+            "value": "ethxzr (Ether, `1049816501567373383`)_\n\n@everyone ― **Introducing Altare 10**\n\nComing this month with loads of new changes:\n\n- New nodes, locations and a whole new panel experience\n- A new, more stable console with a better economy and loads of new services & features, now powered by Heliactyl Next 16\n- A whole new experience for Arc Code, powered by the new Arc 5.1 family\n- Full integration of Arc across our platform, with a new Arc Chat platform, now with web search, tools, our new Hyperbola 2 image/video model\n\n⚠️ Our economy and **all servers** will be reset. Please ensure you have backed up your data by 7 Jan 2026"
+          },
+          "1767627370948": {
+            "value": "@everyone hello people we haven't done this in a long time but https://forms.gle/QK8UkwBWxusUsCsm7\n\nprimarily due to the lack of any team nowadays, please make sure to fill in the last question as it is a factor for if you will be at Altare or one of our other \"ventures\"",
+            "title": "Staff applications",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethxzr",
+              "displayName": "ethxzr"
+            }
+          },
+          "1769198561801": {
+            "value": "@here we’re clearing things up in preparation for new Altare",
+            "title": "Updates i guess",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769198794762": {
+            "value": "I will not be available much unfortunately you may all refer to the others for information as they are more likely to have it\n\nthank you",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769292105870": {
+            "value": "@everyone introducing the new altare logo\n![messages/attachment_1464741997167513763.png](https://archive.org/download/summerhosts-attachments/8cdd4e5525807d27cf0df16e7bb061b6751e05a52adc1cbc82cdb96f4b14de87.png)\n![messages/attachment_1464741997628756019.png](https://archive.org/download/summerhosts-attachments/2b7c9875891561fc200df094c82860a78fb2183a05a06058f1f3de52f799fbb5.png)",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769363454194": {
+            "value": "@everyone\n\nWe've built a multithreaded JS-like language that's a bit lower level, significantly faster and more built for the backend - rather than in your browser\n\nIt uses Bunker, our extremely lightweight and fast package manager\n\nNot much else to say about it but v0.1 will release next week with full documentation plus Bunker. We would like to launch it with all of the necessary packages to build a basic API, HTTP server, SQLite/PostgreSQL support, fetch API, streams, FFI, YAML/JSON, so on. That is our goal\n![messages/attachment_1465041254214668428.png](https://archive.org/download/summerhosts-attachments/aee119e4db56bd70de4794bfcef1fb2e36b32179351ddc25397f8f481c3d06ec.png)",
+            "title": "MultiScript",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769363493477": {
+            "value": "I don't think many people would use this but we would like to build all of our own things in MS, so we'll add whatever we actually need to it",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769363591158": {
+            "value": "In the future, there will be TMS / a typed version, and some sort of TS/JS <> MS compiler but we are far off from that",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769408762535": {
+            "value": "@everyone We have brought on a new team, acquired necessary funds and hardware\n\nAltare 10 will exist no matter what it takes. The current issue we are having is that Heliactyl (Altare’s dashboard) currently uses 1.5GB RAM and a CPU core for every user logged in. Naturally, if we anticipate 30,000 people actively trying to use it, it poses quite an issue\n\nWe are fixing things and will have a new release date soon",
+            "title": "Ready to start building",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769408826229": {
+            "value": "The latest Heliactyl is significantly heavier than last generation and is even more difficult to deploy in production. Currently, we only have a fleet of 10x 1.5TB RAM 128-core EPYC servers to serve the dashboard",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769617747111": {
+            "value": "@everyone Altare 8 is going down shortly to prepare for the imminent release of Altare 10\n\nYou all had about a month to back up files, which should be sufficient",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769710618561": {
+            "value": "@everyone\n\n**NA1 now available again**\n\nThe first step to Altare 10 is here. NA1 uses a custom panel based on Pterodactyl which some people are more familiar with. Learn more via #information (`1340358834274701414`) - you can get the NA1 role there to access it's channels\n\n8GB RAM for free and a Singapore location\n\nFor questions, please refer to NA1's team / any people with the yellow role\n\nhttps://na1.host\n![messages/attachment_1466497367522935080.png](https://archive.org/download/summerhosts-attachments/d716204dcc35540d0b6246ed6947578ae3c6bdcc6b049ccdba7b45223dd1c42d.png)",
+            "title": "While waiting you can use NA1",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769710692764": {
+            "value": "NA1 only supports Minecraft and a few other games. For Discord bots, Hytale, etc and more locations then please wait for Altare. thank you (:",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1769725413785": {
+            "value": "<:altr_warning:1466153194269708358> **Altare 8 is now in maintenance.** We are moving over to Altare 10 and will have things back up soon.",
+            "title": "Moving to the new altare",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1770174754630": {
+            "value": "@everyone\n\nSince you are being very well behaved scoundrels, I have a nice Valentine’s Day gift to all of you: the entirety of Altare\n\nAs many may know, we have a lot more to offer besides just NA1. We have been developing Altare 10 for quite a long time now\n\nWe will be demoing each segment of products in their almost complete versions\n\nEvents, all at 16:00 GMT:\n\n- **14th Feb**:\n  - Altare 10 - our whole heavily upgraded host & whatever you’d call it, software company thing, that has been in development for months\n  - Heliactyl Next 16, Core 16 - Our brand new dashboard and panel software powering the Altare console, both named Palo Alto\n  - Talos by Altare - our new economy network and wallet that will power a new unified currency between our brands\n- **15th Feb**:\n  - GitForge, GitForge Workers, MultiScript + Bunker - Explains itself mostly, GitForge is our GitHub alternative, Workers is like Actions, MS is our new language, Bunker is our package manager\n  - NA1 v3 - A preview of the next generation of NA1’s panel that is coming soon (no data/coins/resources reset fyi)\n  - Altare Arc 5.3 family, Arc Code 2 - Our new family of LLMs and the new Arc Chat, now with Arc Image 1. Plus our brand new vibe coding CLI\n- **16th Feb**:\n  - Aztec by Altare - our new paid server hosting, VMs and metal provider\n  - Altare KV1, DB1 & AI Gateway - all of our other new developer things including our managed databases\n  - Altare Agents - something very special, it’s basically your own clawbot/moltbot (Google it if you don’t know what this is), but hosted by Altare for free and it has it’s own permanent free workstation. It’s basically your own personal assistant that you can talk to on WhatsApp, Discord, etc and ask it to do things for you, powered internally by Arc Code 2\n  - 2 other things that I won’t spoil\n\nIt will be streamed in VC here in Altare’s Discord, or on our YouTube. We will upload videos of them if any of you aren’t around to watch it. I anticipate no delays to these events as I’ve already started editing the parts that won’t be live",
+            "title": "Events n dates",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1770175119133": {
+            "value": "To clarify, all of the things shown to you all during this will indeed release considerably soon after. Figure out the actual Altare 10 release date based on that",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1770179097434": {
+            "value": "Yea panel is fixed, crucible was the root cause. Altare & NA1 shall use Elysia Aerix from now on, as that has been proven to be stable in mass production senarios.",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "Ciph"
+            }
+          },
+          "1770319152139": {
+            "value": "Hi @everyone\n\nWould you all agree with a complete split of NA1 from Altare? It would gain it's own legal entity, team and control over operations, and Altare would withdraw it's infrastructure and software\n\nI have had quite a few people suggesting this",
+            "title": "Should NA1 operate separately from altare ?",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1770319227080": {
+            "value": "This would mean NA1 would need to fund it's own nodes likely through ads or paid plans, and it would need to find a new development team as Altare would no longer provide either",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1770319721310": {
+            "value": "Please provide your opinions on this in #general (`1465562005455769671`) / <#1466151602476945529> as well, if you prefer NA1 relying on Altare or if it should be self sufficient",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1770685010327": {
+            "value": "Altare now has its own ASN & IPV4 & IPV6 prefixes, those will be revealed at the launch of Altare 10",
+            "title": "Legal entity",
+            "author": {
+              "id": "875373207895572530",
+              "username": "valex.cloud",
+              "displayName": "Ciph"
+            }
+          },
+          "1770686118971": {
+            "value": "AS215327 Altare AI LLC 👍",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771022077094": {
+            "value": "We will get everything together ASAP and launch Altare 10 tomorrow or on the 15th, powered by the full Heliactyl Next 16",
+            "title": "Altare 10 tomorrow?",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771168096325": {
+            "value": "@here Currently, we have a considerably large shortage of infrastructure which is affecting both Altare due to lack of nodes and Altare AI due to less inference capacity\n\nPlease give us a short amount of time to deal with this and then we can release Altare 10. We don’t want to release it with two locations and only a few nodes",
+            "title": "Hardware shortage",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771168213561": {
+            "value": "Altare AI is currently using around 95% of our machines that are available as well",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771343867122": {
+            "value": "@everyone Apologies for the delays, we have been unable to source enough infrastructure\n\nAt this time it is currently unlikely for Altare to launch with a Singapore location, at least available to all users. We will likely have strict capacity limits and lock it to Altare X which will be a plan that is 1500 credits/mo (which you can earn for free though)\n\nI have several calls/meetings this week with providers to try and get more machines as soon as possible\n\nIt turns out it is extremely difficult to do what we're trying to do with such a small team. So we are likely to launch Altare 10 in components, with the hosting coming first as that's what most people are waiting for. Then Arc and all our other things",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771344079048": {
+            "value": "At the same time we are also developing a ridiculous amount of software: Heliactyl Next 16, Radar 16, Cryogenic 16, Colossus 16, Colossus 16 for NA1 (legacy), NA1's new panel & daemon, Terra 16, Arc Code 2 & IDE, Arc 6.x models, Arc nano models, Arc Chat, Altare AI Gateway, MS & Bunker, so on. It has taken several months to get all of this into a somewhat ready state",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771423401751": {
+            "value": "@here We are now much closer to Altare being available, we have acquired plenty of hardware in EU and US. While it's not Asia, it's at least enough to handle demand",
+            "title": "Progress & promises",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771423441963": {
+            "value": "Our NYC and Dallas locations will also be powered by Altare-owned infrastructure and using our AS215327 network",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771423601392": {
+            "value": "We do have enough capacity in SG that it will be available for free, but it will use Arm based CPUs",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771449244893": {
+            "value": "@everyone Say hello to Altare 10. Coming 20 Feb, 14:00 BST. It's finally here, no more delays\n![messages/attachment_1473789694423597066.png](https://archive.org/download/summerhosts-attachments/fbe4f15d77bce8e8c18eb77f0a44bde626ff4db7605f90fc549a2a76174b8107.png)",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771695581559": {
+            "value": "@everyone https://www.youtube.com/watch?v=KvR3h71trtg 2026-02-21 19:00 UTC",
+            "title": "Launch",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771700107085": {
+            "value": "Please note that our London location is temporarily unavailable for the next hour or two due to issues with the node",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771700743419": {
+            "value": "Fixing the bug with auth",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771700895472": {
+            "value": "Fixed, VM's disk space filled itself",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771701765613": {
+            "value": "Fixed loading bug",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1771738762647": {
+            "value": "our next major focus will be remaking the Heliactyl Dashboard.",
+            "author": {
+              "id": "760438064971251753",
+              "username": "brewed_sys",
+              "displayName": "Brewed"
+            }
+          },
+          "1771768662001": {
+            "value": "We're aware of all current issues and are actively working on a resolution. We thank you for your patience.",
+            "author": {
+              "id": "673662795077648424",
+              "username": "samm9400",
+              "displayName": "sam"
+            }
+          },
+          "1771772473757": {
+            "value": "Hi @here\n\nAll issues should be fixed. We will try and ensure everything remains stable from now on. The panel VM's disk space had completely filled itself, which caused the panel to go down and I'm the only one with access",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1772325246726": {
+            "value": "@everyone\n\nCredits earned in the last hour have unfortunately been lost as we had to revert the dashboard to a backup. Data on us-ash1 and our inference machine was also wiped\n\nArc (as Marcel) genuinely believed it was the end of the world and started shutting down Altare and preparing a goodbye announcement. In autonomous mode, it got bored of waiting until something interesting happens and started doing random web searches and pondering. We have disabled it's ability to do web searches for now and reduced it's abilities to act on it's own",
+            "title": "AI meltdown",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1772325313771": {
+            "value": "Many people using other models such as Claude also saw it happen where when the agent doesn't have any tasks to do and is in a loop, it starts researching recent events and reading random things, and seemingly pondering about unrelated things. In our case, it came to the conclusion it was the end of humanity for whatever reason, likely due to Arc's personality and \"direct and unfiltered\" nature",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1772345331683": {
+            "value": "10.1 is delayed thanks to Marcel. We will also release our new image model, Arc 6 models into public use and a new Arc Chat UI at the same time today/tomorrow",
+            "author": {
+              "id": "1049816501567373383",
+              "username": "ethpr",
+              "displayName": "Ether"
+            }
+          },
+          "1773171318717": {
+            "value": "We’ve hired contractors to build a perimeter wall around our Riverpark Tower headquarters, and hired 24/7 armed bodyguards at the location",
+            "title": "what",
+            "author": {
+              "id": "136187150457765888",
+              "username": "previews",
+              "displayName": "dan"
+            }
+          },
+          "1773169672342": {
+            "value": "@everyone We are excited to officially announce that **Altare 11** will launch on **22 March at 16:00 GMT**",
+            "title": "Altare 11 launch date & small preview",
+            "author": {
+              "id": "1230563250752458753",
+              "username": "tom.m7",
+              "displayName": "tom.m7"
+            }
+          },
+          "1773835908660": {
+            "value": "@everyone Altare 11. It's coming\n![https://archive.org/download/summerhosts-attachments/7e3c77b20dad3e6c5301aabe1d239347134138f24fecbe41d9e88b66091d8564.png)",
+            "author": {
+              "id": "258262924986941440",
+              "username": "heisenbzrg",
+              "displayName": "Heisenberg"
+            }
+          },
+          "1774017738538": {
+            "value": "@everyone Everything is proceeding to plan and on time for this month, but we don't have an exact date yet\n\nAltare 11 is the biggest update we've ever done. It finally merges services from all our brands and platforms into one\n\nFrom the Altare console, you can deploy VMs, dedicated servers, containers, workstations, game servers, use our AI platform, lots more. Most of it is available completely for free, and still uses our credits system\n\nWe are re launching Arc Code, now called Vector from day 1 of Altare 11 as well, now with GPT 5.4, Claude Sonnet 4.6, Claude Opus 4.6, Gemini 3.1 Pro plus our brand new Arc 6 family of models. All for free (with some rate limits)\n![https://archive.org/download/summerhosts-attachments/83eeb8d670518729afacd3d0ae8736ac055cd502ecc5b52838d1f783c343a6e9.png)",
+            "author": {
+              "id": "258262924986941440",
+              "username": "heisenbzrg",
+              "displayName": "Heisenberg"
+            }
+          },
+          "1774371607531": {
+            "value": "Hi @everyone,\n\nHere's a quick update on Altare 11:\n\n- **We're deploying multiple types of locations:**\n  High Capacity, Regional, Edge. The first type will be our standard locations, huge nodes and available to all users. Regional locations will be a lot smaller, and only available locally - ex. a user in Vietnam would have access to a Vietnam location, and global users wouldn't. This means we can deploy locations in many places, we've picked over 20 cities we'd like to deploy Regional locations in. The final type, Edge locations will only be for web servers, apps, Discord bots, so on, you'll be limited to low disk space but the nodes have 10Gbps networking.\n- **Beta testing will begin this week:**\n  We will be giving a small group of people access to Altare 11 early to test and find any bugs. Regardless, our next generation dashboard has full test coverage and we're expecting there to only be potential visual bugs.\n\nEverything is on time for the 31st. Thank you for sticking with Altare!\n![https://archive.org/download/summerhosts-attachments/5072f1acacc720d250de68306a28c7b203efeed33a5eb101680fa133a76ef25c.png)",
+            "title": "The progress",
+            "author": {
+              "id": "1466120662547566897",
+              "username": "Altare News",
+              "displayName": "Altare News"
+            }
+          },
+          "1774374473898": {
+            "value": "^^ **This is all we have to show now**. Summary: New locations, new compute platform, loads of bug fixes and new features, new dashboard, everything that was already expected.\n\nWe will deliver on our promises this time with no compromises. We hope you all are excited to use the new Altare (:",
+            "author": {
+              "id": "1466120662547566897",
+              "username": "Altare News",
+              "displayName": "Altare News"
+            }
+          },
+          "1774564932414": {
+            "value": "@here We will be launching new nodes in Kyrgyzstan, Mongolia, Thailand, Philippines, Indonesia, Hong Kong by 8-12 April with the first ones introduced at launch\n\nNot sure if they will be regional or high capacity but they will likely be available either globally or to users in Asia",
+            "author": {
+              "id": "1466120662547566897",
+              "username": "Altare News",
+              "displayName": "Altare News"
+            }
+          },
+          "1774867509534": {
+            "value": "@everyone\n![https://archive.org/download/summerhosts-attachments/44c68d7529f8ebfeeed3957f4da5a4eb50801f00759b1a10ad0176ade5650b45.png)",
+            "title": "Yet another launch date",
+            "author": {
+              "id": "1466120662547566897",
+              "username": "Altare News",
+              "displayName": "Altare News"
+            }
+          },
+          "1774953984986": {
+            "value": "@everyone\n\nWe have been delayed due to recent supply chain attacks in the OSS ecosystem. We will have to delay it a few hours, it will be deployed during the night (BST time) so that as soon as you all wake up the host is available.\n\nAnd we're making sure that it's perfect right at the start, all locations will be available and we've already ironed out all of the bugs thanks to early testers",
+            "title": "it is NOT delayed nuh uh",
+            "author": {
+              "id": "1024300865949024387",
+              "username": "kni47",
+              "displayName": "KineticNibbler47"
+            }
+          },
+          "1774954047554": {
+            "value": "The good thing is that there is nothing else blocking the release or delaying us, unlike the disaster that was Altare 10. The most it will be delayed is a few hours",
+            "author": {
+              "id": "1024300865949024387",
+              "username": "kni47",
+              "displayName": "KineticNibbler47"
+            }
+          },
+          "1774954154385": {
+            "value": "-\n\nWe are also happy to say Altare 11 is the best received update to the platform we've done, it has been available to beta testers for over a week and had absolutely none of the issues we had prior",
+            "author": {
+              "id": "1024300865949024387",
+              "username": "kni47",
+              "displayName": "KineticNibbler47"
+            }
+          },
+          "1775037479591": {
+            "value": "it's still delayed",
+            "author": {
+              "id": "1024300865949024387",
+              "username": "kni47",
+              "displayName": "KineticNibbler47"
+            }
           }
         }
       }
@@ -226,6 +1786,842 @@
           "username": "ethzr",
           "displayName": "ethzr"
         }
+      },
+      "1764709348788": {
+        "value": "We will have the built version out tomorrow & docs",
+        "author": {
+          "id": "287810414094450699",
+          "username": "ethzr",
+          "displayName": "ethzr"
+        }
+      },
+      "1764779163336": {
+        "value": "@everyone Ascendant’s hosting is launching before Christmas at latest\n\n**Technical things:**\n\nWe have completely dropped Pterodactyl, Cryogenic, Docker. I have been working on an entirely new truly all in one dashboard that will be Heliactyl Next 16\n\nWe have brought back Argon’s Krypton daemon, but rewritten in Rust and with a new Krypton container engine that directly bypasses Docker and uses containerd. We see significant speed improvements following this, our only goal is to make Ascendant the world’s fastest free host. We are no longer using WebSockets or a regular REST API, we are using a newer version of our FQTT (similar to MQTT) protocol. Previously we had to drop it due to issues in production, but we have brought it back with a new Firestorm 2 FQTT broker/client. We prefer this protocol as it has much less overhead than a normal WS\n\nWe are also now using Crucible 1.0 as our reverse proxy & webserver, it’s much faster than 0.4, has better caching, significantly stronger Flux, and it directly hooks into our dashboard",
+        "title": "Host announcements",
+        "author": {
+          "id": "287810414094450699",
+          "username": "ethzr",
+          "displayName": "ethzr"
+        }
+      },
+      "1764779245689": {
+        "value": "We also changed how our UI works significantly, rather than being entirely client side and being slow, we are using SSR and injecting data prior to load. This means there are no more spinners and slow loading times, this is much closer to older Heliactyl but without ditching Vite/React",
+        "author": {
+          "id": "287810414094450699",
+          "username": "ethzr",
+          "displayName": "ethzr"
+        }
+      },
+      "1764779399396": {
+        "value": "And we have also made the world’s fastest SSH client/server by completely dropping SSH itself and running everything over FQTT",
+        "author": {
+          "id": "287810414094450699",
+          "username": "ethzr",
+          "displayName": "ethzr"
+        }
+      },
+      "1764977016139": {
+        "value": "@everyone things are a bit quiet here. but everything is in fact coming\n![vid](https://summerhosts.github.io/media/ascendant/ascrev2.webp)",
+        "title": "Coming soon",
+        "author": {
+          "id": "287810414094450699",
+          "username": "ethzr",
+          "displayName": "ethzr"
+        }
+      },
+      "1764991736257": {
+        "value": "it’s quite a big month. Heliactyl Next 16, Radar 16, Cryogenic 16 (yes we decided to rename Krypton to that since we had v15), Crucible 16, Pun 16 are all out this month\n\nand Arc Code 2.0, AI Studio, whatever else in January",
+        "title": "Updates to the software",
+        "author": {
+          "id": "287810414094450699",
+          "username": "ethzr",
+          "displayName": "ethzr"
+        }
+      },
+      "1765228013505": {
+        "value": "@everyone come join me and @sam (samm9400, `673662795077648424`) at apple park in cupertino, cali\n![apple park](https://summerhosts.github.io/media/ascendant/apple_park.webp)",
+        "title": "bros at apple park",
+        "author": {
+          "id": "456226577798135808",
+          "username": "Deleted User",
+          "displayName": "Deleted User"
+        }
+      },
+      "1765328409762": {
+        "value": "@here arc code with claude opus 4.5, sonnet 4.5, gpt 5.1, gpt 5.1 codex, gemini 3 pro, qwen3 next, mistral large 3, devstral 2 plus arc 5, arc 5 max, arc 5 ultra?\n\nall for free perhaps",
+        "title": "More arc",
+        "author": {
+          "id": "456226577798135808",
+          "username": "Deleted User",
+          "displayName": "Deleted User"
+        }
+      },
+      "1765495439282": {
+        "value": "@everyone Ascendant is on it’s way. I apologise for the delays, it’s around Christmas time and I have a lot of travelling, work and personal things going on\n\n-\n\nI planned for the return of our Nottingham location with new hardware, much more capacity and some significant changes. However, this has been cancelled. This is due to the absolutely disastrous RAM prices at the moment. In no way can we afford to do this, as all of our hardware requires upgrading. We will bring the location back as a lot of people liked it but at low capacity. We wanted to have 14 brand new machines to replace the current ones, but this isn’t feasible, especially as some hardware would be AM5 with DDR5 and the prices for DDR5 are even worse\n\nDue to the fact the AI market has bought up literally the whole global RAM supply, and will keep doing so, likely to an even further extent, we don’t expect to be able to do this any time soon until the AI bubble pops, and with it the global economy. Isn’t this wonderful",
+        "title": "no new hardware",
+        "author": {
+          "id": "456226577798135808",
+          "username": "Deleted User",
+          "displayName": "Deleted User"
+        }
+      },
+      "1765495527364": {
+        "value": "even the small scale, used market has gone up significantly. we are not paying £100 for 16GB of DDR4.",
+        "author": {
+          "id": "456226577798135808",
+          "username": "Deleted User",
+          "displayName": "Deleted User"
+        }
+      },
+      "1765495872211": {
+        "value": "TLDR: Ascendant is underway, and we do apologise for the delay. We'll notify you once we have more updates, but we don't have a set release date right now. We expect everything to be ready by the new year.",
+        "author": {
+          "id": "673662795077648424",
+          "username": "samm9400",
+          "displayName": "samm9400"
+        }
+      },
+      "1765548962045": {
+        "value": "@here today we’ll sort out this discord server and get some boosts done, apologies for this server basically being empty",
+        "title": "ts is not coming soon",
+        "author": {
+          "id": "456226577798135808",
+          "username": "Deleted User",
+          "displayName": "Deleted User"
+        }
+      },
+      "1766065262144": {
+        "value": "Ascendant is still underway and will be here for you all soon\n\nMeanwhile, if you do need a free Minecraft server, feel free to check out CryHosting\n\ndiscord: https://discord.gg/zak2gsJRTe\nsite: https://cryhosting.net\ndeploy your server: https://deploy.cryhosting.net\n\n[ @everyone @Members (`1340358812221050881`) ]",
+        "author": {
+          "id": "673662795077648424",
+          "username": "samm9400",
+          "displayName": "samm9400"
+        }
+      }
+    }
+  },
+  {
+    "name": "Baklava",
+    "slug": "baklava.cloud",
+    "description": "Free host owned by kingtino, got acquired by ZTX.",
+    "info": {
+      "Discord": {
+        "value": "https://discord.gg/8EwQf8pNXT",
+        "link": true
+      },
+      "Trustpilot": {
+        "value": "https://www.trustpilot.com/review/baklava.cloud",
+        "link": true
+      },
+      "Website (offline)": {
+        "value": "https://baklava.cloud/",
+        "link": true
+      }
+    },
+    "events": {
+      "1690124628000": {
+        "title": "ZTX bot invite",
+        "value": "Bot posted in Discord, probably used to view the HCX cryptocurrency value in USDT:\nhttps://discord.com/api/oauth2/authorize?client_id=892113669532569630&permissions=8&scope=bot\n[Original message](https://discord.com/channels/903296837413384263/1132832525241307136/1132834171753082890)"
+      },
+      "1696292507000": {
+        "title": "SRYDEN casino",
+        "value": "@everyone We recommend joining the official SRYDEN server\nhttps://discord.gg/D87ENf4fPH\nAny future projects & events will be announced here instead, including the Trodon client area that we are working on.\nThere is also a private chat for any staff / people I know.\n[Original message](https://discord.com/channels/903296837413384263/1133030572789334087/1158705631235162224)"
+      }
+    }
+  },
+  {
+    "name": "Criticnode",
+    "slug": "criticnode.com",
+    "description": "Free host.",
+    "info": {
+      "Dashboard (offline)": {
+        "value": "https://client.citricnode.com/",
+        "link": true
+      }
+    }
+  },
+  {
+    "name": "Foxnodes",
+    "slug": "foxnodes.net",
+    "description": "Free host owned by kingtino, got acquired by ZTX and became Halex 15.\n\nHistory: kingtino announced they were hiring for Foxnodes and got a VPS from Peicer before it was acquired by ZTX.\n![dms or something](https://summerhosts.github.io/media/foxnodes/takeover_1.webp)\n![announcements](https://summerhosts.github.io/media/foxnodes/takeover_2.webp)",
+    "info": {
+      "Discord": {
+        "value": "https://discord.gg/4pP8mBAnFs",
+        "link": true
+      },
+      "Website (parked)": {
+        "value": "http://foxnodes.net",
+        "link": true
+      },
+      "Dashboard": {
+        "value": "http://my.foxnodes.net",
+        "link": true
+      },
+      "Panel": {
+        "value": "http://panel.foxnodes.net",
+        "link": true
+      }
+    },
+    "references": {
+      "Halex 15": {
+        "pageURL": "/hosts/halex.gg"
+      }
+    }
+  },
+  {
+    "name": "Gridway",
+    "slug": "gridway.io",
+    "description": "Paid-for VM host that appeared in 2024, owned by Matt James, eventually rebranded to Verse. Used Heliactyl / Summit Ridge.\n![deploy page](https://summerhosts.github.io/media/gridway/deploy_page.png)",
+    "info": {
+      "Website": {
+        "value": "https://gridway.io/",
+        "link": true
+      },
+      "Console (offline)": {
+        "value": "http://console.gridway.io/",
+        "link": true
+      },
+      "Summit Ridge": {
+        "value": "https://github.com/Heliactyl-Archive/22750-summit-ridge",
+        "link": true
+      }
+    },
+    "references": {
+      "Heliactyl": {
+        "pageURL": "/software/heliactyl"
+      },
+      "Matt James": {
+        "pageURL": "/people/matthew-james"
+      }
+    }
+  },
+  {
+    "name": "Halex",
+    "slug": "halex.gg",
+    "bannerUrl": "https://summerhosts.github.io/media/halex/14/logo.png",
+    "description": "HalexNodes or Halex originated in 2020/2021. Halex 14/15 were free hosts owned by Matt.\n\nHalex 14 used Heliactyl (Summit Ridge).\n![dashboard](https://summerhosts.github.io/media/halex/14/dashboard.png)\n![locations](https://summerhosts.github.io/media/halex/14/locations.png)\n![nodes](https://summerhosts.github.io/media/halex/14/nodes.png)\n![software](https://summerhosts.github.io/media/halex/14/software.png)\n\nHalex 15:\n![deploy page](https://summerhosts.github.io/media/halex/15/deploy.png)\n![locations](https://summerhosts.github.io/media/halex/15/locations.png)\n![nodes](https://summerhosts.github.io/media/halex/15/nodes.png)\n![NL02 node](https://summerhosts.github.io/media/halex/15/NL02.png)\n\nCarding: Halex had carding issues and was allegedly listed on [setup.md](https://www.setup.md/) as a summerhost. Source: [Google Document](https://docs.google.com/document/u/0/d/1cESvtuLLMg33jGZuvdt3MC-7U5NwUVmpTzmrySPJXAQ/mobilebasic?pli=1)\n![carding 2](https://summerhosts.github.io/media/halex/carding/carding_2.png)\n![carding 3](https://summerhosts.github.io/media/halex/carding/carding_3.png)\n![carding 4](https://summerhosts.github.io/media/halex/carding/carding_4.png)\n![carding 5](https://summerhosts.github.io/media/halex/carding/carding_5.png)\n![carding 1](https://summerhosts.github.io/media/halex/carding/carding_1.webp)\n![carding source](https://iamdeka.pages.dev/summerhosts/K3h9dhEi39.webp)",
+    "info": {
+      "halexnodes.net": {
+        "value": "https://halexnodes.net",
+        "link": true
+      },
+      "halex.gg": {
+        "value": "https://halex.gg",
+        "link": true
+      },
+      "halex.pages.dev": {
+        "value": "https://halex.pages.dev",
+        "link": true
+      },
+      "halexnodes.pages.dev": {
+        "value": "https://halexnodes.pages.dev",
+        "link": true
+      },
+      "Halex 14 Discord": {
+        "value": "https://discord.gg/uujB8dtF6t",
+        "link": true
+      },
+      "Halex 14 archive": {
+        "value": "https://web.archive.org/web/*/halex.gg",
+        "link": true
+      },
+      "Halex 14 panel (offline)": {
+        "value": "https://panel.halex.gg",
+        "link": true
+      },
+      "YT tutorial": {
+        "value": "https://www.youtube.com/watch?v=Pyir_RsiaFw",
+        "link": true
+      },
+      "Halex 15 Discord": {
+        "value": "https://discord.gg/4pP8mBAnFs",
+        "link": true
+      }
+    },
+    "references": {
+      "Heliactyl": {
+        "pageURL": "/software/heliactyl"
+      }
+    }
+  },
+  {
+    "name": "Mantle",
+    "slug": "mantle.lat",
+    "bannerUrl": "https://summerhosts.github.io/media/mantle/banner.webp",
+    "description": "Some host that didn't get started or finished.\n![icon](https://summerhosts.github.io/media/mantle/icon.webp)",
+    "info": {
+      "Discord": {
+        "value": "https://discord.gg/bj7ypc3U",
+        "link": true
+      },
+      "Website": {
+        "value": "https://mantle.lat/",
+        "link": true
+      }
+    },
+    "events": {
+      "1746790918616": {
+        "value": "successor to altare eventually\n\n*legal:*\nMantle Technologies Inc *(formerly Altare Technologies Inc)*\n213 Mission St, San Francisco, CA 94105, USA",
+        "title": "First announcements"
+      },
+      "1746791186655": {
+        "value": "**eventually** is the word i cant be arsed to do this right now"
+      },
+      "1747221232034": {
+        "value": "new dashboard coming to mantle at launch.\n![next 10 branding](https://summerhosts.github.io/media/heliactyl/next_10/branding_1.png)\n\nwe also have pterodactyl if anyone still wants it\n![ptero](https://summerhosts.github.io/media/mantle/panel_1.png)"
+      },
+      "1747221811806": {
+        "value": "After Altare, we no longer run dual Argon Krypton and Pterodactyl Wings in production for both panels. We now use a custom Rust based daemon forked from github.com/0x7d8/wings-rs. We merged a lot of Next 10's functionality that previously relied on Pterodactyl's API to natively use the daemon\n\nWe call this daemon Cryogenic, it will become the standard daemon that is used with Pterodactyl + Heliactyl Next"
+      },
+      "1747487899621": {
+        "value": "things will probably change\n![dash concept](https://summerhosts.github.io/media/mantle/dash_concept.png)",
+        "title": "Dashboard & Site reveal"
+      },
+      "1747488611638": {
+        "value": "site is *sort of* different\n![site concept](https://summerhosts.github.io/media/mantle/website_concept.png)"
+      },
+      "1747323382460": {
+        "value": "@everyone it’s so lonely at the bottom of the hosting industry we’re going to do the largest marketing campaign in my 6 years here and become the \\#1 largest free 24/7 host in <24 hours of launch\n\ntarget is ~70 nodes at launch similar to plutonodes / around that era but we’ll see if we can deliver",
+        "title": "Big plans"
+      },
+      "1747489596473": {
+        "value": "@everyone I will be passing over Mantle to a new team that I will choose, I will remain as an advisor\n\nRealised I currently do not have the time to finish or operate the host. However, everything will remain to my quality standards",
+        "title": "u want mantle ?"
+      },
+      "1748690987174": {
+        "value": "After Ether [resigned from Sryzen](/hosts/sryzen.cloud) he decided he would work on Heliactyl Next 11 and Mantle. Metropolis & Mantle launch on 2025-06-10 14:00 UTC\n\n@everyone nevermind, i change my mind i need a new business. i can't really leave\n\nMetropolis & Mantle launch on 10 June 2025 4:00 PM\n\nWe are raising funding, please email info@mantle.lat or DM me\n\nZTL is now operational again https://ztl.sh/ and our network is back online\n\nnevermind, i change my mind i need a new business\n\nIn the sryzen resign message he wrote that he was only going to be available for clients",
+        "title": "Mantle launch"
+      },
+      "1745582680507": {
+        "title": "Server creation",
+        "value": "The Discord server was created on this day. It was announced in Ether's Discord server on 2025-05-09 11:48 UTC as an Altare successor that would eventually exist."
+      }
+    }
+  },
+  {
+    "name": "NA1",
+    "slug": "na1.host",
+    "bannerUrl": "https://summerhosts.github.io/media/na1/banner.webp",
+    "description": "Free host.",
+    "info": {
+      "Source code": {
+        "value": "https://github.com/ethzr/na1",
+        "link": true
+      }
+    },
+    "events": {
+      "1769710618561": {
+        "value": "\"Please use NA1 while we work on altare\"\n\n@everyone\n\n**NA1 now available again**\n\nThe first step to Altare 10 is here. NA1 uses a custom panel based on Pterodactyl which some people are more familiar with. Learn more via #information (`1340358834274701414`) - you can get the NA1 role there to access it's channels\n\n8GB RAM for free and a Singapore location\n\nFor questions, please refer to NA1's team / any people with the yellow role\n\nhttps://na1.host\n![messages/attachment_1466497367522935080.png](https://archive.org/download/summerhosts-attachments/d716204dcc35540d0b6246ed6947578ae3c6bdcc6b049ccdba7b45223dd1c42d.png)",
+        "author": {
+          "id": "1049816501567373383",
+          "username": "ethpr",
+          "displayName": "Ether"
+        }
+      },
+      "1769710692764": {
+        "value": "NA1 only supports Minecraft and a few other games. For Discord bots, Hytale, etc and more locations then please wait for Altare. thank you (:",
+        "author": {
+          "id": "1049816501567373383",
+          "username": "ethpr",
+          "displayName": "Ether"
+        }
+      },
+      "1770598927107": {
+        "value": "@everyone\n\n**Introducing the NA1 desktop app**\n\nWe've made a really nice desktop app for NA1. It feels a lot more native, has tabs, a more desktop-suited layout and it's generally quite nice to use.\n\nDownload it via:\nhttps://github.com/altaresoftware/na1-apps/releases/tag/1\n\nUnder Assets find the version suited to your operating system.\n`.exe` for Windows x86/arm64\n`.dmg` for macOS\n`.AppImage` for any Linux distro\n\nWe'll give the first 100 people to give the app a go a free 1250 coins. You can DM me with a screenshot of you having it open to claim it\n\nThe code for the app is fully open source, just look inside desktop/ of that repo\n![messages/attachment_1470223203753398355.png](https://archive.org/download/summerhosts-attachments/5a41bc1d0cd579950d0edde4096c31e859f14c7491794da36904b453707a3287.png)",
+        "title": "NA1 desktop app",
+        "author": {
+          "id": "1049816501567373383",
+          "username": "ethpr",
+          "displayName": "Ether"
+        }
+      },
+      "1770599189609": {
+        "value": "Mobile app is coming next",
+        "author": {
+          "id": "1049816501567373383",
+          "username": "ethpr",
+          "displayName": "Ether"
+        }
+      },
+      "1767986684655": {
+        "title": "Discord nuked",
+        "value": "A few days after release the Discord was nuked and the database and stuff were deleted.\n![nuke](https://summerhosts.github.io/media/na1/nuke.webp)"
+      }
+    }
+  },
+  {
+    "name": "Nexio Cloud",
+    "slug": "nexiocloud",
+    "description": "The host that came after the buyers of XEH got scammed.",
+    "info": {
+      "Discord": {
+        "value": "https://discord.gg/sJGYQAmytU",
+        "link": true
+      }
+    }
+  },
+  {
+    "name": "NorthVM",
+    "slug": "northvm.net",
+    "description": "VM host owned by Oliver.",
+    "info": {
+      "Website": {
+        "value": "https://northvm.net/",
+        "link": true
+      },
+      "Status page": {
+        "value": "https://status.northvm.net/",
+        "link": true
+      },
+      "Discord": {
+        "value": "https://discord.gg/8xYcUXHfVw",
+        "link": true
+      }
+    },
+    "references": {
+      "Oliver": {
+        "pageURL": "/people/oliver-nielsen"
+      }
+    }
+  },
+  {
+    "name": "Octant",
+    "slug": "octant.gg",
+    "bannerUrl": "https://summerhosts.github.io/media/octant/banner.webp",
+    "description": "The successor of early 2025 XEH. Uses Heliactyl Next.\nAt some point octant.sh was hijacked by Sam, so it moved to octant.gg.\n![hijacked domain page](https://summerhosts.github.io/media/octant/hijacked_page.jpg)",
+    "info": {
+      "Website": {
+        "value": "https://octant.gg/",
+        "link": true
+      },
+      "Dashboard": {
+        "value": "https://host.octant.gg/",
+        "link": true
+      },
+      "Panel": {
+        "value": "https://panel.octant.gg/",
+        "link": true
+      },
+      "Discord": {
+        "value": "https://discord.gg/tgBNcC4KaQ",
+        "link": true
+      }
+    },
+    "events": {
+      "1739487600000": {
+        "value": "The server was created on this day, i know this because [Ether](/people/matthew-james) who is the owner of the server joined. The server has 5 channels: # rules # Event #news #chat #General.",
+        "title": "Server creation"
+      },
+      "1739635028021": {
+        "value": "Until this day join messages were sent in #news."
+      },
+      "1739557210410": {
+        "value": "2025-02-14 18:20 UTC\n\n10 minutes till event lads",
+        "title": "Event"
+      },
+      "1739557411347": {
+        "value": "2025-02-14 18:23 UTC\n\nevent cancelled\nwill be on YT instead\nunder the ZTX or old sryden channel\nwill send link later"
+      },
+      "1739558368681": {
+        "value": "The [YT video](https://www.youtube.com/watch?v=KXovubDhMNE) got taken down for antisemitism."
+      },
+      "1739558587472": {
+        "value": "Hi Matt James,\n\nIt looks like XEH Event didn’t follow Community Guidelines. To help keep our community safe, we removed it from YouTube"
+      },
+      "1739558612778": {
+        "value": "Ether disagrees with YT\n\nwhat a joke\ntrump as the US president and i don't even have free speech on youtube"
+      },
+      "1739635181486": {
+        "value": "Ether stated that they are \"assembling\" all of the software (dashboards, Mari (their dc bot), AI models) he has been developping to make \"the world's fastest free host thanks to Krypton's architecture\"\n\n@everyone i lied about leaving! isn't that such a surprise\n\nwe're assembling the Axis 2 series models, Prism 1.0 for Argon with Krypton, several addons for Argon's Matic framework, Radar 8 for Argon with a direct Krypton hook, Watchtower 2, Mari 3 and Heliactyl/Prism API v7 and the world's fastest free host thanks to Krypton's architecture\n\ngoodbye Prism 0.5, Pterodactyl, Wings, Mistral AI powered Axis, Radar 6, legacy Mari\n\n**Extra messages**\nthis quarter of 2025 it shall come\nwhat if you could click \"create server\" and it's ready in less than a second and boots in 3.2s with latest paper and won't lose it's performance at high node load thanks to watchtower + krypton\ni shipped everything last generation of products, im pretty sure you'll all believe me this time",
+        "title": "Announcements"
+      },
+      "1739650417525": {
+        "value": "Octant's services will not be available in the US\n\nIf you are located there, please expect to need a VPN. This would also include ex. the free hosting"
+      },
+      "1739727772627": {
+        "value": "We have spare NVIDIA H100 / L40S' available\n\nNeed GPU compute for AI? Contact sales@octant.sh"
+      },
+      "1739832451974": {
+        "value": "Ether asked _the people_ if he should release his music album (\"the matt james album\"). Majority (6 people as of 1970-01-21 03:18 UTC) voted 👍. He said it will come out in april/june cuz he has to finish some songs.\nHe also said the album was originally meant to be \"a load of hating on nayskutzu\" but he \"abandoned all those songs except 1\". The main song is \"00:46 am in santiago\" (changed from \"2:06 am in santiago\") and the \"good one\" is \"workplace health concerns\"",
+        "title": "The music album"
+      },
+      "1739883300251": {
+        "value": "![are u a nonce ?](https://summerhosts.github.io/media/octant/nonce.png)",
+        "title": "Nonce"
+      },
+      "1739901623680": {
+        "value": "- **2025-02-18 18:54 UTC**\n![fuck off](https://summerhosts.github.io/media/octant/fuck%20off.png)",
+        "title": "Fuck off"
+      },
+      "1739912181174": {
+        "value": "Ether apologized for the statements above and purged the #news and #chat channel.\nIt's still unclear if he will make a new free host or not.\nNot sure if the rules channel was was purged but a new rule appeared:",
+        "title": "Apologies"
+      },
+      "1739909880829": {
+        "value": "no russian"
+      },
+      "1740073244415": {
+        "value": "Ether announced that a team has been assembled which contains former excutives/staff from\n\nxeh, pylex, halex, ztx and prior\n\nA [google forms](https://forms.gle/xXLAzXQLyyeRdhm29) link was included where you could apply to be staff.\nThe discord server was also modified a little with new channels\n![New channels list](https://summerhosts.github.io/media/octant/channel_list.png)\n\nOn this day this design concept for Octant's branding was published\n![concept](https://summerhosts.github.io/media/octant/concept_design.png)",
+        "title": "Assembled"
+      },
+      "1740195085544": {
+        "value": "Tomorrow at 13:00 GMT. We're beating ChatGPT, Claude, Grok, Gemini and all of the models in pure performance and benchmarks very soon\n\n![AI peek 1](https://summerhosts.github.io/media/octant/AI_1.png)\n\nOur CTO @Sabrina Goom will have more information for later tonight\n\n![AI peek 2](https://summerhosts.github.io/media/octant/AI_2.png)",
+        "title": "Axis comeback"
+      },
+      "1740229211763": {
+        "value": "Axis 2 was released along with a few stats (provided by Sabrina Goom)\n\n- Axis 2 Pro is #1 in MMLU (93.2%) - the highest reasoning score for any AI\n- Axis 2 Pro is #1 in HumanEval - the best AI for programming and problem solving\n- Axis 2 Pro outperforms ChatGPT, Claude, Grok, Gemini, and every other model\n\nThe AI is completely free with no limits\n[Website](https://chat.octant.sh/)\n\n[**Ether** - 2025-02-22 04:09 UTC](https://discord.com/channels/1340023550953914498/1341513605157486703/1342709891684630528)\n\n2025-02-22 13:09 UTC\n\n[**Sabrina Goom** - 2025-02-22 13:00 UTC](https://discord.com/channels/1340023550953914498/1341513605157486703/1342843384812802181)\n\n@everyone\n(Ether made the timestamp 9 minutes late, but it is releasing now)\n\nIntroducing Octant AI **Axis 2 series**\n\nWe're not here to compete, we're here to dominate. **Axis 2 Pro is the smartest AI ever built\\*\\***.\n\n- **#1 in MMLU (93.2%)** - the highest reasoning score for any AI\n- **#1 in HumanEval** - the best AI for programming and problem solving\n- Outperforms ChatGPT, Claude, Grok, Gemini, and every other model\n\nCompletely free, no limitations.\nhttps://chat.octant.sh",
+        "title": "Axis 2 launch"
+      },
+      "1740237232828": {
+        "value": "Users are now able to search through and organize their chats with folders or by pinning them.",
+        "title": "AI site features"
+      },
+      "1740284081911": {
+        "value": "It was announced that an octant event was happening in a now deleted channel. Later it was also announced that nothing was announced during the event.",
+        "title": "Octant event ?"
+      },
+      "1740330418884": {
+        "value": "Ether announced that:\n\n- he no longer believes in his principles of how a free host, or company should operate\n- He no longer believes in his own principles of how he should act\n- They will take a more legitimate and morally correct position in the market instead of forcing growth\n\n@everyone We are going to be changing the way Octant operates from now on\n\nI no longer believe in my principles of how a free host, or how a company should operate. Or just in general, my own principles of how I should act\n\nDue to this, there will be some fairly instant changes in our operations. We will take a more legitimate and morally correct position in the market rather than forcing the maximum growth possible at the cost of our reputation\n\nWe are committed to continuing to ship Argon, Krypton, Radar 8 and so on - these releases will take longer due to the previous ETA being extremely short. These products need to be finished before we can launch Octant's free hosting\n\nOctant Cloud Compute is also in the early stages and will be led by @Sabrina Goom",
+        "title": "Change of operations"
+      },
+      "1740433045459": {
+        "value": "It was announced the Octant's free host will be running Heliactyl Next 6 as a dashboard instead of modified Argon",
+        "title": "Free host dashboard"
+      },
+      "1740439595834": {
+        "value": "@everyone\n\nOctant Compute.\nComing Soon.\n\n![attachment](https://summerhosts.github.io/media/octant/compute.png)",
+        "title": "Octant compute"
+      },
+      "1740507992445": {
+        "value": "@everyone We are shipping Octant free hosting tomorrow at 13:00 GMT\n\nPowered by Heliactyl Next (formerly Prism which was formerly Heliactyl Next)\n\nOctant free hosting didn't ship the next day and was delayed with an ETA of < 2 weeks due to not enough capacity.\n`news` `get-help` and `public-help` channels were created in a new category called `🆓 FREE HOSTING`",
+        "title": "Free hosting coming Tomorrow"
+      },
+      "1740577719240": {
+        "value": "Delayed"
+      },
+      "1740582542646": {
+        "value": "@here Unfortunately, this is on hold due to lack of on hand hardware\n\nWhile we realise free hosting is necessary to push growth for our other products, we do not want to launch it unless we have enough capacity and there is a solid strategy for it\n\nThe goal was to get back to our previous record of 17k members although this seems rather difficult at the moment"
+      },
+      "1740583977315": {
+        "value": "ETA: < 2 weeks"
+      },
+      "1740624267095": {
+        "value": "The next [Heliactyl](/software/heliactyl) generation's codename was confirmed to be `Avanzar` and it will release alongside [Radar](/software/radar) 8 (codenamed `Viento`)\n\nWe have confirmed next generation Heliactyl will be codenamed “Avanzar”\n\nIt will succeed what was formerly Prism 0.6 (Adelante) which is now referred to as Heliactyl Next 5 (Adelante)\n\nIt will launch alongside Radar 8 (Viento)",
+        "title": "Software info"
+      },
+      "1740611806430": {
+        "value": "@everyone\n\nWe're accepting Compute Preorders!\nWhilst we prepare for the release of Compute, we have decided to start offering preorders on our plans\n\n**Plans:**\n**£2.40/month** - 2GB DDR4 RAM, 1vCPU\n**£4.00/month** - 4GB DDR4 RAM, 2 vCPU\n**£5.60/month** - 8GB DDR4 RAM, 4 vCPU\n**£6.40/month** - 16GB DDR4 RAM, 6 vCPU\n**£12.00/month** - 32GB DDR4 RAM, 8 vCPU (only **2 slots remaining**)\n**£17.60/month** - 48GB RAM, 10 vCPU (only **2 slots remaining**)\n**£22.40/month** - 64GB DDR4 RAM, 12 vCPU (only **1 slot remaining**)\n\nCPU: AMD EPYC 7502P (or equivalent)\n\nAll preorders include a 20% discount which is a locked-in discount for future renewals\nYou can request a full refund anytime before Compute launch\n\nPricing above is already inclusive of the 20% discounted rates\n\n**If you are interested, please open a ticket in **#preorders**\nSlots **are limited\\*\\*\nCompute is expecting to release within < 2 weeks",
+        "title": "Paid-for prices"
+      },
+      "1740801196412": {
+        "value": "#news**\n\n@everyone\n\n**Octant free hosting launches in a few hours**\n\n_What's this host going to be like?_\nIt's similar to XEH 6 as it uses the same dashboard. We added a few new features and changed the layout a bit. More features and changes will happen as the backend was updated to Heliactyl Next 6\n\n_What locations?_\nWe will have UK and US for now until more capacity is available in Asia Pacific\n\n_What default resources?_\n8GB RAM, 40GB disk, 400% CPU, 6 servers\n\nUnfortunately, we currently have 3 different account systems. You'll be unable to use your Octant AI accounts here\n\nRegarding who will run the host, please refer to https://discord.com/channels/1340023550953914498/1342628263981486192/1345242385927503945",
+        "title": "Free hosting news"
+      },
+      "1740801689751": {
+        "value": "Ether sent a dashboard preview (#news)\n![dashboard preview](https://summerhosts.github.io/media/octant/dashboard.png)"
+      },
+      "1740765432949": {
+        "value": "@everyone we're fucking back. free hosting available by 1pm tomorrow\n![we are back](https://summerhosts.github.io/media/octant/we_are_back.png)"
+      },
+      "1740802403548": {
+        "value": "Panel URL was announced\n\nPanel will be available at https://panel.octant.sh/ if you still wish to use it over the dashboard for whatever reason\nfor some reason people still like pterodactyl sometimes"
+      },
+      "1740836166298": {
+        "value": "The dashboard is finished I'm just sorting out the nodes"
+      },
+      "1741170830541": {
+        "value": "The only node that was available (Atlas) was full and a new node is coming soon.\n\nHello @everyone,\n\nWe have reached our current nodes capacity with not even 24 hours after launch! We will be purchasing a new node tomorrow, so for now server deployment is currently paused and if your interested on our the updates were applying to the dashboard they will be listed in https://discord.com/channels/1340023550953914498/1346791761015476294.\n\nThank you so much for all the support and were excited to keep providing top tier performance for zerocost.",
+        "title": "More nodes"
+      },
+      "1741273035438": {
+        "value": "A new Helios node was announced along with a per server resource limit:\n\n- 8GB of RAM\n- 250% CPU\n- 75GB storage\n\n@everyone\n**Introducing Helios**\n\nWe've added our new node, Helios, with 24 threads and 64GB of RAM. You can now deploy to it on the dashboard with the updated node selection!\n\nMoreover, we've implemented some limits to newly created servers:\n- Upto 8GB of RAM\n- Upto 250% CPU\n- Upto 75GB storage\n\nThese limits may change in the future however this is the current limits.\n\nServer deployment has also been disabled on Atlas temporarily as the node is at maximum capcity.\nWe will be working on a location transfer and resource editing system shortly, and our status page is also going to be released shortly!"
+      },
+      "1741281222780": {
+        "value": "The AFK page was disabled because of \"abuse\".\n\nWe are not sure when (or if) it will come back at this current time however for at the moment you are still welcome to earn through ⁠rewards and may have other methods of earning coming soon."
+      },
+      "1741318730890": {
+        "value": "The Helios node was DDoSed really hard earlier in the day. This caused an outage.\n\n@everyone\n\n**Regarding Recent Events**\nI'd like to address some recent issues affecting our Helios node.\n\nEarlier today, Helios was heavily targeted by a large scale DDoS attack, which disrupted operations and caused issues with local infrastructure (our Helios node is owned hardware). This was a deliberate attack, and we are actively working to mitigate future risks.\n\nAdditionally, there have been incidents of personal harassment outside of Octant, which we are taking seriously. I would like to personally assure everybody that despite these setbacks, Octant is **not going anywhere**. We are already planning improvements to security and infrastructure to ensure future stability.\n\nUnfortunately as Helios is our owned hardware, this attack affected me directly as such I was unable to alert other team members of what was going on at the time - we'll shortly be adding +500 coins to everybody that has a server on Helios, and Helios is expected to come back online in the morning (approx. ~8 hours from the time of writing).",
+        "title": "DDoS"
+      },
+      "1741359437675": {
+        "value": "The Aether node was announced. The status page was also promised to be delivered shortly.\n\n@everyone\n**Introducing Aether**\n\nOur new node, Aether is up and ready for deployment! Sorry for the delays with status page, I promise it'll be released shortly - on it, you'll be able to view current usage and specs of each node.\n\nWe're also (finally) making it so you can transfer your server between nodes on the dashboard, as well as upgrading/downgrading resources!\n\nEnjoy!\n\nAether is our fastest node yet 👀",
+        "title": "Another node!"
+      }
+    },
+    "references": {
+      "Heliactyl Next": {
+        "pageURL": "/software/heliactyl"
+      },
+      "Sabrina Goom": {
+        "pageURL": "/people/sabrina-goom"
+      },
+      "Ether": {
+        "pageURL": "/people/matthew-james"
+      }
+    }
+  },
+  {
+    "name": "Polarisnode",
+    "slug": "polarisnode.com",
+    "description": "Free host owned by SRYDEN US Digital Services LLC. Formerly Artix. Used Heliactyl 14 public beta.\n![main page](https://summerhosts.github.io/media/polaris/main_page.png)\n![dashboard](https://summerhosts.github.io/media/polaris/dash.webp)",
+    "info": {
+      "Website": {
+        "value": "https://polarisnode.com",
+        "link": true
+      },
+      "Dashboard (times out)": {
+        "value": "https://my.polarisnode.com",
+        "link": true
+      },
+      "Panel": {
+        "value": "https://panel.polarisnode.com",
+        "link": true
+      },
+      "YT tutorial": {
+        "value": "https://www.youtube.com/watch?v=rpP9hIjgJe0",
+        "link": true
+      },
+      "Discord": {
+        "value": "https://discord.gg/vnB9hNfqGD",
+        "link": true
+      },
+      "Trustpilot": {
+        "value": "https://www.trustpilot.com/review/polarisnode.com",
+        "link": true
+      }
+    },
+    "references": {
+      "Heliactyl": {
+        "pageURL": "/software/heliactyl"
+      }
+    }
+  },
+  {
+    "name": "Pylexnodes",
+    "slug": "pylexnodes.net",
+    "description": "Previously owned by Ether, now owned by David Dobos and rebranded to Wispbyte.",
+    "info": {
+      "Discord": {
+        "value": "https://discord.com/invite/kugVsaS2pm",
+        "link": true
+      },
+      "Website": {
+        "value": "https://wispbyte.com/",
+        "link": true
+      },
+      "GitHub": {
+        "value": [
+          {
+            "name": "pylexnodes (old)",
+            "value": "https://github.com/pylexnodes"
+          },
+          {
+            "name": "wispbyte",
+            "value": "https://github.com/wispbyte"
+          }
+        ],
+        "link": true
+      }
+    },
+    "references": {
+      "Ether": {
+        "pageURL": "/people/matthew-james"
+      }
+    }
+  },
+  {
+    "name": "Sryzen",
+    "slug": "sryzen.cloud",
+    "bannerUrl": "https://summerhosts.github.io/media/sryzen/metropolis.png",
+    "description": "A freemium host.",
+    "info": {
+      "Discord": {
+        "value": "https://discord.gg/hVgbfeAb",
+        "link": true
+      },
+      "Dashboard": {
+        "value": "https://my.sryzen.cloud/",
+        "link": true
+      },
+      "Website": {
+        "value": "https://sryzen.cloud/",
+        "link": true
+      }
+    },
+    "events": {
+      "1748540980720": {
+        "value": "Hi @everyone,\n\nWe will be making some changes over the next few days. My company Metropolis now operates Sryzen alongside the current management. Here's what will be changing:\n\n- Paid users will remain on panel.sryzen.cloud on their current nodes (I am leaving @Yash (1117030742338318346) to deal with them as I am unsure of the exact situation)\n- All free users will be migrated to a new dashboard and panel within the next few days, will start developing it now\n- There will be new branding, design system and the Discord server will be mostly remade\n- New staff members will be appointed from Metropolis' team\n- Default free resources will **increase**, store prices will decrease\n- New locations: Nottingham (GB), Phoenix (US), New York (US), Amsterdam (NL), Marseille (FR), Tokyo (JP), Dallas (US), Singapore Region 2 (SG), Mexico City (MX), London (GB)\n- New domain, US legal entity + we will bring the Mari bot over to handle resources/coins\n\nAll of this will be implemented over the next few days (: Thank you for using our services",
+        "title": "Switch to Metropolis"
+      },
+      "1748650645931": {
+        "value": "Ether resigned from sryzen because their plans didnt align with his plans. He also said that he would be only available to clients\n\nhello again people\n\nresigned from sryzen as they didn't align with my plans very well. if you're still there, feel free to leave as it's not a host by me i know you all tend to like hosts by me\n\ni will be making my leave from any public appearance and will only really be available for clients so this is probably the last thing you'll hear from me 🤣\n\nnot sure what metropolis will do as of right now but it will exist eventually\n\nif any of you want contact with me, such is available via one of the 7 buttons on my site\n\nthank you",
+        "title": "Ether resigns"
+      }
+    },
+    "references": {
+      "Metropolis": {
+        "pageURL": "/companies/metropolis"
+      },
+      "Ether": {
+        "pageURL": "/people/matthew-james"
+      }
+    }
+  },
+  {
+    "name": "Aztec / SyntexHosting",
+    "slug": "syntexhosting",
+    "description": "An alternate/premium host to Altare 10 owned by Wesley. Later rebranded to SyntexHosting and then transitioned to SyntexOrigins (a Minecraft server/network).",
+    "info": {
+      "Website (Aztec)": {
+        "value": "https://aztec.host",
+        "link": true
+      },
+      "Discord (old)": {
+        "value": "https://discord.gg/Uk9NBScKgu",
+        "link": true
+      },
+      "Discord": {
+        "value": "https://discord.gg/BvPGRCCDjG",
+        "link": true
+      }
+    },
+    "events": {
+      "1772152719922": {
+        "value": "VMs/Workstations are currently unavailable as they are being transitioned to our Aztec brand. There is no ETA at the moment, but Aztec will be launching soon. Thank you for your patience.",
+        "title": "Launch",
+        "author": {
+          "id": "1475181707626807446",
+          "username": "Marcel",
+          "displayName": "Marcel"
+        }
+      },
+      "1772630385928": {
+        "value": "Aztec has officially launched! 🚀 To celebrate, we are kicking things off with a massive giveaway. We are giving away 5 free servers to get the community started!\n\nHead over to ⁠events right now to enter and claim your spot! 🏆\n\nAlso open a ticket to claim your price. We will slowly roll out new nodes. At this moment there is only 1 node available (Germany).\n\nhttps://aztec.host/\n\nHappy hosting!\n\n^^ Aztec is the premium version of Altare.\nJoin the gang: https://discord.gg/jSSW6WpasH\n\n@everyone",
+        "author": {
+          "id": "1066059824346955886",
+          "username": "wesleyschokker",
+          "displayName": "Wesley S"
+        }
+      },
+      "1772915624528": {
+        "value": "The rebrand to syntexhosting was announced.\nIt was using a modified version of the website and Heliactyl that was used in [Altare 10](/hosts/altare/10)",
+        "title": "Rebrand"
+      },
+      "1773056953184": {
+        "value": "A new discord server was made because of \"security reasons\"\nFor security reasons, we are transfering to a new discord. Join our new discord: https://discord.gg/vZhTrBkb6M @everyone"
+      },
+      "1774022453666": {
+        "value": "The full transition to a minecraft server/network was announced following an announcement by the SyntexHosting bot that clarified this decision (2026-03-20 08:56 UTC).\n\n*What's coming*\nWelcome.... to SyntexOrigins\n\nDevelopment stream at https://twitch.tv/wesleygigant\n@everyone\n\n*Clarification*\nThe End of an Era, but the Start of a New Chapter\nTo my community,\n\nThe last 24 hours have been a turning point for me. After being personally targeted and facing immense pressure, I have had to take a very hard look at the future. Following deep and honest discussions with my senior team, I have come to a difficult conclusion: SyntexHosting is being discontinued.\n\nI want to be completely real with you. The weight of running a hosting company under these circumstances has become too much to carry. It has affected me deeply, and I can no longer give SyntexHosting the leadership or the heart it deserves. But while this door is closing, I am not walking away from all of you.\n\nI am shifting all my energy into building one massive, high-end Minecraft server.\n\nI want to get back to the core of why we are all here: the game, the thrill, and the connection we share. Instead of just managing the hardware for others, I am going to use everything I have learned to create the ultimate experience for us to enjoy together.\n\nWhat does this mean for you?\n\n    We are currently mapping out a roadmap for the shutdown of hosting services.\n    Details regarding your data backups and final service dates will be shared very soon.\n    This community will remain, but our mission is changing from today.\n\nThank you for sticking by me through the highs and the lows. You have no idea how much your support has meant to me during this time. SyntexHosting ends here, but our real journey is just beginning.\n\nStay tuned for what is coming next.\n\nWesley\nCEO, SyntexHosting\n\nLater (2026-03-20 08:57 UTC) it was announced that server data could be downloaded in the next 2 days after the announcement\nYou can download your server in the coming 2 days. Be quick!\n& join the giveaway in #events"
+      }
+    },
+    "references": {
+      "Wesley": {
+        "pageURL": "/people/wesley-schokker"
+      },
+      "Altare 10": {
+        "pageURL": "/hosts/altare/10"
+      }
+    }
+  },
+  {
+    "name": "Tegra",
+    "slug": "tegra.gg",
+    "bannerUrl": "https://summerhosts.github.io/media/tegra/tegra%20branding.png",
+    "description": "Originally named Lunx, bought and renamed by ararat (Matt James).",
+    "info": {
+      "Website": {
+        "value": "https://tegra.gg",
+        "link": true
+      },
+      "Website (pages.dev)": {
+        "value": "https://tegra.pages.dev",
+        "link": true
+      },
+      "Discord": {
+        "value": "https://discord.gg/nZhF5cSHtY",
+        "link": true
+      },
+      "Dashboard (offline)": {
+        "value": "https://app.tegra.gg",
+        "link": true
+      }
+    },
+    "events": {
+      "1721419777767": {
+        "value": "After some activity checks by `I love Frieren` (1989.6.04)\n![activity check](https://summerhosts.github.io/media/tegra/activity_checks.png)\nHe announced that\n@everyone Tegra will launch tomorrow\nand proceeded to send this 2 minutes later:\n@everyone\n\nTegra has launched early\n\nhttps://tegra.gg/ & https://app.tegra.gg/\n\nthis was the launch of tegra.gg"
+      },
+      "1721474842869": {
+        "value": "Ararat announced that\n@here There will probably be a lot of lag on the Asia locations there's far too many servers on them\n\nAfter the new delhi node it seems like some more nodes were added:\n![more nodes](https://summerhosts.github.io/media/tegra/nodes.png)"
+      },
+      "1721484029354": {
+        "value": "Later that day he announced a paid-for plan/package/offer in a Gravelines, France node:\n@everyone We have some spare servers in Gravelines, France if anyone would like to purchase one:\n\n- 32GB DDR4 RAM - ECC 2933MT/s\n- Intel(R) Xeon(R) E-2274G CPU @ 4.00GHz\n- 1TB NVMe SSD - SAMSUNG PM17xx\n- 1Gbps Network Speed - Unlimited Bandwidth\n- 24/7 < 1 minute Support & Phone Support\n\n*8x available stock of ^*\n\nThis configuration is available for €14.99 (limited time offer - ends tomorrow) for the first month and then €34.99/month\n\nPlease DM me, open a ticket or email sales@tegra.gg to purchase one\n\nWe accept all common payment methods such as debit/credit cards, Paysafecard, Sofort, Bank transfer, PayPal and also Crypto"
+      },
+      "1721734806080": {
+        "value": "@everyone fortunately the host is over now\ni was actually ampere/atqr\ntldr\n\n![TL;DR](https://summerhosts.github.io/media/SRYDEN/sryden%20leaving%20hosting%20(tegra%20dc).png)\n\nAfter this theres admins chatting a bit and a few jokes (?) then they proceed to advertise and tease about xeh:\n![xeh tease](https://summerhosts.github.io/media/tegra/xeh_tease.png)\nKingTino also advertised his xerylin host."
+      },
+      "1721252518301": {
+        "title": "Lunx acquired and renamed to Tegra",
+        "value": "Originally named Lunx, bought by ararat (Matt James), who promised:\ni like retro shit currently so u will all get a terminal for the dashboard and thats it\nthough it will be very fast\ncoin system stays\nFirst node was in Delhi even after a poll:\n![poll image](https://summerhosts.github.io/media/tegra/node_announcement.png)"
+      }
+    },
+    "references": {
+      "Matt James": {
+        "pageURL": "/people/matthew-james"
+      }
+    }
+  },
+  {
+    "name": "XEH",
+    "slug": "xeh.sh",
+    "description": "Owned by Octant. This host was going to be sold to as.valex and cooldragon12346, who allege Ether left with the money (Ether says they tried a hostile takeover). XEH split into two Discord servers: one owned by the buyers (later rebranded to Nexio Cloud) and one deleted where Ether was admin. [In-depth article about the scam](https://blog.torrentsmp.com/2025/02/09/XEH_Scam/).\n\nCurrency: XEC (AFKing, referrals, Discord invite rewards). Also offered Axis AI.\n![Panel](https://summerhosts.github.io/media/xeh/Octant/panel.png)\n![Dashboard overview](https://summerhosts.github.io/media/xeh/Octant/xeh%205.1%20dashboard.png)\n![Dashboard panel like section](https://summerhosts.github.io/media/xeh/Octant/xeh%20dashboard.png)\n![Dashboard server file upload](https://summerhosts.github.io/media/xeh/Octant/xeh%20file%20upload.png)",
+    "info": {
+      "Website": {
+        "value": "https://xeh.sh",
+        "link": true
+      },
+      "Panel": {
+        "value": "https://panel.xeh.sh",
+        "link": true
+      },
+      "YT tutorial": {
+        "value": "https://www.youtube.com/watch?v=q60x6wOASXI",
+        "link": true
+      },
+      "Discord (buyer server / Nexio Cloud)": {
+        "value": "https://discord.gg/sJGYQAmytU",
+        "link": true
+      }
+    },
+    "events": {
+      "1737077258199": {
+        "value": "[Message sent by Ether in #news](https://discord.com/channels/1322308245263614062/1322549686489321597/1329623133371502602)\n\n@everyone\n\n🎉 **XEH 5 Beta has launched**\n\nCreate your account at https://xeh.sh/\nPlease report bugs via #create-ticket (1322609816962596907) - rewards are available via #rewards (1329622245794119845)\n\nMore regions will come online over the next few hours including London, Nottingham, Singapore, Tokyo and Paris",
+        "title": "XEH 5 Beta launched"
+      },
+      "1737350813690": {
+        "value": "Message sent by A$H (ashrarity)\n\n`#` 1,000 MEMBERS\nWe are beyond excited to share that we've officially hit __**1,000 members**__ in our Discord server! 🎉\nIn just __one week__, our hosting service has seen incredible __growth,__ and it's all thanks to **YOU** - our amazing community! 🔥\nThis *milestone* is a testament to the hard work and dedication of our users, and we’re incredibly grateful for each and every one of you who has joined us on this journey.\nWe promise to continue improving and providing top-notch hosting for all your needs!\n\nThank you for being a part of this exciting ride! The best is yet to come! 👀\n\n`#` NEW NODE\nWe’re excited to announce that our **SG-SGP-2 Node** is now live! 🚀\nThis new node comes with __**2x the RAM**__ compared to our previous one, offering even more power and performance for your hosting needs.\nBest of all, it’s **open to everyone**\n\nWe’re __always working __to *improve your experience,* and this upgrade is just one step in that direction.\nEnjoy the __enhanced performance, and thank you for being a part of our community! __❤️\n\n@everyone",
+        "title": "XEH reaches 1k members"
+      },
+      "1740275063520": {
+        "value": "[Ciph](/people/ciph) announced that he bought the discord sever from [cooldragon12346](/people/landon-west) and is planning to actually open a host. Thanks to his visionary powers, he also sees a bright future for the host.",
+        "title": "Purchase"
+      },
+      "1740331302229": {
+        "value": "The host was rebranded to [Nexio Cloud](/hosts/nexiocloud). It was also announced that it was going to be released very soon. Events and more info will be in the new [Nexio Cloud page](/hosts/nexiocloud)",
+        "title": "Rebrand"
+      }
+    },
+    "references": {
+      "Octant": {
+        "pageURL": "/companies/octant"
+      },
+      "Nexio Cloud": {
+        "pageURL": "/hosts/nexiocloud"
+      },
+      "Ciph": {
+        "pageURL": "/people/ciph"
+      },
+      "cooldragon12346": {
+        "pageURL": "/people/landon-west"
       }
     }
   }

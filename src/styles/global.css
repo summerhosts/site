@@ -48,3 +48,11 @@ h2 {
   grid-template-columns: repeat(auto-fill, minmax(min(20em, 100%), 1fr));
   gap: 1em;
 }
+
+.event-img {
+  max-width: min(100%, 42em);
+  height: auto;
+  display: block;
+  margin: 0.5em 0;
+  border-radius: 8px;
+}

@@ -1,6 +1,6 @@
 ---
 import type { ReferenceList } from "../../types/references";
-import { applyReferences } from "../../utils/references";
+import { formatEventText } from "../../utils/formatEvent";
 
 interface Props {
   description: string;
@@ -8,7 +8,7 @@ interface Props {
 }
 
 const { description, references } = Astro.props;
-const linkedDescription = applyReferences(description, references);
+const linkedDescription = formatEventText(description, references);
 ---
 
 <h2>Description</h2>

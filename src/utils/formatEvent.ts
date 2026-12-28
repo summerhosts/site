@@ -2,7 +2,7 @@ import type { ReferenceList } from "../types/references";
 import { applyReferences, escapeHtml } from "./references";
 
 const TOKEN_PATTERN =
-  /`([^`]+)`|\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)|(https?:\/\/[^\s<>()]+)/g;
+  /`([^`]+)`|!\[([^\]]*)\]\(((?:https?:\/\/|\/)[^\s)]+)\)|\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)|(https?:\/\/[^\s<>()]+)/g;
 
 function renderLink(href: string, label: string): string {
   const isExternal = /^https?:\/\//.test(href);
@@ -10,6 +10,10 @@ function renderLink(href: string, label: string): string {
     ? ` target="_blank" rel="noopener noreferrer"`
     : "";
   return `<a href="${escapeHtml(href)}"${attrs}>${escapeHtml(label)}</a>`;
+}
+
+function renderImage(src: string, alt: string): string {
+  return `<img class="event-img" src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" loading="lazy" />`;
 }
 
 export function formatEventText(
@@ -25,10 +29,12 @@ export function formatEventText(
       result += applyReferences(text.slice(lastIndex, index), references);
     }
 
-    const [, codeText, mdLabel, mdUrl, rawUrl] = match;
+    const [, codeText, imgAlt, imgUrl, mdLabel, mdUrl, rawUrl] = match;
 
     if (codeText !== undefined) {
       result += `<span class="short-code">${escapeHtml(codeText)}</span>`;
+    } else if (imgUrl !== undefined) {
+      result += renderImage(imgUrl, imgAlt ?? "");
     } else if (mdLabel !== undefined && mdUrl !== undefined) {
       result += renderLink(mdUrl, mdLabel);
     } else if (rawUrl !== undefined) {

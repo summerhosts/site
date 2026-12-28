@@ -16,11 +16,17 @@
           "slug": {
             "type": "string"
           },
+          "description": {
+            "type": "string"
+          },
           "info": {
             "$ref": "linksList.schema.json"
           },
           "events": {
             "$ref": "events.schema.json"
+          },
+          "references": {
+            "$ref": "reference.schema.json"
           }
         },
         "required": [
@@ -52,6 +58,9 @@
                 "slug": {
                   "type": "string"
                 },
+                "description": {
+                  "type": "string"
+                },
                 "bannerUrl": {
                   "type": "string"
                 },
@@ -60,6 +69,9 @@
                 },
                 "events": {
                   "$ref": "events.schema.json"
+                },
+                "references": {
+                  "$ref": "reference.schema.json"
                 }
               },
               "required": [

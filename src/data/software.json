@@ -5,9 +5,465 @@
     "description": "Alchemy is a replacement for Docker written in Rust thanks to an internal version of the Arc Magnus AI model. It has \"close to 1: 1 CLI and API compatibility\" to docker."
   },
   {
+    "name": "Arc Code",
+    "slug": "arc-code",
+    "description": "Arc Code is a fork of [OpenCode](https://opencode.ai) made by [Altare Software](https://github.com/altaresoftware) and it uses Arc models.",
+    "links": {
+      "Main repo": {
+        "value": "https://github.com/altaresoftware/arc-code",
+        "link": true
+      },
+      "Arc Code Dist": {
+        "value": "https://github.com/altaresoftware/arc-code-dist",
+        "link": true
+      }
+    }
+  },
+  {
+    "name": "Argon",
+    "slug": "argon",
+    "description": "Argon is a panel made by Matt James. It was meant to be a replacement for Pterodactyl Panel and Skyport. Argon was handed over to Zinc Platforms.",
+    "links": {
+      "Website (403 forbidden)": {
+        "value": "https://argon.software",
+        "link": true
+      },
+      "Docs": {
+        "value": "https://docs.argon.software",
+        "link": true
+      },
+      "GitHub Organization": {
+        "value": "https://github.com/argon-foss",
+        "link": true
+      },
+      "Argon by Zinc Platforms": {
+        "value": "https://github.com/zincplatforms/argon",
+        "link": true
+      }
+    },
+    "references": {
+      "Matt James": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Skyport": {
+        "pageURL": "/software/skyport"
+      }
+    }
+  },
+  {
+    "name": "Colossus",
+    "slug": "colossus",
+    "description": "The second replacement for Pterodactyl, forked from pterodactyl. A panel based on a merge of pterodactyl v1 and v2, built to work with Radar, Cryogenic and Heliactyl Next.\n![architecture](https://summerhosts.github.io/media/colossus/architecture.webp)\n![colossus 16 interface 1](https://summerhosts.github.io/media/colossus/1.webp)\n![colossus 16 interface 2](https://summerhosts.github.io/media/colossus/2.webp)",
+    "bannerUrl": "https://summerhosts.github.io/media/colossus/architecture.webp",
+    "versions": [
+      "Colossus 16 [Altare 10]"
+    ],
+    "links": {
+      "GitHub": {
+        "value": "https://github.com/altaresoftware/colossus",
+        "link": true
+      }
+    },
+    "references": {
+      "Radar": {
+        "pageURL": "/software/radar"
+      },
+      "Cryogenic": {
+        "pageURL": "/software/cryogenic"
+      },
+      "Heliactyl Next": {
+        "pageURL": "/software/heliactyl"
+      }
+    }
+  },
+  {
+    "name": "Crucible",
+    "slug": "crucible",
+    "description": "A webserver and reverse proxy used by Altare.",
+    "versions": [
+      "Crucible 15 [Altare 8]",
+      "Crucible 16 [Altare 10]",
+      "Crucible 17 (Monte Claro) [Altare 11]"
+    ],
+    "links": {
+      "GitHub": {
+        "value": "https://github.com/altaresoftware/crucible",
+        "link": true
+      }
+    }
+  },
+  {
+    "name": "Cryogenic",
+    "slug": "cryogenic",
+    "description": "The replacement for Pterodactyl wings, previously known as Krypton, written in Rust. Forked from [wings-rs](https://github.com/calagopus-rs/wings).",
+    "bannerUrl": "https://summerhosts.github.io/media/cryogenic/15.png",
+    "versions": [
+      "cryogenic@beta:1.0.1-palermo",
+      "Cryogenic 15 [Altare 7, Altare 8]",
+      "Cryogenic 16 [Altare 10]",
+      "Cryogenic 17 (Alta Tierra) [Altare 11]"
+    ],
+    "links": {
+      "GitHub": {
+        "value": "https://github.com/altaresoftware/cryogenic",
+        "link": true
+      }
+    }
+  },
+  {
+    "name": "Flux",
+    "slug": "flux",
+    "description": "Flux is a security system built into Heliactyl Next and Crucible that controls the user registration process. It prevents botting/alting and DDoS attacks.",
+    "bannerUrl": "https://summerhosts.github.io/media/altare/tecton/tecton.png",
+    "versions": [
+      "Flux 15 [Altare 8]",
+      "Flux 16 [Altare 10]"
+    ],
+    "references": {
+      "Heliactyl Next": {
+        "pageURL": "/software/heliactyl"
+      },
+      "Crucible": {
+        "pageURL": "/software/crucible"
+      }
+    }
+  },
+  {
+    "name": "Graphene",
+    "slug": "graphene",
+    "description": "The official successor to Heliactyl, built on Palladium with unrivalled performance, features and reliability.",
+    "links": {
+      "GitHub": {
+        "value": "https://github.com/graphenepowered/",
+        "link": true
+      }
+    },
+    "references": {
+      "Heliactyl": {
+        "pageURL": "/software/heliactyl"
+      },
+      "Palladium": {
+        "pageURL": "/software/palladium"
+      }
+    }
+  },
+  {
+    "name": "Halogen",
+    "slug": "halogen",
+    "description": "Halogen is a replacement for the Pterodactyl panel written in Rust that works with their existing Cryogenic daemon.",
+    "references": {
+      "Cryogenic": {
+        "pageURL": "/software/cryogenic"
+      }
+    }
+  },
+  {
+    "name": "Heliactyl",
+    "slug": "heliactyl",
+    "description": "Dashboard software used in Polaris, Halex 14, Altare 6, Altare 7 and Gridway. The first version was `Heliactyl 0.8.0` released on October 29, 2020. It was based on [dashactyl 0.1.5](https://github.com/Votion-Development/Dashactyl) ([0.4](https://github.com/Votion-Development/Dashactyl-0.4)) and was named althost client area.\n\nDevelopers: Matthew James (Ether), Ludo (achul123), Ghostload (Heliactyl 13), kingtino, Ciph, and more.\n![next 10 branding](https://summerhosts.github.io/media/heliactyl/next_10/branding_2.png)\n![next 15 branding](https://summerhosts.github.io/media/heliactyl/next_15/branding.webp)\n![next 15 dashboard](https://summerhosts.github.io/media/heliactyl/next_15/dashboard.webp)\n![next 16 branding](https://summerhosts.github.io/media/heliactyl/next_16/branding.png)\n![Riptide preview](https://summerhosts.github.io/media/heliactyl/riptide.png)\n![halex 14](https://summerhosts.github.io/media/halex/14/dashboard.png)",
+    "versions": [
+      "Heliactyl 8 (Dashactyl)",
+      "Heliactyl 12",
+      "Heliactyl 13",
+      "Heliactyl 14",
+      "Heliactyl 15",
+      "Heliactyl 18",
+      "Heliactyl 24",
+      "Summit Ridge",
+      "Riptide",
+      "Heliactyl Next 3",
+      "Heliactyl Next 5 (Adelante) / Prism 0.6 (Adelante)",
+      "Heliactyl Avanzar 7",
+      "Heliactyl Next 8 (Pistolero)",
+      "Heliactyl Next 9 (Namek)",
+      "Heliactyl Next 10 (Toledo)",
+      "Heliactyl Next 11 (Interlagos)",
+      "Heliactyl Next 12 (Paragon)",
+      "Heliactyl Next 13 (Montelara)",
+      "Heliactyl Next 14 (Manzanera)",
+      "Heliactyl Next 14.2.0 [Altare 6]",
+      "Heliactyl Next 14.4.1 (with backports from Next 15 and support for Cryogenic 15)",
+      "Heliactyl Next 14.5 [Altare 7]",
+      "Heliactyl Next 15 (End of Life since 2026) [Altare 8]",
+      "Heliactyl Next 16 (supported until 2027)",
+      "Heliactyl Next 16.1 (Palo Alto)",
+      "Heliactyl Next 16.3.1 (New Palo Alto) [Altare 10]",
+      "Heliactyl Next 17 (Sierra Vista) (rewrite) [Altare 11]"
+    ],
+    "links": {
+      "Websites (down/taken)": {
+        "value": [
+          {
+            "name": "heliactyl.me",
+            "value": "https://heliactyl.me"
+          },
+          {
+            "name": "heliactyl.net",
+            "value": "https://heliactyl.net"
+          },
+          {
+            "name": "heliactyl.org",
+            "value": "https://heliactyl.org"
+          },
+          {
+            "name": "heliactyl.cloud",
+            "value": "https://heliactyl.cloud"
+          },
+          {
+            "name": "heliactyl.wiki",
+            "value": "https://heliactyl.wiki"
+          },
+          {
+            "name": "heliactyl.com (claimed by someone else)",
+            "value": "https://heliactyl.com"
+          }
+        ],
+        "link": true
+      },
+      "GitHub": {
+        "value": [
+          {
+            "name": "Heliactyl 8",
+            "value": "https://github.com/heliactyl"
+          },
+          {
+            "name": "Heliactyl 12",
+            "value": "https://github.com/OpenHeliactyl/"
+          },
+          {
+            "name": "Heliactyl 13",
+            "value": "https://github.com/heliactyl-project"
+          },
+          {
+            "name": "Heliactyl 14",
+            "value": "https://github.com/heliactyloss"
+          },
+          {
+            "name": "Heliactyl 15",
+            "value": "https://github.com/betterheliactyl"
+          },
+          {
+            "name": "Heliactyl 18",
+            "value": "https://github.com/NinoviumLabs/palactyl"
+          },
+          {
+            "name": "Heliactyl 24",
+            "value": "https://github.com/srydenoss/heliactyl"
+          },
+          {
+            "name": "Heliactyl Dev",
+            "value": "https://github.com/heliactyl-dev"
+          },
+          {
+            "name": "Heliactyl Archive",
+            "value": "https://github.com/Heliactyl-Archive/the-library"
+          },
+          {
+            "name": "Summit Ridge",
+            "value": "https://github.com/Heliactyl-Archive/22750-summit-ridge"
+          }
+        ],
+        "link": true
+      },
+      "Discord": {
+        "value": [
+          {
+            "name": "Heliactyl 13",
+            "value": "https://discord.gg/AjMFvJsY"
+          },
+          {
+            "name": "Heliactyl 13 (old)",
+            "value": "https://discord.gg/3fm8HjTCFj"
+          },
+          {
+            "name": "Heliactyl 18",
+            "value": "https://discord.gg/r9MbStPs8D"
+          }
+        ],
+        "link": true
+      },
+      "GitLab (Heliactyl 13)": {
+        "value": "https://gitlab.com/heliactyl",
+        "link": true
+      },
+      "BuiltByBit (Heliactyl 14)": {
+        "value": "https://builtbybit.com/resources/heliactyl.45289/",
+        "link": true
+      }
+    },
+    "events": {
+      "1740624267095": {
+        "title": "Heliactyl Avanzar 7 confirmed",
+        "value": "Confirmed in the Octant Discord."
+      },
+      "1743454314848": {
+        "title": "Heliactyl Next 9 (Namek)",
+        "value": "Going into production the night of this timestamp."
+      }
+    },
+    "references": {
+      "Polaris": {
+        "pageURL": "/hosts/polarisnode.com"
+      },
+      "Halex 14": {
+        "pageURL": "/hosts/halex.gg"
+      },
+      "Altare 6": {
+        "pageURL": "/hosts/altare/6"
+      },
+      "Altare 7": {
+        "pageURL": "/hosts/altare/7"
+      },
+      "Gridway": {
+        "pageURL": "/hosts/gridway.io"
+      },
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Ciph": {
+        "pageURL": "/people/ciph"
+      },
+      "Cryogenic": {
+        "pageURL": "/software/cryogenic"
+      },
+      "Octant": {
+        "pageURL": "/hosts/octant.gg"
+      }
+    }
+  },
+  {
+    "name": "Palladium",
+    "slug": "palladium",
+    "description": "Public dashboard meant to be a replacement for Heliactyl. Used for none of Matt's hosts (they all used Heliactyl).",
+    "links": {
+      "GitHub": {
+        "value": "https://github.com/PinePlatforms/Palladium",
+        "link": true
+      }
+    },
+    "references": {
+      "Heliactyl": {
+        "pageURL": "/software/heliactyl"
+      }
+    }
+  },
+  {
+    "name": "Prism",
+    "slug": "prism",
+    "description": "A dashboard just like Heliactyl.",
+    "versions": [
+      "Prism 0.4.0",
+      "Prism 0.5.0"
+    ],
+    "links": {
+      "GitHub": {
+        "value": "https://github.com/PrismFOSS",
+        "link": true
+      }
+    },
+    "references": {
+      "Heliactyl": {
+        "pageURL": "/software/heliactyl"
+      }
+    }
+  },
+  {
+    "name": "Radar",
+    "slug": "radar",
+    "description": "Anti-abuse software developed by Matt for his hosts. Suspends servers that use node resources for unintended purposes (for example running [Harbor](https://github.com/RealTriassic/Harbor) on a Minecraft Paper egg to host a Tor node, torrents, or a proxy). Closed source, developed by Ether and his team.",
+    "versions": [
+      "Radar 3",
+      "Radar 6",
+      "Radar 8 (Viento)",
+      "Radar 15 [Altare 7, Altare 8]",
+      "Radar 16 [Altare 10]"
+    ],
+    "links": {
+      "GitHub (Radar 3)": {
+        "value": "https://github.com/radarpowered",
+        "link": true
+      },
+      "BuiltByBit (Radar 6)": {
+        "value": "https://builtbybit.com/resources/radar.57456/",
+        "link": true
+      }
+    },
+    "events": {
+      "1740624267095": {
+        "title": "Radar 8 (Viento)",
+        "value": "Confirmed to launch alongside Heliactyl Avanzar."
+      }
+    },
+    "references": {
+      "Ether": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Heliactyl": {
+        "pageURL": "/software/heliactyl"
+      }
+    }
+  },
+  {
+    "name": "Skyport",
+    "slug": "skyport",
+    "description": "Skyport (formerly Tazor) is an alternative to Pterodactyl Panel made by Matthew James in JavaScript.",
+    "versions": [
+      "Skyport 1 (Anima Vestra)"
+    ],
+    "links": {
+      "Documentation": {
+        "value": "https://skyport.dev",
+        "link": true
+      },
+      "GitHub": {
+        "value": [
+          {
+            "name": "Skyport Labs (Ether)",
+            "value": "https://github.com/skyportlabs"
+          },
+          {
+            "name": "Skyport Team (Achul)",
+            "value": "https://github.com/skyport-team"
+          },
+          {
+            "name": "Foundry Skyport (Ether)",
+            "value": "https://github.com/foundry-sh/skyport"
+          }
+        ],
+        "link": true
+      }
+    },
+    "references": {
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
+      }
+    }
+  },
+  {
     "name": "Tecton",
     "slug": "tecton",
     "description": "Captcha/antibot system",
-    "bannerUrl": "https://summerhosts.github.io/media/altare/tecton/tecton.png"
+    "bannerUrl": "https://summerhosts.github.io/media/altare/tecton/tecton.png",
+    "versions": [
+      "Tecton 16 [Altare 10]"
+    ]
+  },
+  {
+    "name": "Terra",
+    "slug": "terra",
+    "description": "An RDP daemon.",
+    "versions": [
+      "terra@beta:4.1.4-orion",
+      "Terra 16 [Altare 10]",
+      "Terra 17 (Puerto Vista) [Altare 11]"
+    ]
+  },
+  {
+    "name": "Watchtower",
+    "slug": "watchtower",
+    "description": "Latest version: `watchtower@stable:2.0.1`",
+    "versions": [
+      "watchtower@stable:2.0.1"
+    ]
   }
 ]
