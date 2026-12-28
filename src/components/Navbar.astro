@@ -35,7 +35,7 @@ function isActive(href: string): boolean {
     gap: 1em;
     align-items: center;
 
-    border-radius: 10px;
+    border-radius: 0;
   }
 
   .nav-links {
@@ -50,18 +50,18 @@ function isActive(href: string): boolean {
     color: var(--primary-color);
     padding: 0.5em;
 
-    border-radius: 20px;
-    outline-style: solid;
-    outline-color: transparent;
-
-    transition: outline-color 200ms;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom-color 200ms;
 
     box-sizing: content-box;
   }
 
-  a:hover,
+  a:hover {
+    border-bottom-color: var(--secondary-color);
+  }
+
   a.active {
-    outline-color: var(--tertiary-color);
+    border-bottom-color: var(--primary-color);
   }
 
   .text-logo h1 {
@@ -69,6 +69,6 @@ function isActive(href: string): boolean {
   }
 
   .text-logo:hover {
-    outline-color: transparent !important;
+    border-bottom-color: transparent !important;
   }
 </style>
