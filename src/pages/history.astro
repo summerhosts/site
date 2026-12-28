@@ -223,6 +223,10 @@ const hostsGraph = `flowchart TD;
   await mermaid.run({
     querySelector: ".mermaid",
   });
+
+  requestAnimationFrame(() => {
+    document.querySelector(".graph-container")?.classList.add("ready");
+  });
 </script>
 
 <style>
@@ -230,12 +234,23 @@ const hostsGraph = `flowchart TD;
     margin-top: 1em;
     padding: 1em;
     overflow-x: auto;
-    background-color: color-mix(in srgb, var(--primary-color) 3%, var(--background-color));
+    background-color: color-mix(in srgb, var(--primary-color) 2%, var(--background-color));
+    opacity: 0;
+    transition: opacity 300ms ease, background-color 200ms ease;
+  }
+
+  .graph-container.ready {
+    opacity: 1;
   }
 
   .mermaid {
     margin: 0;
     text-align: center;
+  }
+
+  .mermaid:not([data-processed="true"]) {
+    max-height: 0;
+    overflow: hidden;
   }
 
   :global(.mermaid svg) {
@@ -249,10 +264,12 @@ const hostsGraph = `flowchart TD;
   :global(.mermaid .node ellipse) {
     fill: var(--background-color);
     stroke: var(--tertiary-color);
+    transition: fill 150ms ease, stroke 150ms ease;
   }
 
   :global(.mermaid .nodeLabel) {
     color: var(--primary-color);
+    transition: color 150ms ease, fill 150ms ease;
   }
 
   :global(.mermaid .edgeLabel) {
@@ -291,6 +308,7 @@ const hostsGraph = `flowchart TD;
     fill: var(--secondary-color);
     text-decoration: underline;
     text-underline-offset: 2px;
+    transition: color 150ms ease, fill 150ms ease;
   }
 
   :global(.mermaid .clickable:hover rect),
