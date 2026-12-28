@@ -2432,7 +2432,7 @@
   {
     "name": "Sryzen",
     "slug": "sryzen.cloud",
-    "bannerUrl": "https://summerhosts.github.io/media/sryzen/metropolis.png",
+    "bannerUrl": "https://summerhosts.github.io/media/metropolis/metropolis.png",
     "description": "A freemium host.",
     "info": {
       "Discord": {
@@ -2526,7 +2526,7 @@
   {
     "name": "Tegra",
     "slug": "tegra.gg",
-    "bannerUrl": "https://summerhosts.github.io/media/tegra/tegra%20branding.png",
+    "bannerUrl": "https://summerhosts.github.io/media/tegra/branding.png",
     "description": "Originally named Lunx, bought and renamed by ararat (Matt James).",
     "info": {
       "Website": {
