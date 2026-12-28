@@ -37,14 +37,18 @@
             ],
             "link": true
           },
-          "Status page": {
+          "Status page (partial node coverage)": {
             "value": "https://status.altare.pro",
+            "link": true
+          },
+          "Images repo": {
+            "value": "https://github.com/argon-foss/images",
             "link": true
           }
         },
         "events": {
           "1741185500687": {
-            "value": "delayed",
+            "value": "Ether waited for his airpods and ended up not working on Altare because of personal issues.\n\nlove dhl\n![DHL moment](https://summerhosts.github.io/media/altare/1/DHL.png)\n\ndelayed",
             "title": "Delayed by DHL"
           },
           "1741187135912": {
@@ -69,7 +73,7 @@
             "title": "Altare launch"
           },
           "1741414931486": {
-            "value": "The dashboard is rebooting",
+            "value": "The dashboard is rebooting\n\nMore software types: PocketmineMP and Vanilla Bedrock became available for deployment (Node.js, Bun and Python planned for later).",
             "title": "Dashboard reboot"
           },
           "1741528733382": {
@@ -97,7 +101,7 @@
             "value": "Emergency maintenance on jp-tky-1"
           },
           "1741875636308": {
-            "value": "Maintenance is being performed on the webserver"
+            "value": "Maintenance is being performed on the webserver\n\nUS availability: `us-mia-1` and `us-mia-2` became available.\n![US availability](https://summerhosts.github.io/media/altare/1/US_availability.png)"
           },
           "1741960821934": {
             "value": "Altare reached 1000 members",
@@ -203,7 +207,7 @@
             "value": "Tickets will be resolved today, ETA: 1-2 hours\n![ticketz](https://summerhosts.github.io/media/altare/1/tickets.png)"
           },
           "1743128662088": {
-            "value": "_from eth²_\n\nYes I’m currently limited, use this account if you need me\n\nHe started sending messages from his normal account on 2025-03-28 02:54 UTC",
+            "value": "_from eth²_\n\nYes I’m currently limited, use this account if you need me\n\nHe started sending messages from his normal account on 2025-03-28 02:54 UTC\n\nSoftware codenames rebrand: Altare announced it was rebranding all product codenames using Spanish (e.g. Heliactyl Next 7.1 - Ceniza), with the 9th Gen Heliactyl to use \"Namek\".",
             "title": "owner got limited 🙏"
           },
           "1743270326875": {
@@ -410,38 +414,7 @@
         "name": "2",
         "slug": "2",
         "bannerUrl": "https://summerhosts.github.io/media/altare/2/branding.png",
-        "info": {
-          "Discord": {
-            "value": "https://discord.gg/bMSKVN63w5",
-            "link": true
-          },
-          "Website": {
-            "value": [
-              {
-                "value": "https://altare.pro/",
-                "name": "original"
-              },
-              {
-                "value": "https://web.archive.org/web/20250328211221/https://altare.pro/app",
-                "name": "archive"
-              }
-            ],
-            "link": true
-          },
-          "Dashboard": {
-            "value": [
-              {
-                "value": "https://altare.pro/app/dashboard",
-                "name": "original"
-              },
-              {
-                "value": "https://web.archive.org/web/20250312161828/https://altare.pro/app/auth",
-                "name": "archive"
-              }
-            ],
-            "link": true
-          }
-        },
+        "info": {},
         "events": {
           "1744646718974": {
             "value": "Altare 2.0 - more information coming later\n![branding](https://summerhosts.github.io/media/altare/2/branding.png)\n30+ new nodes, new console powered by Heliactyl Next 10, new features, new branding, colours and site, support for Discord Bots and more games\nNo data loss, all servers/resources/etc stay as they are"
@@ -470,7 +443,8 @@
             "value": "@everyone This server is not associated with Altare Technologies Inc, nothing written here reflects the views or opinions of the parent company"
           },
           "1744720929902": {
-            "value": "General chat was deleted by ether\n\n_from rtle_"
+            "title": "The Purge",
+            "value": "Ether started deleting channels. Only a few public channels remained and around 9 people were banned.\n\nGeneral chat was deleted by ether\n\n_from rtle_\n![the channel purge](https://summerhosts.github.io/media/altare/2/after_channel_purge.png)"
           },
           "1744721706181": {
             "value": "To clear this.\nI didnt even wanted it from the start i just doesnt wanted him to not love me anymore bc of my past relationships where i got used for it.\n![response 2](https://summerhosts.github.io/media/altare/2/response_1.png)\n![nude allegations](https://summerhosts.github.io/media/altare/2/nude_allegations.png)\n\nThat the second image is apparently from Ether -> Sabrina DMs\n\n_from Ether_"
@@ -568,7 +542,7 @@
             }
           },
           "1745234520550": {
-            "value": "@everyone\n\n**Altare 2**\n\nMore information on 23rd. It is in the works"
+            "value": "@everyone\n\n**Altare 2**\n\nMore information on 23rd. It is in the works\n\nHere, have a host: At some point the server was handed over to Samuel (`samcothepug`, `220849580923813898`). All staff was demoted, non-essential roles were deleted, the dashboard was replaced with [Shadow's Dash](https://shadowsdash.com/), and the panel became Pterodactyl. New free nodes, a few server types, and NSFW ads were added.\n![New free nodes](https://summerhosts.github.io/media/altare/1/new_nodes.jpg)\n![New server types](https://summerhosts.github.io/media/altare/1/new_server_creation.png)\n![NSFW ads](https://summerhosts.github.io/media/altare/1/nsfw_ads.png)"
           }
         }
       },
@@ -1282,6 +1256,10 @@
               "username": "Deleted User",
               "displayName": "Deleted User"
             }
+          },
+          "1767384313000": {
+            "title": "Discord nuked",
+            "value": "Everyone got admin and the Discord got messed up, ending up deleted and replaced by the [Ascendant](/hosts/ascendant) Discord.\n![nuke](https://summerhosts.github.io/media/altare/8/nuke.webp)"
           }
         }
       },
@@ -1622,7 +1600,7 @@
             }
           },
           "1771772473757": {
-            "value": "Hi @here\n\nAll issues should be fixed. We will try and ensure everything remains stable from now on. The panel VM's disk space had completely filled itself, which caused the panel to go down and I'm the only one with access",
+            "value": "Hi @here\n\nAll issues should be fixed. We will try and ensure everything remains stable from now on. The panel VM's disk space had completely filled itself, which caused the panel to go down and I'm the only one with access\n\nThere were some issues here and there and some nodes added. Meanwhile [Aztec](/hosts/syntexhosting) launched and had its events.",
             "author": {
               "id": "1049816501567373383",
               "username": "ethpr",
@@ -2367,7 +2345,7 @@
         "bannerUrl": "https://archive.org/download/summerhosts-attachments/5c4e1074a3f5a04a6006ae34e8f192b0c43a088ec1641031c518df4fec8b3fae.png",
         "info": {
           "Discord": {
-            "value": "https://discord.gg/Rk8z5tmphP",
+            "value": "https://discord.gg/altare",
             "link": true
           },
           "Website": {
@@ -2481,6 +2459,76 @@
               "displayName": "matt james"
             },
             "title": "Infrastructure scaling after successful beta"
+          }
+        }
+      },
+      {
+        "name": "14",
+        "slug": "14",
+        "bannerUrl": "https://archive.org/download/summerhosts-attachments/5c4e1074a3f5a04a6006ae34e8f192b0c43a088ec1641031c518df4fec8b3fae.png",
+        "description": "Altare 14 launched on November 9, 2026, operated by Relic Inc (`altare.gg`). Expanded Altare from free game and app hosting into a broader cloud platform with Altare Go, the `altr` CLI, Sandboxes, GitHub deploys, Edge Functions, Docker Apps, U3, KV, Postgres, MySQL, Valkey, Queues, Domains & DNS, Mesh, Tunnels, Email, Workstations beta, and Altare AI across 9 regions (`us-lax`, `us-pdx`, `us-dal`, `us-phl`, `nl-ams`, `gb-lon`, `cz-prg`, `in-jpr`, `sg-sgp`).",
+        "info": {
+          "Discord": {
+            "value": "https://discord.gg/altare",
+            "link": true
+          },
+          "Matador": {
+            "value": "https://matador.chat/i/altare",
+            "link": true
+          },
+          "Website": {
+            "value": "https://altare.gg",
+            "link": true
+          },
+          "Console": {
+            "value": "https://console.altare.gg",
+            "link": true
+          },
+          "Status": {
+            "value": "https://status.altare.gg",
+            "link": true
+          },
+          "Docs": {
+            "value": "https://docs.altare.gg",
+            "link": true
+          },
+          "Changelog": {
+            "value": "https://altare.gg/en/changelog",
+            "link": true
+          },
+          "Altare AI": {
+            "value": "https://tryaltare.ai",
+            "link": true
+          },
+          "Relic Discord": {
+            "value": "https://discord.gg/Rk8z5tmphP",
+            "link": true
+          }
+        },
+        "events": {
+          "1794182400000": {
+            "title": "Altare 14 launched",
+            "value": "Altare 14 launched on November 9, 2026 ([changelog](https://altare.gg/en/changelog)), introducing Altare Go and the `altr` CLI, Sandboxes, GitHub deploys with previews, Domains, a new create flow, app moves and recovery, budgets, and teams."
+          },
+          "1794268800000": {
+            "title": "Managed Postgres, Queues, and Domains added",
+            "value": "Added managed PostgreSQL 17 databases with daily backups, message queues, DNS with a firewall, cron jobs, log search and alerts, and lower storage prices ([blog](https://altare.gg/en/blog/postgres-queues-and-domains))."
+          },
+          "1794355200000": {
+            "title": "Edge Functions, MySQL, Valkey, Email, and altr 0.5.0",
+            "value": "Added Edge Functions with triggers, MySQL 8.4, Valkey 8, Docker image apps, and domain Email ([blog](https://altare.gg/en/blog/edge-functions-mysql-valkey-and-email)). Released `altr` CLI 0.5.0 with WireGuard-based Altare Mesh and HTTPS/TCP tunnels ([blog](https://altare.gg/en/blog/altr-0-5-0))."
+          },
+          "1794441600000": {
+            "title": "Altare Inference launched",
+            "value": "Launched Altare Inference (now Altare AI Platform), an OpenAI-compatible API at `https://inference.altare.global/v1` with open models including GLM-5.3, DeepSeek V4.1 Flash, Qwen, and Gemma ([blog](https://altare.gg/en/blog/altare-inference))."
+          },
+          "1794528000000": {
+            "title": "Workstations beta and end of free Altare Inference",
+            "value": "Opened Workstations beta in London for full Linux VMs over SSH or browser XFCE/GNOME/KDE desktops ([blog](https://altare.gg/en/blog/workstations-beta)). Ended free Altare Inference on Always Free the same day after heavy coding-agent usage exhausted capacity; Plus and Business kept access ([blog](https://altare.gg/en/blog/ending-free-inference))."
+          },
+          "1795219200000": {
+            "title": "Always Free starter resources updated",
+            "value": "Updated Always Free starter resources (originally 4 GB RAM, 1.25 CPU cores, 40 GB disk, and 2 server slots; later revised on Dec 15, 2026 to 4 GB RAM, 1.25 shared CPU cores, 15 GB disk, and 1 server slot) ([blog](https://altare.gg/en/blog/always-free-starter-resources))."
           },
           "1796588508854": {
             "value": "We are back but not fully, discord might not work 100% as before but we are still working on it.",
@@ -2897,7 +2945,7 @@
             "title": "40,000 Discord members"
           },
           "1797777937115": {
-            "value": "# Altare Staff Applications Are Open @everyone\n\nWe are looking for people to join the Altare team and help our customers.\n\n**Open roles**\n- **Support:** Answer tickets about servers, plans and accounts.\n- **Technical support:** Solve harder tickets like crashes, plugins and networking.\n- **Discord moderator:** Keep this server helpful and safe.\n- **Abuse review:** Check reports, suspensions and appeals.\n\n**Before you apply**\n- Have your Discord ID ready. The form shows you how to find it.\n- Use an email you check often. We send the result there.\n- Answer the example tickets in your own words.\n- No experience is fine, just be honest about it.\n\n**Apply here**\nhttps://forms.altare.global\n\nPlease send only one application. We read every one ourselves and will email you with the result.\n\nAltare will never ask you for a password or a payment to join the team.",
+            "value": "# Altare Staff Applications Are Open @everyone\n\nWe are looking for people to join the Altare team and help our customers.\n\n**Open roles**\n- **Support:** Answer tickets about servers, plans and accounts.\n- **Technical support:** Solve harder tickets like crashes, plugins and networking.\n- **Discord moderator:** Keep this server helpful and safe.\n- **Abuse review:** Check reports, suspensions and appeals.\n\n**Before you apply**\n- Have your Discord ID ready. The form shows you how to find it.\n- Use an email you check often. We send the result there.\n- Answer the example tickets in your own words.\n- No experience is fine, just be honest about it.\n\n**Apply here**\nhttps://forms.altare.global\n\nPlease send only one application. We read every one ourselves and will email you with the result.\n\nAltare will never ask you for a password or a payment to join the team.\n\nFollow-up note: To clarify, this is NOT a paid position.",
             "author": {
               "id": "1117030742338318346",
               "username": "gr.eeee",
@@ -3439,7 +3487,7 @@
         }
       },
       "1770598927107": {
-        "value": "@everyone\n\n**Introducing the NA1 desktop app**\n\nWe've made a really nice desktop app for NA1. It feels a lot more native, has tabs, a more desktop-suited layout and it's generally quite nice to use.\n\nDownload it via:\nhttps://github.com/altaresoftware/na1-apps/releases/tag/1\n\nUnder Assets find the version suited to your operating system.\n`.exe` for Windows x86/arm64\n`.dmg` for macOS\n`.AppImage` for any Linux distro\n\nWe'll give the first 100 people to give the app a go a free 1250 coins. You can DM me with a screenshot of you having it open to claim it\n\nThe code for the app is fully open source, just look inside desktop/ of that repo\n![messages/attachment_1470223203753398355.png](https://archive.org/download/summerhosts-attachments/5a41bc1d0cd579950d0edde4096c31e859f14c7491794da36904b453707a3287.png)",
+        "value": "After updates to NA1's site, a desktop app was released.\n\n@everyone\n\n**Introducing the NA1 desktop app**\n\nWe've made a really nice desktop app for NA1. It feels a lot more native, has tabs, a more desktop-suited layout and it's generally quite nice to use.\n\nDownload it via:\nhttps://github.com/altaresoftware/na1-apps/releases/tag/1\n\nUnder Assets find the version suited to your operating system.\n`.exe` for Windows x86/arm64\n`.dmg` for macOS\n`.AppImage` for any Linux distro\n\nWe'll give the first 100 people to give the app a go a free 1250 coins. You can DM me with a screenshot of you having it open to claim it\n\nThe code for the app is fully open source, just look inside desktop/ of that repo\n![messages/attachment_1470223203753398355.png](https://archive.org/download/summerhosts-attachments/5a41bc1d0cd579950d0edde4096c31e859f14c7491794da36904b453707a3287.png)",
         "title": "NA1 desktop app",
         "author": {
           "id": "1049816501567373383",
@@ -3554,7 +3602,7 @@
         "value": "We have spare NVIDIA H100 / L40S' available\n\nNeed GPU compute for AI? Contact sales@octant.sh"
       },
       "1739832451974": {
-        "value": "Ether asked _the people_ if he should release his music album (\"the matt james album\"). Majority (6 people as of 1970-01-21 03:18 UTC) voted 👍. He said it will come out in april/june cuz he has to finish some songs.\nHe also said the album was originally meant to be \"a load of hating on nayskutzu\" but he \"abandoned all those songs except 1\". The main song is \"00:46 am in santiago\" (changed from \"2:06 am in santiago\") and the \"good one\" is \"workplace health concerns\"",
+        "value": "Ether asked _the people_ if he should release his music album (\"the matt james album\"). Majority (6 people as of 2025-02-18 18:57 UTC) voted 👍. He said it will come out in april/june cuz he has to finish some songs.\nHe also said the album was originally meant to be \"a load of hating on nayskutzu\" but he \"abandoned all those songs except 1\". The main song is \"00:46 am in santiago\" (changed from \"2:06 am in santiago\") and the \"good one\" is \"workplace health concerns\"",
         "title": "The music album"
       },
       "1739883300251": {
@@ -3658,6 +3706,10 @@
       "1741359437675": {
         "value": "The Aether node was announced. The status page was also promised to be delivered shortly.\n\n@everyone\n**Introducing Aether**\n\nOur new node, Aether is up and ready for deployment! Sorry for the delays with status page, I promise it'll be released shortly - on it, you'll be able to view current usage and specs of each node.\n\nWe're also (finally) making it so you can transfer your server between nodes on the dashboard, as well as upgrading/downgrading resources!\n\nEnjoy!\n\nAether is our fastest node yet 👀",
         "title": "Another node!"
+      },
+      "1741094898919": {
+        "title": "Sold & online",
+        "value": "Octant was sold (exact date not noted). On this date it was announced that the dashboard was online at https://hosting.octant.sh/. All following quoted messages were sent by Sabrina Goom unless specified otherwise.\n\n_From @Fraser (justplinxy)_:\nWe're Live! @everyone\n\nIt's been a long time coming, especially for those who were around for Alwy, but we're finally back! @Sabrina | CEO and I have been working hard to bring you a fully custom server creation dashboard. With our coin system, you can deploy and manage your servers while still benefiting from the reliability and performance of Pterodactyl.\n\nTo get you started, every new user will receive 350 coins upon registration.\n\nNo more waiting - start deploying your servers today: https://hosting.octant.sh"
       }
     },
     "references": {
@@ -3693,7 +3745,7 @@
         "value": "https://www.youtube.com/watch?v=rpP9hIjgJe0",
         "link": true
       },
-      "Discord": {
+      "Discord (renamed)": {
         "value": "https://discord.gg/vnB9hNfqGD",
         "link": true
       },
@@ -3891,6 +3943,14 @@
         "value": "https://xeh.sh",
         "link": true
       },
+      "App": {
+        "value": "https://xeh.sh/app",
+        "link": true
+      },
+      "Dashboard": {
+        "value": "https://xeh.sh/app/dashboard",
+        "link": true
+      },
       "Panel": {
         "value": "https://panel.xeh.sh",
         "link": true
@@ -3920,6 +3980,10 @@
       "1740331302229": {
         "value": "The host was rebranded to [Nexio Cloud](/hosts/nexiocloud). It was also announced that it was going to be released very soon. Events and more info will be in the new [Nexio Cloud page](/hosts/nexiocloud)",
         "title": "Rebrand"
+      },
+      "1739306048549": {
+        "title": "Shutdown",
+        "value": "The XEH Discord server was deleted after an @everyone ping stating that XEH would shut down and node data would be gone by listed dates.\nScreenshot of the dates (provided by cooldragon12346 in the news channel of the other XEH Discord, [message link](https://discord.com/channels/1322308245263614062/1322549686489321597/1338971357651800184)):\n![shutdown screenshot](https://summerhosts.github.io/media/xeh/Octant/when%20data%20goes%20poof.png)"
       }
     },
     "references": {

@@ -7,7 +7,15 @@ interface Props {
 }
 
 const { info } = Astro.props;
+const hasInfo = Object.keys(info).length > 0;
 ---
 
-<h2>Info</h2>
-<LinksList links={info} />
+{
+  hasInfo && (
+    <>
+      <h2>Info</h2>
+      <LinksList links={info} />
+    </>
+  )
+}
+

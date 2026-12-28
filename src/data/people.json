@@ -49,7 +49,7 @@
         "Straw.page site": {
           "value": [
             {
-              "name": "original",
+              "name": "original (404)",
               "value": "https://ceoofyt.straw.page/"
             },
             {
@@ -57,6 +57,14 @@
               "value": "https://web.archive.org/web/20260504193820/https://ceoofyt.straw.page/"
             }
           ],
+          "link": true
+        },
+        "YouTube (@ceoofyt)": {
+          "value": "https://www.youtube.com/@ceoofyt",
+          "link": true
+        },
+        "Last.fm": {
+          "value": "https://www.last.fm/user/CEOofYT",
           "link": true
         }
       }
@@ -204,7 +212,8 @@
       "Owns SRYDEN and ZTL",
       "Previous owner of Octant",
       "Developer of Skyport, Argon, Heliactyl, Palladium, Radar, Watchtower, Cryogenic and Terra",
-      "Other names: atqr1 (telegram), halex (npm), badsk, mark brown, atqr, am5z, ampere, ararat, King Tino, eth, Matt James Garcia Iwayan Taglinao the Third, Etherealized, Inter, plex, layerxbt, layer"
+      "Other names: atqr1 (telegram), halex (npm), badsk, mark brown, atqr, am5z, ampere, ararat, King Tino, eth, Matt James Garcia Iwayan Taglinao the Third, Etherealized, Inter, plex, layerxbt, layer",
+      "Previously worked for local UK companies, Altare, and Wispbyte (under its former name)"
     ],
     "socials": {
       "discord": [
@@ -333,10 +342,14 @@
         }
       ],
       "github": "https://github.com/ethzr",
-      "youtube": "https://www.youtube.com/@etherxr/",
+      "youtube": "https://www.youtube.com/@ethzr",
       "instagram": "https://instagram.com/mzttjames",
       "x": "https://x.com/ethqzr",
       "webpages": {
+        "Personal site": {
+          "value": "https://mattjzm.es/",
+          "link": true
+        },
         "GitHub accounts": {
           "value": [
             {
@@ -361,11 +374,11 @@
         "Portfolio": {
           "value": [
             {
-              "name": "ether.pizza",
+              "name": "ether.pizza (expired)",
               "value": "https://www.ether.pizza/"
             },
             {
-              "name": "ether.z1.software",
+              "name": "ether.z1.software (offline)",
               "value": "https://ether.z1.software/"
             }
           ],
@@ -374,7 +387,7 @@
         "Blog": {
           "value": [
             {
-              "name": "ether.ztl.sh",
+              "name": "ether.ztl.sh (offline)",
               "value": "https://ether.ztl.sh/"
             },
             {
@@ -392,11 +405,11 @@
           ],
           "link": true
         },
-        "ASCII portrait": {
+        "ASCII portrait (offline)": {
           "value": "https://z1.software/",
           "link": true
         },
-        "ghost.io site": {
+        "ghost.io site (unavailable)": {
           "value": "https://ether-1.ghost.io/",
           "link": true
         },
@@ -418,6 +431,14 @@
         },
         "badsk on Urban Dictionary": {
           "value": "https://www.urbandictionary.com/define.php?term=Badsk",
+          "link": true
+        },
+        "Instagram (mattjzmes)": {
+          "value": "https://www.instagram.com/mattjzmes",
+          "link": true
+        },
+        "Skyport": {
+          "value": "https://skyport.dev/",
           "link": true
         }
       }
