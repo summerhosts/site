@@ -77,7 +77,7 @@
             "title": "Small panel update"
           },
           "1741550648889": {
-            "value": "JS and Python coming soon. Radar is finally able to handle it without suspending the servers falsely\n![dashboard preview](https://summerhosts.github.io/media/altare/radar_false_flag.png)\n\n@here There is a severe shortage of capacity in Tokyo\n\nDue to this, the single node we have there (jp-tky-1) is extremely overloaded. We apologize for this, please use an alternative location when possible\n\nYou can see the usage of each node via https://status.altare.pro by looking at the bars below the name of each machine"
+            "value": "JS and Python coming soon. Radar is finally able to handle it without suspending the servers falsely\n![dashboard preview](https://summerhosts.github.io/media/altare/1/radar_false_flag.png)\n\n@here There is a severe shortage of capacity in Tokyo\n\nDue to this, the single node we have there (jp-tky-1) is extremely overloaded. We apologize for this, please use an alternative location when possible\n\nYou can see the usage of each node via https://status.altare.pro by looking at the bars below the name of each machine"
           },
           "1741801580076": {
             "value": "`Lisa NightShade` made a profile picture for the Mari bot apparently\n![mari bot pfp](https://summerhosts.github.io/media/altare/1/mari_bot_pfp.jpg)",
@@ -91,7 +91,7 @@
             "value": "All users are being migrated to Argon, please give us another 30 mins\nFinished\nTurning panel off"
           },
           "1741827045435": {
-            "value": "**Maintenance complete**\n\nWe have finished the migration from Pterodactyl to Argon, it has gone as planned with no issues. We also fixed a few bugs, moved edit resources & delete and added a few features\n\npanel.altare.pro is no longer available as we no longer use Pterodactyl, please use the console/dashboard\n![dashboard preview](https://summerhosts.github.io/media/altare/dashboard_preview_2.png)"
+            "value": "**Maintenance complete**\n\nWe have finished the migration from Pterodactyl to Argon, it has gone as planned with no issues. We also fixed a few bugs, moved edit resources & delete and added a few features\n\npanel.altare.pro is no longer available as we no longer use Pterodactyl, please use the console/dashboard\n![dashboard preview](https://summerhosts.github.io/media/altare/1/2_dashboard_preview.png)"
           },
           "1741875184994": {
             "value": "Emergency maintenance on jp-tky-1"
@@ -298,7 +298,7 @@
             "value": "Check the date you absolute melts, do you notice what day it is"
           },
           "1743510250488": {
-            "value": "Nothing\n![new dash](https://summerhosts.github.io/media/altare/3_dashboard_preview.png)"
+            "value": "Nothing\n![new dash](https://summerhosts.github.io/media/altare/1/3_dashboard_preview.png)"
           },
           "1743518473357": {
             "value": "Altare is raising capital\n\nIf you have relations to any investors or anyone / any entity that may be interested, please email funding@altare.pro\n\nWe are putting our plan in place to scale up to being the world's largest free host. Despite our april fools announcement earlier, we are going to compete with them at their size, without compromising on our quality"
@@ -473,7 +473,7 @@
             "value": "General chat was deleted by ether\n\n_from rtle_"
           },
           "1744721706181": {
-            "value": "To clear this.\nI didnt even wanted it from the start i just doesnt wanted him to not love me anymore bc of my past relationships where i got used for it.\n![response 2](https://summerhosts.github.io/media/altare/response_1.png)\n![nude allegations](https://summerhosts.github.io/media/altare/nude_allegations.png)\n\nThat the second image is apparently from Ether -> Sabrina DMs\n\n_from Ether_"
+            "value": "To clear this.\nI didnt even wanted it from the start i just doesnt wanted him to not love me anymore bc of my past relationships where i got used for it.\n![response 2](https://summerhosts.github.io/media/altare/2/response_1.png)\n![nude allegations](https://summerhosts.github.io/media/altare/2/nude_allegations.png)\n\nThat the second image is apparently from Ether -> Sabrina DMs\n\n_from Ether_"
           },
           "1744721818382": {
             "value": "kindly don't blame her for this it's also my fault as well, i could have made it clear she doesn't need to\n\nI am writing a large announcement on my position on all of this madness and how we will proceed. Altare will remain operational and as it is to clarify, these are personal matters\n\nI also should not have said that to [Sabrina](/people/sabrina-goom), I apologise for saying the messages on the right\n\nI love him more than anything else and just want to make him happy with everything i can.\nIm scared to get left once again bc i dont provide what he wants in this case (nudes).\nI did it one time and never again he can confirm it.\n![allegations](https://summerhosts.github.io/media/funnies/allegations_1.png)\n![itznan simping](https://summerhosts.github.io/media/altare/2/itznan_dms.png)\n\nIdk what yall tried with this but yea"
@@ -645,7 +645,7 @@
             "value": "The consequences of altare 6 were announced by the \"Fourth Reich of Altare\" bot _(1412059671555997696)_\n\n@everyone\n\n**It's time for Altare 6**\n\nThis will be a :warning: **full reset** :warning: of the host, with the exception of coins and resources. This has not happened since Altare 3, so it's overdue. Please **backup your server data**. Thank you (:\n\n_What's coming_\n\n- Huge new nodes with up to 512GB RAM, in all locations. All performance and uptime issues will be completely gone.\n- Major improvements to Arc, introduction of the Arc 2.1 family of models, access to deep search, tools and more.\n- Heliactyl Next 14 and an improved status page, significantly better console uptime, better mobile support and more.\n- Better, faster support. More giveaways, events, rewards and such\n\nOur domain will change from `altare.cv` to `altr.cc` as well\n\nComing this week. Thank you for sticking with Altare\n[attachment](https://summerhosts.github.io/media/altare/6/6.png)\n\n_The following messages were announced by the Altare bot (1412059671555997696)_"
           },
           "1757014810139": {
-            "value": "[attachment](https://summerhosts.github.io/media/altare/6/dashboard.png)"
+            "value": "[attachment](https://summerhosts.github.io/media/altare/6/6_dashboard.png)"
           },
           "1757180572168": {
             "value": "Altare v6 is on hold\n\n@everyone\n\nPlease note that Altare 6 is on schedule, the reset will be completed tomorrow - the new console has finished development and will be privately tested today.\n\nThe Asia nodes will not be available while we source a new provider. They will be upgraded to our new standards to ensure decent enough performance.\n\nKarlskrona, SE, Stockholm, SE, Amsterdam, NL, so on will be available, ALL locations on Altare v6 are what we would consider \"High Performance - Max\" locations by v5 standards. This means they have several hundred GBs of RAM and enough capacity for thousands of servers."
@@ -709,11 +709,11 @@
             "value": "In order to get the host out as fast as possible for people, we’ll release with less nodes and then add them over the next few hours\n\nCore regions (London, Frankfurt, Singapore, Mumbai, etc) will be present immediately"
           },
           "1759767162178": {
-            "value": "Altare 7 is released. Its running on Heliactyl Next 14 2510 Manzanera\n\n@everyone\n\n<:altare:1415667527320600699> **Altare 7 (beta) is here.**\n\nhttps://console.altr.cc/\nhttps://control.altr.cc/ _(new panel)_\n\nNot all locations are available yet. We're working adding the rest of the locations in South America and Falkenstein/Helsinki from Altare 6. This will be available later today.\n\nThe console is much more stable yet, even though we haven't pushed the rewrite yet. This will happen in the next few days when we're confident in it.\n\nElsewhere, we're aware of the huge amount of allegations and accusations against Altare due to misconduct from a former team member. We addressed this a few days and expect no disruption to Altare's operations or to our reputation.\n\nYou can also manage your server via the bot now - try the link command.\n\nThis is just the start of Altare 7, we just wanted to get it out. There is a LOT more coming over the next few hours and days.\n![bot 1](https://summerhosts.github.io/media/altare/branding.png)",
+            "value": "Altare 7 is released. Its running on Heliactyl Next 14 2510 Manzanera\n\n@everyone\n\n<:altare:1415667527320600699> **Altare 7 (beta) is here.**\n\nhttps://console.altr.cc/\nhttps://control.altr.cc/ _(new panel)_\n\nNot all locations are available yet. We're working adding the rest of the locations in South America and Falkenstein/Helsinki from Altare 6. This will be available later today.\n\nThe console is much more stable yet, even though we haven't pushed the rewrite yet. This will happen in the next few days when we're confident in it.\n\nElsewhere, we're aware of the huge amount of allegations and accusations against Altare due to misconduct from a former team member. We addressed this a few days and expect no disruption to Altare's operations or to our reputation.\n\nYou can also manage your server via the bot now - try the link command.\n\nThis is just the start of Altare 7, we just wanted to get it out. There is a LOT more coming over the next few hours and days.\n![bot 1](https://summerhosts.github.io/media/altare/7/branding.png)",
             "title": "Release!"
           },
           "1759954818104": {
-            "value": "@everyone\n\nThe first part of the new console update is here (:\n\nYou can try out the Casino, currently it's in beta with 6 games. It's completely fair, the backend is fairly simple and the chances are essentially 50 50. There is now a new layout, and lots of small improvements and bug fixes including to the AFK page and editing a server's package.\n\nMobile support is also a lot better now, although still not entirely usable. All of the other new features will come tomorrow\n![new dashboard 1](https://summerhosts.github.io/media/altare/new_dashboard_1.png)\n![new dashboard 2](https://summerhosts.github.io/media/altare/new_dashboard_2.png)",
+            "value": "@everyone\n\nThe first part of the new console update is here (:\n\nYou can try out the Casino, currently it's in beta with 6 games. It's completely fair, the backend is fairly simple and the chances are essentially 50 50. There is now a new layout, and lots of small improvements and bug fixes including to the AFK page and editing a server's package.\n\nMobile support is also a lot better now, although still not entirely usable. All of the other new features will come tomorrow\n![new dashboard 1](https://summerhosts.github.io/media/altare/7/new_dashboard_1.png)\n![new dashboard 2](https://summerhosts.github.io/media/altare/7/new_dashboard_2.png)",
             "title": "Console update"
           },
           "1760977733080": {
@@ -1821,7 +1821,7 @@
         }
       },
       "1764977016139": {
-        "value": "@everyone things are a bit quiet here. but everything is in fact coming\n![vid](https://summerhosts.github.io/media/ascendant/ascrev2.webp)",
+        "value": "@everyone things are a bit quiet here. but everything is in fact coming\n[vid](https://summerhosts.github.io/media/ascendant/ascrev2.mp4)",
         "title": "Coming soon",
         "author": {
           "id": "287810414094450699",
