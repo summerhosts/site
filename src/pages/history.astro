@@ -176,7 +176,6 @@ const hostsGraph = `flowchart TD;
 
 <BaseLayout title="History | Summerhosts" description="An overview on the history of summer hosts.">
   <h1>History</h1>
-  <div class="quote">Some of the text in this graph is a link.</div>
 
   <h2>Hosts</h2>
   <div class="graph-container outline">
@@ -269,10 +268,51 @@ const hostsGraph = `flowchart TD;
     fill: var(--secondary-color);
   }
 
+  :global(.mermaid .clickable rect),
+  :global(.mermaid .clickable polygon),
+  :global(.mermaid .clickable circle),
+  :global(.mermaid .clickable ellipse),
+  :global(.mermaid a .node rect),
+  :global(.mermaid a .node polygon),
+  :global(.mermaid a .node circle),
+  :global(.mermaid a .node ellipse) {
+    stroke: var(--secondary-color);
+  }
+
+  :global(.mermaid .clickable .nodeLabel),
+  :global(.mermaid .clickable .nodeLabel p),
+  :global(.mermaid .clickable .nodeLabel span),
+  :global(.mermaid .clickable text),
+  :global(.mermaid a .nodeLabel),
+  :global(.mermaid a .nodeLabel p),
+  :global(.mermaid a .nodeLabel span),
+  :global(.mermaid a text) {
+    color: var(--secondary-color);
+    fill: var(--secondary-color);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  :global(.mermaid .clickable:hover rect),
+  :global(.mermaid .clickable:hover polygon),
+  :global(.mermaid .clickable:hover circle),
+  :global(.mermaid .clickable:hover ellipse),
   :global(.mermaid a:hover .node rect),
   :global(.mermaid a:hover .node polygon),
   :global(.mermaid a:hover .node circle),
   :global(.mermaid a:hover .node ellipse) {
     fill: var(--tertiary-color);
+  }
+
+  :global(.mermaid .clickable:hover .nodeLabel),
+  :global(.mermaid .clickable:hover .nodeLabel p),
+  :global(.mermaid .clickable:hover .nodeLabel span),
+  :global(.mermaid .clickable:hover text),
+  :global(.mermaid a:hover .nodeLabel),
+  :global(.mermaid a:hover .nodeLabel p),
+  :global(.mermaid a:hover .nodeLabel span),
+  :global(.mermaid a:hover text) {
+    color: var(--primary-color);
+    fill: var(--primary-color);
   }
 </style>
