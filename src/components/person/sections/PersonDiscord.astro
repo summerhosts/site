@@ -10,26 +10,42 @@ const { discords } = Astro.props;
 
 <h3>Discord</h3>
 
-<div>
-  <div class="container">
-    {
-      discords.map((d) => (
-        <div class="outline">
-          <h2>
-            <span class="short-code">{d.id}</span>
-          </h2>
-          <span>usernames: {d.usernames.join(", ")}</span>
-          <span>display names: {d.displayNames.join(", ")}</span>
-        </div>
-      ))
-    }
-  </div>
+<div class="container">
+  {
+    discords.map((d) => (
+      <div class="card outline">
+        <h2>
+          <span class="short-code">{d.id}</span>
+        </h2>
+        {d.usernames.length > 0 && (
+          <div class="field">
+            <span class="label">usernames</span>
+            <div class="values">
+              {d.usernames.map((username) => (
+                <span class="short-code">{username}</span>
+              ))}
+            </div>
+          </div>
+        )}
+        {d.displayNames.length > 0 && (
+          <div class="field">
+            <span class="label">display names</span>
+            <div class="values">
+              {d.displayNames.map((displayName) => (
+                <span class="short-code">{displayName}</span>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    ))
+  }
 </div>
 
 <style>
   h2 {
     margin: 0;
-    margin-bottom: 0.3em;
+    margin-bottom: 0.25em;
     padding: 0;
 
     width: 100%;
@@ -38,13 +54,31 @@ const { discords } = Astro.props;
 
   .container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, 20em);
+    grid-template-columns: repeat(auto-fill, minmax(min(20em, 100%), 1fr));
     gap: 1em;
   }
 
-  .container > * {
+  .card {
     display: flex;
     flex-direction: column;
+    gap: 0.6em;
     padding: 1em;
+  }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3em;
+  }
+
+  .label {
+    font-size: 0.85em;
+    color: color-mix(in srgb, var(--secondary-color) 70%, var(--background-color));
+  }
+
+  .values {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35em;
   }
 </style>
