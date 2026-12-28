@@ -1782,7 +1782,8 @@
               "id": "1489757930801725613",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "Altare software goes open source"
           },
           "1775296945674": {
             "value": "@everyone Release is scheduled for early next week now, my apologies",
@@ -1790,7 +1791,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Release delayed to next week"
           },
           "1775404685397": {
             "value": "Will it come?",
@@ -1798,7 +1800,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Waiting for release"
           },
           "1775592377339": {
             "value": "@everyone Altare is in the process of switching from Pterodactyl & Heliactyl Next to Skyport. This is the reason for the delays, we apologise. It is coming and will exceed your expectations. Here's how the (stock) Skyport Panel looks like\n\n![assets/messages/attachment_1491167250973982863.png](https://archive.org/download/summerhosts-attachments/43642e4275ff4291c2f3d7c22eb5583a652d61c7346c3aee30d6c300f307e4b9.png)",
@@ -1806,7 +1809,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Switching to Skyport"
           },
           "1775592573351": {
             "value": "In other news, there will be an upcoming announcement about the release of our next generation Altare Arc family of models which set a new frontier, plus the public release of Altare AI",
@@ -1814,7 +1818,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Next gen Arc models and Altare AI teased"
           },
           "1775659356445": {
             "value": "~~Live in 18 minutes: https://www.youtube.com/watch?v=nZvnWad5j10~~",
@@ -1822,7 +1827,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Live announcement link posted"
           },
           "1775660361508": {
             "value": "@everyone Unfortunately we cannot make it live, but it is up on a YouTube alternative at: https://odysee.com/Altare-11-is-coming:3",
@@ -1830,7 +1836,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Announcement moved to Odysee"
           },
           "1775660374124": {
             "value": "Our choice of music was likely the reason it was taken down",
@@ -1838,7 +1845,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Music likely caused takedown"
           },
           "1775752193675": {
             "value": "For any customers of it, Altare's private VM services have fully recovered. There was an outage with Cosmic yesterday: https://status.as30456.net/cmnqoavlq05i1s5biogcu6stj",
@@ -1846,7 +1854,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Private VM services recovered after Cosmic outage"
           },
           "1775757150919": {
             "value": "-# for anyone who has NOT yet watched the above live announcement (do watch it)\n# Altare officially releases on 13 April 2026\n\nWith 10gb default ram, locations across Asia, Europe, North America. A new economy, and a new console powered by Skyport",
@@ -1854,7 +1863,8 @@
               "id": "1082968457559146506",
               "username": "oiupoyt",
               "displayName": "./katR"
-            }
+            },
+            "title": "Altare 11 release date announced"
           },
           "1776072543223": {
             "value": "@everyone Altare was not meant to be fully released yesterday, it was in a very unfinished state\n\nWe're fixing all of the bugs, over 20 have been fixed this morning. We expected this, it's a brand new panel. Once everything is fixed, all of the locations and software types will be added\n\nWe also want to fancy-ify the UI in places such as create server, bring back a wallet, so on. But the priority is getting the panel to work with better stability than it's predecessor",
@@ -1862,7 +1872,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Early launch was unfinished, bugs being fixed"
           },
           "1776085500307": {
             "value": "\\<:altr_warning:1466153194269708358> The Panel (Altare.gg) will be unavailable for approximately 6 hour due to scheduled maintenance.Your servers will continue running without interruption and no data will be lost.\n\nThank you for your patience!",
@@ -1870,7 +1881,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Panel maintenance"
           },
           "1776090423097": {
             "value": "\\<:altr_yes:1466120038368018454> The panel is back up, please do relogin and thanks for your cooperation\n\nhappy servers",
@@ -1878,7 +1890,8 @@
               "id": "1082968457559146506",
               "username": "oiupoyt",
               "displayName": "./katR"
-            }
+            },
+            "title": "Panel back online"
           },
           "1776188950773": {
             "value": "@everyone We will hard fork the Skyport panel and daemon and call the new panel Altport. The UI, features will change significantly over the next few days and weeks. Any bug fixes and improvements that would be useful to the core panel will be backported and pushed to Skyport\n\nIn the next day or two, we will add a significant number of locations, plus lots of new software types (Minecraft Bedrock and proxies, Node.js, Bun, Python, etc)\n\n**If you experience any panel issues or bugs, please DM me directly as it is difficult to go through all of the bug reports.** Our new software is not mature yet, and the release of it has not been particularly smooth, but it will allow us to build a better host than what we could have from the base of Altare 10, and it is significantly more performant and stable in production",
@@ -1886,7 +1899,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Skyport forked into Altport"
           },
           "1776189046501": {
             "value": "We will launch these locations initially:\n- London, GB\n- Nottingham, GB\n- Wolverhampton, GB\n- Paris, FR\n- New York, US\n\nPlus plenty of locations around Asia that I don't know many details of yet",
@@ -1894,7 +1908,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Initial Altport locations"
           },
           "1776189185497": {
             "value": "Alongside this, here's what features we will add:\n- Subdomains\n- Plugins and mods management\n- Transfer location / node (you will be able to initiate it yourself)\n- Automatic backups\n- Databases\n- More features in the file manager\n- Minecraft specific features (worlds, players, so on)\n\nAnd the usual things such as a wallet, more ways to earn credits",
@@ -1902,7 +1917,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Planned Altport features"
           },
           "1776189268244": {
             "value": "If you find a bug / issue with the panel please create an issue at\nhttps://github.com/skyportsh/panel/issues\n\nif you find a bug / issue with the daemon (skyportd) please create an issue at\nhttps://github.com/skyportsh/skyportd/issues\n\nI'm sure the Skyport team will value you sharing your feedback / bug reports on github without spamming their dms. **Please be mindful when creating issues, don't create issues for servers not starting. Create an issue if its a real problem like eg: Console not loading and etc**",
@@ -1910,7 +1926,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Bug reporting guidelines"
           },
           "1776287479836": {
             "value": "@everyone\n\nA few things:\n- The major update to the console to bring improvements and bug fixes is coming tomorrow (BST time)\n- We will be launching our Altare 10 backups portal tomorrow as well. This will mean you can enter your prior server ID(s) and receive backups as long as your account email matches the one on the account that owned your old servers\n\n⚠️ **Important:** We are also making a quick advisory to users of some significantly smaller hosts, primarily Nexar and the (new) SyntexHosting, please keep frequent local backups of your files if you choose to use them upon their relaunch if it happens. Altare will pursue a campaign to bring their services to an end, as we believe that while competition is great and pushes the industry forward, what doesn't is defamation, carding, fraud, attacks on individuals and a dodgy service with untrusted providers. Both hosts have a mix of both, a quick bit of research proves both. \n\nAltare has always had a great relationship with the teams of many, many other hosts, even free hosts the same size as us. However, when there's hosts that target our users and operate with these practices, we will always protect our users and ensure they are no longer a risk to our people\n\nDiscord OAuth will be added to Altare shortly, and if you are in the Discord servers for either of them, we'll automatically show you this warning and what steps to take",
@@ -1918,7 +1935,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Backups portal, Nexar and Syntex warning, Discord OAuth"
           },
           "1776287622464": {
             "value": "Since the beginning, we have always done as much as we can to protect our users, and people in the hosting industry in general. We reported over 6 data breaches at hosts of different sizes and ensured several fraudulent hosts came to an end. We'll keep doing that for as long as we exist",
@@ -1926,7 +1944,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Altare's history of reporting breaches"
           },
           "1776287828181": {
             "value": "Also, **thank you all for DMing me bug reports**. I may not reply but they have all been added to the list. If I have time I'll give everyone who reported a bug a free 750 credits (:",
@@ -1934,7 +1953,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Bug report credits offered"
           },
           "1776354691960": {
             "value": "@everyone Migrate the panel back to Pterodactyl?",
@@ -1942,7 +1962,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Poll: migrate back to Pterodactyl?"
           },
           "1776362036937": {
             "value": "4.32:1",
@@ -1950,7 +1971,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Reply to migration poll"
           },
           "1776417721403": {
             "value": "@everyone I am working on a major refresh to Altare as a whole\n\nNew panel based on Pterodactyl for stability, new brand colours, new dashboard, new website and services. I don't know when it will be finished but the priority is for it to be as soon as possible\n\nIt is clear both Altare 10 and 11 have been failures. We will start from the beginning once again",
@@ -1958,7 +1980,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Altare refresh announced, Altare 10 and 11 called failures"
           },
           "1776417765262": {
             "value": "**This will not be something that takes weeks. It is mostly finished**",
@@ -1966,7 +1989,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Refresh will be quick"
           },
           "1776417810855": {
             "value": "Current panel will stay online for a while so people can migrate their servers to Altare 11 (attempt 2)",
@@ -1974,7 +1998,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Migration to Altare 11 attempt 2"
           },
           "1776704638469": {
             "value": "Hi @everyone\n\nPlease back up your data on Altare 11. We will be migrating to a new dashboard and panel within the next 24 hours. You will all have ~7 days to move your data over. We will call the new platform 11.5 rather than Altare 12\n\nThere is plenty more to announce, but we'll do that when it's all actually launched rather than say something and then miss the release date",
@@ -1982,7 +2007,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Migration to 11.5 announced"
           },
           "1776704669193": {
             "value": "It will be easier if you back up prior to the relaunch, then it's just a few clicks to migrate your data and set up your servers again",
@@ -1990,7 +2016,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Back up data before relaunch"
           },
           "1776704755847": {
             "value": "### After this, are not resetting our free hosting until at the earliest late June 2026\n\nOur goal from now on is stability and nothing more. The problems we have had with Altare's free hosting have delayed all of the other things we want to launch and enough is enough",
@@ -1998,7 +2025,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "No free hosting resets until late June"
           },
           "1776705712511": {
             "value": "⚠️ **Change of plans:** I'm aware you can't backup data. So we'll migrate it for you instead, no need to worry",
@@ -2006,7 +2034,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Automatic data migration instead of backups"
           },
           "1776794555634": {
             "value": "@here Old panel has been turned off. Migration is under way. We are performing a complete restructuring of Altare's board and team and hiring many new people at the same time",
@@ -2014,7 +2043,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Old panel shut down, team restructure"
           },
           "1777129556906": {
             "value": "@here Did you all know that Altare 12 is real\n\n![assets/messages/attachment_1497614649669980300.png](https://archive.org/download/summerhosts-attachments/a47fd0af2c107a8bd661a8083d9495ba1540ff6c161b3edfe12bbbb3c30164e5.png)",
@@ -2022,7 +2052,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Altare 12 teased"
           },
           "1777129589308": {
             "value": "It will probably release somewhat unfinished with just hosting and not the cloud platform. But most of you don't really want VMs anyway",
@@ -2030,7 +2061,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Altare 12 may launch unfinished"
           },
           "1777154477772": {
             "value": "The panel is already up, but not the console. I left a read only account with some obvious credentials up if anyone wants to try guess. https://panel.altare.gg",
@@ -2038,7 +2070,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Panel up before console"
           },
           "1777226282856": {
             "value": "@here The release is delayed because my Uber had a collision with a tractor. As unlikely as it sounds, it is true",
@@ -2046,7 +2079,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Release delayed by Uber crash"
           },
           "1777226297576": {
             "value": "Subsequently I haven't been able to do much work today",
@@ -2054,7 +2088,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Uber crash prevented work"
           },
           "1777226327544": {
             "value": "It'll be tomorrow morning instead or later tonight",
@@ -2062,7 +2097,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Release moved to tomorrow or later"
           },
           "1777226361299": {
             "value": "You can all thank my Uber driver for the 400th delay to Altare",
@@ -2070,7 +2106,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Joke about 400th delay"
           },
           "1777392771994": {
             "value": "@here Sorry for being absent there is a large backlog of VM orders and such to deal with. If affected: DM me with your order details (ex. what VM plan you got) again to make this a bit quicker",
@@ -2078,7 +2115,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "VM order backlog"
           },
           "1777392784882": {
             "value": "I'm back to working on Altare",
@@ -2086,7 +2124,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Back to working on Altare"
           },
           "1777392807955": {
             "value": "The new console is essentially finished, just setting up locations I'd expect Altare 12 to be out tonight",
@@ -2094,7 +2133,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "New console nearly finished"
           },
           "1777392959219": {
             "value": "**Please keep this in mind:** the new console really isn't that good yet. but it's stable and will work well for a long time. There is a lot of UI that needs refining and features to add, plus the panel isn't built into it (instead you use Pterodactyl), and usually we prefer having it built in. That will all come eventually",
@@ -2102,7 +2142,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "New console caveats"
           },
           "1777392987837": {
             "value": "It's a bit bland and unfinished but it works\n\n![assets/messages/attachment_1498719559136313476.png](https://archive.org/download/summerhosts-attachments/6eabcb6ad75711c6230623293d56fb96604939d0061563ccc53d746678f0dc43.png)",
@@ -2110,7 +2151,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "New console screenshot"
           },
           "1777393068338": {
             "value": "![assets/messages/attachment_1498719896752623626.png](https://archive.org/download/summerhosts-attachments/8f6fba5dff4940a125f01ad260c3415e8e414f1637051a539b61a48d89ab2af8.png)",
@@ -2118,7 +2160,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Second console screenshot"
           },
           "1777495595158": {
             "value": "@everyone VM orders will be replied to and deployed upon platform availability\n\nSome changes:\n- Altare AI will become Altare Superintelligence (ASI). Arc's version numbers will begin again, with the initial lineup being Arc Stratus (small), Arc Magnus (medium), Arc Legion (large). It will gain a completely new team and direction, you will all see the many new people working at ASI\n- To improve reliability, Altare's free hosting will move as many locations as possible to owned hardware, starting with all EU and US locations. We will acquire many additional IP prefixes for AS215327 and more colocation\n- Altare 12 will begin rolling out immediately, we have commenced beta testing and have started fixing any bugs found",
@@ -2126,7 +2169,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Altare AI becomes ASI, free hosting moves to owned hardware, Altare 12 beta"
           },
           "1777495721663": {
             "value": "**I have over 70 DMs to reply to, if it's something urgent please email erlich@altare.gg**",
@@ -2134,7 +2178,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "70 unread DMs, email for urgent issues"
           },
           "1777539183500": {
             "value": "Support roles are open. \nPlease create a ticket or dm me to apply for a position.\n\n3/3. Full",
@@ -2142,7 +2187,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Support roles open"
           },
           "1777553833205": {
             "value": "@everyone Altare Event live from Geneva, Switzerland on May 2, 2026 12:12",
@@ -2150,7 +2196,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Altare event in Geneva on May 2"
           },
           "1777553923177": {
             "value": "Saturday has been chosen as it is likely more people will be available to watch it and use whatever thing it may announce the release of",
@@ -2158,7 +2205,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Event set for Saturday"
           },
           "1777828449609": {
             "value": "@here hello",
@@ -2166,7 +2214,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Ether"
-            }
+            },
+            "title": "Ether says hello"
           },
           "1777828510821": {
             "value": "working on it now",
@@ -2174,7 +2223,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Ether"
-            }
+            },
+            "title": "Ether starts working on console"
           },
           "1777829979839": {
             "value": "console.altare.gg up soon. testing some regional brands so if you're in the EU you'll likely get redirected to ex. console.nl.altare.global and there will be special locations available",
@@ -2182,7 +2232,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Ether"
-            }
+            },
+            "title": "Console and regional domains coming"
           },
           "1777888758758": {
             "value": "setting up pve and things then will deploy",
@@ -2190,7 +2241,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Ether"
-            }
+            },
+            "title": "PVE setup before deploy"
           },
           "1777983000809": {
             "value": "@everyone There will be some major changes to the Altare team, those who are useful will stay, new people will be brought in to speed things up\n\nYou should all thank @tom.m7 (tom.m7, `1230563250752458753`) as well for the work he has done for Altare over the last year, he's especially one we're absolutely keeping. Tom has made and maintained all of the bots we have ever had in here\n\nThe new goal is to just ship Altare 12, no delays. The infrastructure needed to launch it is actually in place, where as it wasn't prior",
@@ -2198,7 +2250,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Ether"
-            }
+            },
+            "title": "Team changes and Altare 12 ship goal"
           },
           "1777983063112": {
             "value": "--\n\n**Paid services:**\nVM orders in London (5950X, EPYC) are being provisioned now, will be done region by region as they become available",
@@ -2206,7 +2259,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Ether"
-            }
+            },
+            "title": "Paid VM orders being provisioned"
           },
           "1778176149265": {
             "value": "![assets/messages/attachment_1502004376389029968.png](https://archive.org/download/summerhosts-attachments/f7ece234ab1377fc251be180bab60040f770de8d61392d96cf5fa09f9a48d3a5.png)",
@@ -2214,7 +2268,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Ether"
-            }
+            },
+            "title": "Progress screenshot posted"
           },
           "1778176152185": {
             "value": "@everyone ^",
@@ -2222,7 +2277,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Ether"
-            }
+            },
+            "title": "Progress screenshots highlighted"
           },
           "1778176367946": {
             "value": "![assets/messages/attachment_1502005293142380634.png](https://archive.org/download/summerhosts-attachments/1ff5cecad56bd74a998d8f21c278aa4d805cb06395dcc2f432a9fdf5231c825f.png)",
@@ -2230,7 +2286,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Ether"
-            }
+            },
+            "title": "Second progress screenshot"
           }
         }
       },
@@ -2263,7 +2320,8 @@
               "id": "1506321032678473740",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "Apology for webhooks in wrong channel"
           },
           "1779208659590": {
             "value": "spooky scary skeletons",
@@ -2271,7 +2329,8 @@
               "id": "845107582205165649",
               "username": "d1stel",
               "displayName": "o"
-            }
+            },
+            "title": "Spooky scary skeletons"
           },
           "1780225492446": {
             "value": "@everyone we're not dead. allow me a few hours and you'll all see",
@@ -2279,7 +2338,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Altare not dead, service returning"
           },
           "1780225522273": {
             "value": "Console will temporarily be running the same one from Altare 10. But it will work",
@@ -2287,7 +2347,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Console temporarily running Altare 10 version"
           },
           "1780225549378": {
             "value": "it doesn't matter anymore. A host working is better than nothing. It's not Altare 12 but it's something",
@@ -2295,7 +2356,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Working host better than nothing"
           },
           "1780225716024": {
             "value": "everything will be set back up shortly",
@@ -2303,7 +2365,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Services being set back up"
           },
           "1780323976194": {
             "value": "top 10 lies of all time",
@@ -2311,7 +2374,8 @@
               "id": "673662795077648424",
               "username": "samm9400",
               "displayName": "sam"
-            }
+            },
+            "title": "Top 10 lies joke"
           },
           "1780323978284": {
             "value": "number 10",
@@ -2319,7 +2383,8 @@
               "id": "673662795077648424",
               "username": "samm9400",
               "displayName": "sam"
-            }
+            },
+            "title": "Top 10 lies number 10 joke"
           },
           "1780629027382": {
             "value": "what takes more time? \n\nA) The amount of time needed to create another human being\nB) Altare",
@@ -2327,7 +2392,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Joke about Altare taking longer than pregnancy"
           },
           "1780751467269": {
             "value": "@everyone hello people i am back to work on altare today",
@@ -2335,7 +2401,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Back to work on Altare"
           },
           "1780751479363": {
             "value": "i'm sure it will get delayed to 2045",
@@ -2343,7 +2410,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Delayed to 2045 joke"
           },
           "1780751703647": {
             "value": "the above was a joke but I doubt any of you will believe the host is coming so I'll show progress in general",
@@ -2351,7 +2419,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Progress promised"
           },
           "1780751764233": {
             "value": "also to the two individuals trying to exfiltrate money out of us that we don't owe: https://discord.com/channels/841027661420691456/1465562005455769671/1512806266706067651",
@@ -2359,7 +2428,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Attempted fund exfiltration called out"
           },
           "1780778236704": {
             "value": "@here half done with the first day working on altare again, here is the progress as it is unlikely anyone believes me\n\n- panel is clustered and redundant, 6 clusters plus haproxy and galera. should be redundant across providers so if somehow altare's entire owned network packs in it will switch over with no outage. likely similar setup for console as heliactyl next is heliactyl next\n- pve and whatever for altare's owned infra was already up\n- nodes ordered and ready to be set up \n\nso what's left is setting up the console making a few changes and setting up the site and whatever else",
@@ -2367,7 +2437,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Progress update: clustered panel and nodes ordered"
           },
           "1780827056477": {
             "value": "I've made some changes to the panel source code to hopefully alleviate rate limiting and performance issues with Heliactyl\n\nIt's likely you'll all get Altare 10 again but without the disastrous performance",
@@ -2375,7 +2446,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Panel performance fixes for Heliactyl"
           },
           "1780943286827": {
             "value": "we are now at the stage where the console is being worked on",
@@ -2383,7 +2455,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Console work started"
           },
           "1781119003357": {
             "value": "@everyone\n\nWe are holding a special event on 12 June 2026 at 12:00 BST. It will be streamed live from Altare's YouTube channel, as usual\n\n-\n\nIn other news, Heliactyl Next 18 - the upcoming new software powering Altare's console is now available. It introduces a new more fluid, improved UI, a complete rewrite of Heliactyl's internals, dramatically better performance and patches several critical bugs and vulnerabilities. Interested in using it for your host? Please reach out to hello@altare.gg\n\n![assets/messages/attachment_1514347600604692531.png](https://archive.org/download/summerhosts-attachments/5ae26655741c2baa78e1232ce626735c31a2269cf201442ad36ba133eb869f03.png)",
@@ -2391,7 +2464,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "June 12 event announced, Heliactyl Next 18 released"
           },
           "1781119347310": {
             "value": "*The new Arc Code is now in public beta*\n\nPlease react with :thumbsup: to be added to the waitlist. You will receive a DM from the Altare bot if you are selected for testing\n\nArc Code now has workflows, is built for significantly longer horizon tasks and now supports the latest Arc Magnus and Arc Colossus models from Altare AI\n\nTemporarily, it will not ask you to sign in with the Altare Console. In a few days, it will require that\n\n![assets/messages/attachment_1514349043558383626.png](https://archive.org/download/summerhosts-attachments/fb7cdb51c157e092cdec079a1b08c6ec4c642934322e054784735353ef2514b1.png)",
@@ -2399,7 +2473,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "New Arc Code public beta"
           },
           "1781255053408": {
             "value": "@everyone I've accidentally lost the video for the event today so we'll either just release Altare 12 without or it I'll make a new one quickly. Apologies",
@@ -2407,7 +2482,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Event video lost"
           },
           "1781255102498": {
             "value": "Everything is still on time",
@@ -2415,7 +2491,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Release still on time"
           },
           "1781261558887": {
             "value": "The console is currently up right now but it's disabled as we're trying to fix some network issues",
@@ -2423,7 +2500,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Console up but disabled for network fixes"
           },
           "1781264660023": {
             "value": "We have submitted Altare's new mobile app (only Android to begin with, as that's what most people here use) to the Play Store for review",
@@ -2431,7 +2509,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Android app submitted to Play Store"
           },
           "1781345356103": {
             "value": "@everyone We have held back the release as Altare's network is switching to Lumen to fix stability issues\n\nIf we haven't mentioned it before:\nAltare no longer relies on other providers and uses our own infrastructure and network for better control. You will all notice this, as all of our IPs show \"Altare, Inc.\" as the ISP. In the long term, this will result in a much better experience for everyone as we have faced problem after problem with cloud providers, and that's alleviated by using our own infrastructure",
@@ -2439,7 +2518,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Release held for Lumen network switch"
           },
           "1781345365934": {
             "value": "The current ETA is today",
@@ -2447,7 +2527,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Current ETA is today"
           },
           "1781345432542": {
             "value": "Please keep in mind that **we did not have a choice here**. Consistent issues with our current upstream would seriously impact users trying to use the new Altare. We do not want a repeat of any of the previous two releases, we want a smooth release of Altare 12",
@@ -2455,7 +2536,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Upstream issues forced network move"
           },
           "1781434978177": {
             "value": "@here Work on Altare's infrastructure has finished. Progress will now continue and Altare 12 will release imminently. It is certainly better than before: https://www.speedtest.net/result/c/fa63ecfe-d97f-4e51-80f6-5cc15b6d2a9f",
@@ -2463,7 +2545,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Network work finished, release imminent"
           },
           "1781443656116": {
             "value": "![assets/messages/attachment_1515709293427556503.png](https://archive.org/download/summerhosts-attachments/1ea43303bb5c634a2ce42b5cf91607ac2aa035db4e4a55961632af4e68fadae9.png)",
@@ -2471,7 +2554,8 @@
               "id": "1510599724279922838",
               "username": "altare",
               "displayName": "altare"
-            }
+            },
+            "title": "Network speed result posted"
           },
           "1781636636842": {
             "value": "@everyone Twelve.\n\nhttps://altare.gg\n\n![assets/messages/attachment_1516518713572987021.png](https://archive.org/download/summerhosts-attachments/ca43e409fd82fd83c7747dadf713660e7fddac21bca5c93d1a67c80c8c0c5987.png)",
@@ -2479,7 +2563,8 @@
               "id": "1510599724279922838",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "Altare 12 launched"
           },
           "1781636839106": {
             "value": "All 51 nodes are ready and online. Rewards will be available to be claimed tonight via tickets as usual",
@@ -2487,7 +2572,8 @@
               "id": "1510599724279922838",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "51 nodes online and rewards claimable"
           },
           "1781641876113": {
             "value": "Altare 121?",
@@ -2495,7 +2581,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Altare 121 joke"
           },
           "1781656745962": {
             "value": "@everyone If anyone wants access to the Altare Android app please DM your Google email to @Ether (ethdr, `258262924986941440`)\n\nIt is ready but in order to be published on Google Play it must be \"tested\" for 14 days\n\n![assets/messages/attachment_1516603053766217859.png](https://archive.org/download/summerhosts-attachments/de9eeb3b4d23488a33769889a0be200074624d9dbe277273ac32f566dce5394f.webp)\n![assets/messages/attachment_1516603054101626911.png](https://archive.org/download/summerhosts-attachments/b211ab347de8b82389bdd8fb0f4df3bc2e995f7622371606568bad887229c52c.webp)\n![assets/messages/attachment_1516603054303219732.png](https://archive.org/download/summerhosts-attachments/0379051d049f96625cb7ba5c28adf488f030ba98ca9c1504773a1dabb5426699.webp)\n![assets/messages/attachment_1516603054902874143.png](https://archive.org/download/summerhosts-attachments/d55d16db3f0f3b5a99cbdd8baa799bc192aac7424c0a4a6e63198ba07b72c7e4.webp)\n![assets/messages/attachment_1516603056895299614.png](https://archive.org/download/summerhosts-attachments/82d6ae2960b829b79e71a8b7662d14613c52b2546bdcaf2acac13bdc013c9d47.webp)",
@@ -2503,7 +2590,8 @@
               "id": "1510599724279922838",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "Android app testing access"
           },
           "1781657221292": {
             "value": ":warning: Currently a bug with the app with creating servers. Will be fixed with the next release",
@@ -2511,7 +2599,8 @@
               "id": "1510599724279922838",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "Android app server creation bug"
           },
           "1781667565368": {
             "value": "Creating, sharing, or using tools designed to abuse Altare services will result in a ban from Altare services. This is a warning",
@@ -2519,7 +2608,8 @@
               "id": "1230563250752458753",
               "username": "lirnn",
               "displayName": "Lirn"
-            }
+            },
+            "title": "Abuse tools ban warning"
           },
           "1781691068230": {
             "value": "Please note that many services are **not** allowed on Altare:\n- Tor or any form of proxy\n- Cryptocurrency miners\n- Anything illegal in our jurisdiction \n- Code that would be considered malicious, ex. scrapers\n- WhatsApp bots (unfortunately due to spam)\n\nShell servers may be falsely flagged. You will need to open a ticket and explain what your use case is in order to be manually unsuspended",
@@ -2527,7 +2617,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Disallowed services policy"
           },
           "1781692692107": {
             "value": "We are deploying new nodes",
@@ -2535,7 +2626,8 @@
               "id": "1510599724279922838",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "Deploying new nodes"
           },
           "1781694629569": {
             "value": "The following nodes have been provisioned:\n```\nau-syd03, au-syd04, br-gru05, br-gru06, br-gru07, br-gru08, ca-yul03, ca-yul04, de-fra05, de-fra06, de-fra07, de-fra08, fr-par02, gb-lon05, gb-lon06, gb-lon07, gb-lon08, ie-dub03, ie-dub04, in-bom05, in-bom06, in-bom07, in-bom08, in-bom09, in-bom10, in-bom11, in-bom12, in-bom13, in-bom14, in-bom15, in-bom16, in-bom17, in-bom18, jp-kix02, jp-tyo05, jp-tyo06, jp-tyo07, jp-tyo08, kr-icn05, kr-icn06, kr-icn07, kr-icn08, se-arn02, sg-sgp07, sg-sgp08, sg-sgp09, sg-sgp10, sg-sgp11, sg-sgp12, sg-sgp13, sg-sgp14, sg-sgp15, sg-sgp16, sg-sgp17, sg-sgp18, sg-sgp19, sg-sgp20, sg-sgp21, sg-sgp22, sg-sgp23, sg-sgp24, sg-sgp25, sg-sgp26, sg-sgp27, sg-sgp28, sg-sgp29, sg-sgp30, us-cmh02, us-iad05, us-iad06, us-iad07, us-iad08, us-pdx05, us-pdx06, us-pdx07, us-pdx08, us-sjc03, us-sjc04```\n\nCurrently 128 nodes are available and 17 locations",
@@ -2543,7 +2635,8 @@
               "id": "1510599724279922838",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "128 nodes across 17 locations provisioned"
           },
           "1781698813085": {
             "value": "Due to abuse, credit transfers have been disabled\n\nAt this time, we are not accepting manual approval. This may change within the next few hours (or tomorrow)",
@@ -2551,7 +2644,8 @@
               "id": "1510599724279922838",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "Credit transfers disabled due to abuse"
           },
           "1781715783199": {
             "value": "@everyone There are widespread issues with our Cryogenic software causing all of the nodes to crash. We are working on it",
@@ -2559,7 +2653,8 @@
               "id": "1510599724279922838",
               "username": "Altare",
               "displayName": "Altare"
-            }
+            },
+            "title": "Cryogenic crash issues affecting nodes"
           },
           "1781720741328": {
             "value": "You no longer need to open a ticket to claim rewards\nGo to the #rewards (`1466142547461017876`) channel and click **Your Rewards** to check what you can claim or use the ``/rewards`` command. Before claiming make sure your Altare wallet handle ID is set here:\nhttps://altare.gg/billing/credits/settings\n\nTickets should now only be opened for support issues, not reward claims",
@@ -2567,7 +2662,8 @@
               "id": "1230563250752458753",
               "username": "lirnn",
               "displayName": "Lirn"
-            }
+            },
+            "title": "Rewards claimable without a ticket"
           },
           "1782331545763": {
             "value": "@everyone I apologise for the lack of updates and no clear reason as to why Altare is gone again\n\nWe will be back very soon. Due to issues with our upstreams and infrastructure providers, we have had difficulty keeping nodes stable and have kept things off to prevent instability for users. This will change very soon",
@@ -2575,7 +2671,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Altare down again due to infrastructure issues"
           },
           "1782331575525": {
             "value": "Once this is resolved, we anticipate (at minimum) months of stable service",
@@ -2583,7 +2680,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Months of stable service expected after fix"
           },
           "1782331656380": {
             "value": "We would like to raise money and in the future a Series A, and  to do this we need to make sure people are happy with Altare and our platform works perfectly \n\nWe have also achieved this, the last problem is the nodes. Our console issues are gone",
@@ -2591,7 +2689,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Funding plans and console issues resolved"
           },
           "1782331888714": {
             "value": "—\n\nEither way, we will give everyone 1500 credits to try Altare again when things are stable. And if something goes wrong for some reason, we’ll give everyone even more. We are confident",
@@ -2599,7 +2698,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "1500 credits compensation promised"
           },
           "1782332458504": {
             "value": "two problems in one solution ahh",
@@ -2607,7 +2707,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Two problems one solution joke"
           },
           "1782987201973": {
             "value": "@everyone ~~We are preparing to bring services back online (this time for the forseeable future)~~\n\n~~Currently we will have a few relatively random locations available, ex Warsaw (PL) and Jakarta (ID), but this is because we know this infrastructure is stable and won't have issues. Then we will expand the amount of locations~~",
@@ -2615,7 +2716,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Bringing services back online update"
           },
           "1782987206439": {
             "value": "~~ETA is later today~~",
@@ -2623,7 +2725,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Return ETA later today"
           },
           "1782987284248": {
             "value": "Altare's Android app will continue working and it will be the exact same console",
@@ -2631,7 +2734,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Android app will keep working"
           },
           "1782990442637": {
             "value": "delightful\n\n![assets/messages/attachment_1522196986151829564.png](https://archive.org/download/summerhosts-attachments/3402039fb2d23c9bd47f286ed329d62b2910bdd61f71082d4b4ba0d1a3617e66.png)",
@@ -2639,7 +2743,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Delightful screenshot"
           },
           "1782992144739": {
             "value": "@everyone Altare is now available again\n\nAll services will return to normal within the next few hours. You can use your same account with https://altare.gg, and all people have kept their credits and resources",
@@ -2647,7 +2752,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Altare available again"
           },
           "1782992163181": {
             "value": "Tickets will be reset due to a huge backlog, you can also claim rewards again",
@@ -2655,7 +2761,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Tickets reset and rewards claimable"
           },
           "1782992213275": {
             "value": "**Current locations are temporary, we will expand the amount available soon**",
@@ -2663,7 +2770,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Current locations temporary"
           },
           "1782992309410": {
             "value": "Please also keep in mind that with the new Altare, your data is perfectly safe. We've taken the time to pick out providers that are reliable and won't result in further issues",
@@ -2671,7 +2779,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Data safe on new providers"
           },
           "1783113595786": {
             "value": "We are performing a short maintenance on the Altare platform to complete the switchover to our new accounts.altare.gg system\n\nYou may notice a brief period where the Altare Console does not work. Your current account will work once the switchover has been completed, and no servers, credits or anything will be lost",
@@ -2679,7 +2788,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Maintenance to switch to accounts.altare.gg"
           },
           "1783117405842": {
             "value": "Maintenance completed",
@@ -2687,7 +2797,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Accounts maintenance completed"
           },
           "1783119005141": {
             "value": "@everyone\n\n**Altare Cloud now available (beta)**\n\nYou can now deploy VMs (VPS servers) on Altare's infrastructure. We have London and Los Angeles available right now, plus some very reasonable pricing. All plans come with NVMe drives, a 72 hour refund policy, CosmicGuard DDoS protection and plenty of other features.\n\nIt's billed hourly and easy to get started\n\nhttps://cloud.altare.gg\n\n---\n\n*Altare app version 1.0.2 now available*\n\n- This release fixes support for Altare, it now works with the new accounts system and the Console's new URL. It does not yet support Altare Cloud\n\n#mobile-app-beta (`1516754991426310154`)\n\n![assets/messages/attachment_1522736216850694184.png](https://archive.org/download/summerhosts-attachments/9cb02fc807783a434cf33cafd232c3538faa85a4e6093f7faa2425f69f2e0558.png)",
@@ -2695,7 +2806,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Altare Cloud beta and app 1.0.2"
           },
           "1783177267395": {
             "value": "@here Investigating issues in Jakarta, ID\n\nWe believe this is due to the nodes being overloaded and shutting off. As such, we will deploy a few more of them and move some servers to balance it out\n\nThey should be back online within 10 mins, you may need to start your server again if you get moved off. Unfortunately, our allocation system put far too many servers on those nodes",
@@ -2703,7 +2815,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Investigating Jakarta node overload"
           },
           "1783177396961": {
             "value": "We are also resizing these nodes to 512GB RAM",
@@ -2711,7 +2824,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Resizing Jakarta nodes to 512GB RAM"
           },
           "1783177674884": {
             "value": "All services in Jakarta have recovered. We apologise for any disruption",
@@ -2719,7 +2833,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Jakarta services recovered"
           },
           "1783222628475": {
             "value": "Service under maintenance.",
@@ -2727,7 +2842,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Service under maintenance"
           },
           "1783248004163": {
             "value": "We're back online! Sorry about the unexpected downtime things went sideways for a bit for unknown reasons, but everything is stable now",
@@ -2735,7 +2851,8 @@
               "id": "1230563250752458753",
               "username": "lirnn",
               "displayName": "Lirn"
-            }
+            },
+            "title": "Back online after unexpected downtime"
           },
           "1783252854090": {
             "value": "Here's the summary for you all:\n\nApologies for the outage, while I was asleep one of the upstreams for Altare's network was undergoing maintenance and the panel and web clusters didn't correctly switch back to healthy after it ended",
@@ -2743,7 +2860,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Outage caused by upstream maintenance"
           },
           "1783299977613": {
             "value": "We're shuffling some roles in management, @Lirn (lirnn, `1230563250752458753`) will be considered the new 2nd in command over Altare",
@@ -2751,7 +2869,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Lirn made second in command"
           },
           "1783299989418": {
             "value": "There will also be new nodes deployed tomorrow",
@@ -2759,7 +2878,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "New nodes deploying tomorrow"
           },
           "1783342439576": {
             "value": "@here We're looking for Support Staff to join our team\n\nApply here:\nhttps://docs.google.com/forms/d/e/1FAIpQLSeE_N6U3Qfmxi58FJb93H8YnUwDWII7JRyrXAkKEBxoDvRgJw/viewform?usp=publish-editor\n\nWe're also looking for Media Staff to create Youtube videos and help with marketing on X and Tiktok\n\nIf you are interested in the Media Staff role, please open a ticket",
@@ -2767,7 +2887,8 @@
               "id": "1230563250752458753",
               "username": "lirnn",
               "displayName": "Lirn"
-            }
+            },
+            "title": "Support and media staff applications open"
           },
           "1783343457614": {
             "value": "live stream the review process",
@@ -2775,7 +2896,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Joke about streaming review process"
           },
           "1783618244034": {
             "value": "Updates are coming to Altare very soon\n\nWe're starting with the first batch which will start rolling out to users over the next few hours\n- **Plugins, software and mod manager**: Our Console now allows you to easily manage plugins, software (ex. Paper) and mods if you're running a Minecraft Java server\n- **New EU/NA locations**: We're deploying several new locations in Europe and the US to replace the former Warsaw location\n\nAnd in the next few days:\n- **Altare X subscription:** If you'd like access to Ryzen 9 5950X/9950X hardware and some extra features, you can subscribe to Altare X for $9.99/mo. Eventually, this will include extra benefits on Altare Cloud and extra quota on Arc Code and Arc Chat too. It's fully optional, we won't ever remove free features\n\n-",
@@ -2783,7 +2905,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Plugin manager, new EU and NA locations, Altare X subscription"
           },
           "1783618893575": {
             "value": "![assets/messages/attachment_1524832900430696488.png](https://archive.org/download/summerhosts-attachments/f7c91d6c9c6bb5b8f7517b2978fe066554a8b5189e9def0ce76d3fa86769a5c4.png)",
@@ -2791,7 +2914,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Updates screenshot posted"
           },
           "1783618894607": {
             "value": "**Introducing Arc Magnus (new) and Arc Image 3**\n\nArc Magnus is part of Altare's new next generation fully trained in-house Arc family. It's powered by our 10th generation foundation model and is the first model from the new Altare AI team\n\nIt's quite an impressive model for us. Arc Magnus acheives 56.8 on Humanity's Last Exam / HLE, which is just below Claude Opus 4.8, and 79.5 on Terminal-Bench 2.1\n\nAlongside this, it includes Arc Image 3 for image generation, and soon Arc Video\n\nArc Image 3 is one of the best image models available, it's much sharper and significantly better at text and small edits than the previous image models, and it's one of the highest quality image models available\n\nIt's built into Magnus and will be available as part of the new model launch upon the release of the new Altare AI platform launching in the next few days",
@@ -2799,7 +2923,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Arc Magnus and Arc Image 3 announced"
           },
           "1783618956063": {
             "value": "@everyone ^ for all updates",
@@ -2807,7 +2932,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Updates highlighted"
           },
           "1783619044333": {
             "value": "For clarification on where Magnus sits in the new model lineup, it is the \"medium\" size",
@@ -2815,7 +2941,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Arc Magnus is the medium model"
           },
           "1783727586031": {
             "value": "ether is giving out Vbucks",
@@ -2823,7 +2950,8 @@
               "id": "1356708595278020618",
               "username": "qbqmbiii",
               "displayName": "Bambi"
-            }
+            },
+            "title": "Ether giving out Vbucks joke"
           },
           "1783862946059": {
             "value": "@here There have been delays as bulk amounts of hardware have been set up\n\nWe will add about 45 nodes shortly. This is likely the last time for the forseeable future that we will add nodes, as 90%+ of our new hardware are equipped for inference to serve Arc models instead of for hosting",
@@ -2831,7 +2959,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Delays as 45 more nodes are added"
           },
           "1783863017245": {
             "value": "If these 45 nodes fill up or have performance issues, we will repurpose some machines to add additional capacity",
@@ -2839,7 +2968,8 @@
               "id": "1024300865949024387",
               "username": "altaregg",
               "displayName": "Erlich Bachman"
-            }
+            },
+            "title": "Nodes will be repurposed if needed"
           },
           "1784030705510": {
             "value": "@everyone Apologies for the silence, we will have some updates soon. This release will not reset your credits, servers, resources or any data. We will announce more information soon\n\n![assets/messages/attachment_1526560164784902215.png](https://archive.org/download/summerhosts-attachments/9c84729b9e6e481ea380a174921de495bb325a488c8fc1de9b8ec9f3aebba7a7.png)",
@@ -2847,7 +2977,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Matt James"
-            }
+            },
+            "title": "No reset coming, update teased"
           },
           "1784031120119": {
             "value": "We also thought it's time Altare gets some colour\n\n![assets/messages/attachment_1526561904074559629.png](https://archive.org/download/summerhosts-attachments/c5c01e49d84bbcfb2e1289e9058fcb0871223d955d4f2a7beea8173856a8c65d.png)",
@@ -2855,7 +2986,8 @@
               "id": "1049816501567373383",
               "username": "ethwr",
               "displayName": "Matt James"
-            }
+            },
+            "title": "New Altare colour and banner"
           },
           "1784135250478": {
             "value": "The new banner is incredible @Matt James (ethwr, `1049816501567373383`) @everyone",
@@ -2863,7 +2995,8 @@
               "id": "998997092540366869",
               "username": "jotherando",
               "displayName": "Jo"
-            }
+            },
+            "title": "Praise for new banner"
           },
           "1784148632359": {
             "value": "🔥",
@@ -2871,7 +3004,8 @@
               "id": "1230563250752458753",
               "username": "lirnn",
               "displayName": "Lirn"
-            }
+            },
+            "title": "Fire reaction"
           },
           "1784260100256": {
             "value": "Puke arinawa hutho",
@@ -2879,7 +3013,8 @@
               "id": "1411742194582421656",
               "username": "nothingwhere_wht2",
               "displayName": "nadhi"
-            }
+            },
+            "title": "Random phrase"
           }
         }
       },
@@ -2920,7 +3055,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Altare 13 announced for tomorrow"
           },
           "1788202813957": {
             "value": "Once the Discord is all set up and back to normal we'll be professional",
@@ -2928,7 +3064,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Discord still being set up"
           },
           "1788202877036": {
             "value": "I don't think Altare is dying this time",
@@ -2936,7 +3073,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Joke that Altare is not dying this time"
           },
           "1788299021164": {
             "value": "@everyone hello people who wants to see?",
@@ -2944,7 +3082,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Asking who wants to see progress"
           },
           "1788299051769": {
             "value": "ill send some screenshots in the morning",
@@ -2952,7 +3091,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Screenshots promised for morning"
           },
           "1788299071883": {
             "value": "alright fine whoever reacted with that dm me",
@@ -2960,7 +3100,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "DM for screenshot access"
           },
           "1788308667812": {
             "value": "13",
@@ -2968,7 +3109,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "13 tease"
           },
           "1788474014743": {
             "value": "@everyone As Altare 13 begins operations - from 4 Sept, all users of Altare Cloud (legacy) and what used to be Revenact (legacy) will be migrated to the Altare Cloud Console\n\nIt's the first platform that integrates our new brand and design system, using IBM's Carbon UI. We think it's very smooth and nice to use compared to earlier design systems and will be a great fit for Altare\n\n--\n\nWe will have another announcement shortly for Arc and free hosting\n\n![assets/messages/attachment_1545196754675306527.png](https://archive.org/download/summerhosts-attachments/6f7c0371e6778f06d10424155bfe9f6a2012561f7e1cc4754157ee839d4a29b2.png)",
@@ -2976,7 +3118,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Altare Cloud Console migration and Carbon UI"
           },
           "1788571371228": {
             "value": "i promised you arc would exist one day\n\n![assets/messages/attachment_1545605097419968562.png](https://archive.org/download/summerhosts-attachments/819aaf2d6f7243b7ba3c6606c307bfd61371c08a3961338ba6d37ca9e9b64d75.png)",
@@ -2984,7 +3127,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Arc teased"
           },
           "1788571395981": {
             "value": "![assets/messages/attachment_1545605201237639310.png](https://archive.org/download/summerhosts-attachments/5e7f41791825171379c6572c43356e79b97342ae0a290e40668f5ffaba3c14ef.png)",
@@ -2992,7 +3136,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Arc screenshot posted"
           },
           "1788734171546": {
             "value": "@everyone Altare 13 will begin operations on Sep 8\n\nAltare Cloud is already operational. Our edge network is functioning alongside all Cloud products. Hosting will become available on the 8th with limited locations, full availability on the 13th. Altare Model Factory will be available on the 8th with Arc and Arc Code being available some time between the 8th and 13th",
@@ -3000,7 +3145,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Altare 13 starts Sept 8, full hosting Sept 13"
           },
           "1788734207622": {
             "value": "Initially, Arc Code will be available completely for free with the same limits we plan to introduce on an Ultra tier plan in the future",
@@ -3008,7 +3154,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Arc Code free at launch"
           },
           "1788734319547": {
             "value": "-\n\nSimilar to Meta, we will introduce a \"contributor\" version of Arc Magnus that is extremely cheap and uses far less of your limits. Usage may be used to train future Altare models, if you want no data retention or usage then you can use the normal models\n\n**Benchmarks of Magnus 1.1:** Altare's Arc Magnus 1.1 model sits on the same point in most benchmarks as Opus/Fable and GPT 5.6 Sol. This is thanks to a significantly more advanced foundation model and more compute being available to us, alongside a new experiment to operate autonomous AI researchers which has turned out excellently for us. We have been trying to do this for a while due to the small size of Altare's team and it has turned out well",
@@ -3016,7 +3163,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Arc Magnus 1.1 benchmarks and contributor model"
           },
           "1788734414589": {
             "value": "**<DateDisplay timestamp=\"1788750341427\" />**  \n_Patrick (tehopatrick, `905351880119549962`)_\nAll made possible by me btw",
@@ -3024,7 +3172,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Patrick takes credit"
           },
           "1788877674994": {
             "value": "We are delaying it like a day or two because someone deployed all of the infrastructure except the nodes for Altare hosting",
@@ -3032,7 +3181,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Launch delayed because hosting nodes missing"
           },
           "1788877691710": {
             "value": "We are blaming @Patrick (tehopatrick, `905351880119549962`) for this",
@@ -3040,7 +3190,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Patrick blamed for missing nodes"
           },
           "1788917762692": {
             "value": "Hi",
@@ -3048,7 +3199,8 @@
               "id": "905351880119549962",
               "username": "tehopatrick",
               "displayName": "Patrick"
-            }
+            },
+            "title": "Patrick says hi"
           },
           "1788918594047": {
             "value": "we have spent the last 11 hours blaming you",
@@ -3056,7 +3208,8 @@
               "id": "1230563250752458753",
               "username": "lirnn",
               "displayName": "Lirn"
-            }
+            },
+            "title": "Team jokes about blaming Patrick"
           },
           "1788918687267": {
             "value": "D:",
@@ -3064,7 +3217,8 @@
               "id": "905351880119549962",
               "username": "tehopatrick",
               "displayName": "Patrick"
-            }
+            },
+            "title": "Patrick sad reaction"
           },
           "1788919023403": {
             "value": "it is clearly patrick's fault and not mine",
@@ -3072,7 +3226,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Matt blames Patrick"
           },
           "1788919026077": {
             "value": "obviously",
@@ -3080,7 +3235,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Blame joke"
           },
           "1789236692850": {
             "value": "the big 13 approaches",
@@ -3088,7 +3244,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "The big 13 approaches"
           },
           "1789253720349": {
             "value": "@everyone Before the return of Altare, I'd just like to show the few people here something we have made (presumably in the future when we're back to 20k people will scroll up and see this)\n\nAcross the span of a week, using an internal version of an Arc Magnus model, we completely rewrote Docker in Rust. It's called Alchemy and performs dramatically better than Docker. It uses Youki internally instead of runc and works extremely well, it has close to 1:1 CLI and API compatibility and passes our very strict security and bug testing\n\nAltare has began running it in production as a replacement for Docker. The same principle has been applied to other things Altare uses such as Pterodactyl, it has been rewritten in Rust and called Halogen and also works perfectly with Cryogenic (our existing Rust based daemon) and Alchemy\n\n![assets/messages/attachment_1548467077009117204.png](https://archive.org/download/summerhosts-attachments/e36bad3ae187d6f52b32432004972449603d7b4381ee03c264cb3d6fc90d4589.png)",
@@ -3096,7 +3253,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Docker rewritten in Rust as Alchemy, Pterodactyl as Halogen"
           },
           "1789253769517": {
             "value": "At some point over the next month, we will make Alchemy, Halogen, Cryogenic all open source in case anyone would like to use it or at least have a dig through the codebase to confirm it's not AI slop",
@@ -3104,7 +3262,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Alchemy, Halogen and Cryogenic to be open sourced"
           },
           "1789254020668": {
             "value": "alright fine keep your announcement",
@@ -3112,7 +3271,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Joke interrupting announcement"
           },
           "1789254033257": {
             "value": "if you get arrested for pedophilia its not my problem",
@@ -3120,7 +3280,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Inappropriate joke"
           },
           "1789254263297": {
             "value": "I am attracted exclusively to dead squirrels",
@@ -3128,7 +3289,8 @@
               "id": "905351880119549962",
               "username": "tehopatrick",
               "displayName": "Patrick"
-            }
+            },
+            "title": "Dead squirrel joke"
           },
           "1789254278337": {
             "value": "Although live ones are nice for the resistance sometimes",
@@ -3136,7 +3298,8 @@
               "id": "905351880119549962",
               "username": "tehopatrick",
               "displayName": "Patrick"
-            }
+            },
+            "title": "Resistance joke"
           },
           "1789316291291": {
             "value": "https://cdn.discordapp.com/attachments/1514054891537039360/1548704090974978078/Video_Project_4.gif",
@@ -3144,7 +3307,8 @@
               "id": "905351880119549962",
               "username": "tehopatrick",
               "displayName": "Patrick"
-            }
+            },
+            "title": "Patrick posts gif"
           },
           "1789411896027": {
             "value": "@here It has been delayed due to an attempted assassination of me",
@@ -3152,7 +3316,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Delay blamed on attempted assassination joke"
           },
           "1791939412662": {
             "value": "@everyone\n\n**Altare 13 Public Beta**\n\nThe current state of Altare 13's release is in order to test for bugs and issues before we launch the other 6 locations and our other product offerings. The economy, website, documentation and so on is fully functional and most of the platform is ready. This is one of the biggest changes to Altare in the last year, with a whole new design system, help center, documentation site, new console UI, several new features and drastically more capacity than Altare 12\n\nLearn more about what's new at https://altare.gg/en/changelog\n\n**All services are now available. After the beta period, no server data, credits or anything else will be reset.** Over the next 24 hours, everything here should return to normal with our bots being set up again, rewards being back and our social media will return to normal\n\n![assets/messages/attachment_1559731687452180632.png](https://archive.org/download/summerhosts-attachments/dca54083c87346b9eacf2a1bba31d55dda4c235997a9ddd4555204b3c4ef71bd.png)",
@@ -3160,7 +3325,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Altare 13 public beta launched"
           },
           "1791939446437": {
             "value": "Console is available at https://console.altare.gg",
@@ -3168,7 +3334,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Console available at console.altare.gg"
           },
           "1791939779691": {
             "value": "**Limitations during this period:**\n\nSome paid services are not available including Altare One. Only Singapore is available right now\n\nThere may also be bugs, as such is the reason we are doing this public beta",
@@ -3176,7 +3343,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Public beta limitations"
           },
           "1791981655624": {
             "value": "Some users were unable to make a server and got a generic unavailable message. This has been fixed and it should be possible now",
@@ -3184,7 +3352,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Server creation bug fixed"
           },
           "1791991910627": {
             "value": "@everyone Besides a few bugs and exploits, all has gone well. Therefore we will begin scaling up our infrastructure and return Altare to normal operations\n\nIf anyone would like credits, feel free to invite your friends once again or help us do marketing. Altare 13 is here to stay, we have also started doing full offsite backups of all nodes, we commit to never losing server data",
@@ -3192,7 +3361,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Infrastructure scaling after successful beta"
           },
           "1791991982319": {
             "value": "It is unfortunate only 300 people are here vs our old 22k member Discord so it would be nice if you all could help invite people",
@@ -3200,7 +3370,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Plea to invite friends"
           },
           "1796588508854": {
             "value": "We are back but not fully, discord might not work 100% as before but we are still working on it.",
@@ -3208,7 +3379,8 @@
               "id": "939585525713633281",
               "username": "fear_shawngng",
               "displayName": "Shawn速度"
-            }
+            },
+            "title": "Discord partially restored"
           },
           "1796600949453": {
             "value": "## Altare is Back! @everyone\n\n*“Greatness comes from character. And character isn't formed out of smart people, it's formed out of people who suffered.”* — Jensen Huang\n\nHey Altare users,\nWe are back, stronger than ever! We sincerely apologize for the inconvenience caused by the recent downtime and appreciate your patience and continued support.\n\n**Here are a few important updates:**\n\n- All your earned and purchased resources are completely safe.\n- Your purchased Bolts and active subscriptions remain intact.\n- You will need to recreate your servers and restore your data from your [existing backups](https://console.altare.gg/account?tab=backups).\n- Mobile verification must be completed again to continue using our free hosting services.\n- Altare AI and all other services remain unaffected.\n\n**Console Backend Improvements**\n\nWe have migrated to a custom fork of Pterodactyl, with the entire backend rewritten in Rust. This architectural upgrade brings significantly faster console performance, reduced API response times, improved stability, and greater reliability to prevent API outages.\n\n**A little something from us.**\n\n- To compensate for the recent downtime, we are offering a **20% discount across all Altare products for the next 24 hours.**\n- We are also expanding our support and development teams to deliver a better, more reliable experience for everyone.\n\nThank you for sticking with us and believing in what we are building.\n\n**The world is in your hands. Go build something.**\n![image.png](https://archive.org/download/summerhosts-attachments/9c844068aa1cde4453c8dd59c0b8919d3a2655a7cca8e6251b3bb2485c7509ee.png)",
@@ -3216,7 +3388,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "Altare is back with resources intact and Rust backend"
           },
           "1796601222876": {
             "value": "We're expanding to Tokyo, Hong Kong, mainland China, the USA, India, and many more locations soon. Grab your Plus plans and stock up on Bolts now with a 20% discount, available for the next 24 hours only! You'll also get early access to our upcoming locations.",
@@ -3224,7 +3397,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "New locations planned and 20% discount"
           },
           "1796604379261": {
             "value": "We also offer Virtual Private Servers (VPS) at Altare, currently available at 20% OFF! @everyone\n\nTo purchase a VPS, simply open a ticket or DM Me.\n\nWe also offer dedicated bare-metal servers. If you're interested, feel free to open a ticket to discuss configurations, pricing, and availability.",
@@ -3232,7 +3406,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "VPS and dedicated servers offered with 20% off"
           },
           "1796607034349": {
             "value": "We are working on the Android Link Device issue. Please wait while we fix.",
@@ -3240,7 +3415,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Android link device issue being fixed"
           },
           "1796619619692": {
             "value": "@everyone \n\nIn the recent weeks, I have stepped back from being CEO at Altare and yesterday, I made the decision to resign completely \n\nI believe it is good hands with <@1117030742338318346> and <@836963172513480723>, however recent events have been very unfortunate and not their fault. I have been spending the last week or two completely rebuilding our software stack from the start and for now it’s going to be used at Relic, and I’ll be moving there \n\nRelic Cloud will begin operation this week. It’s software is completely rewritten in Rust, scaled globally with more nodes than ever, only EPYC CPUs and DDR5 memory, a new container engine and daemon called Gravity with up to 60% better performance, the fastest U3 and key value database on the market and it’s all launching together with Origin Argo, Relic’s first AI model  \n\nAltare and Relic will coexist and continue to share software and some infrastructure, Altare is also making the migration to Skyport, the new panel in Rust \n\nThank you\n\nhttps://discord.gg/Rk8z5tmphP",
@@ -3248,7 +3424,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Matt resigns as CEO and moves to Relic"
           },
           "1796630066449": {
             "value": "## Altare Mobile Verification (Bug Fixed)\n\nAll the folks, facing issues with the Android app verification are required to update the app to the latest version by scrolling below 👇🏻 in the app and clicking on the Check for Updates button.\n\nThe latest 0.1.6 update will fix your free verification bug.\n\nIf you still face issues, <#1579225180784435220> and ping an active staff. <@&1574414849901989948>\n![Screenshot_20261207-071334.png](https://archive.org/download/summerhosts-attachments/8cecfa445b36df2d418f6bb2c93e0afb75b309575d8acba5ae158c7aac71fedc.png)\n![Screenshot_20261207-132115.png](https://archive.org/download/summerhosts-attachments/768d958c372899f6f2758b3042d2585cc1fa48d87413bdd5ca9ee50c03658306.png)",
@@ -3256,7 +3433,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Android verification bug fixed in app 0.1.6"
           },
           "1796630425179": {
             "value": "## Make sure to update your app to the latest version and 99% it will fix your issue. The ones who are still facing it, create a ticket.",
@@ -3264,7 +3442,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Reminder to update app"
           },
           "1796638007005": {
             "value": "Our nodes are vacant and thriving. The new mobile verification has removed 80% of alts and bots from the system. We will increase the free default resources, very soon. Please engage participating in <#1559732837240938587> for earning more bolts.",
@@ -3272,7 +3451,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Mobile verification removed 80% of alts and bots"
           },
           "1796741329544": {
             "value": "### <:altare:1545819233437487184>   Altare 0.1.7 — Mobile verification update\n\nSigning in from the Android app now brings you straight back to Link this phone in the console. You can finish linking and return to the app without having to find the verification page again.\n\n- Fixed false device conflicts. Some Android profiles returned a placeholder device ID, which caused unrelated phones to appear linked to the same account. The console now rejects that placeholder, and we reset pending verifications for affected users who hadn’t already linked successfully.\n- Made sign-in easier to resume. If you leave the browser partway through, tap Continue in browser in Altare to pick up where you left off.\n- Made errors clearer. The app now distinguishes expired links, device conflicts, unavailable device IDs, and connection problems, with guidance on what to do next.\n\nTo update, open the Altare app, scroll to the bottom, and tap “Check for updates.” <@&1574414849901989948>",
@@ -3280,7 +3460,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Altare app 0.1.7 verification update"
           },
           "1796742368410": {
             "value": "Download the latest app build: https://console.altare.gg/downloads/altare-0.1.7-build9.apk [For those who are facing: app crash issue]",
@@ -3288,7 +3469,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "App 0.1.7 APK for crash issue"
           },
           "1796758591753": {
             "value": "<:altare_status_danger:1572521613382000680>  We have disabled **new** iOS mobile phone verification while we bring a safer option to verify through an iOS app in the next 12 hours. Android verification remains functional.\n\nWe are sorry for the inconveniences caused. iOS folks you have two options;\n\n- We can manually verify your session, if you open a ticket in the meantime.\n\n- You can use any android phone to verify your account.\n\nRegards,\nTeam Altare",
@@ -3296,7 +3478,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "New iOS verification temporarily disabled"
           },
           "1796759589628": {
             "value": "Android users trying to sign in again to the app, make sure to update your apps to 0.1.9\n\nThe new users on our platform will automatically be able to download the patch from the QR.",
@@ -3304,7 +3487,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Android app update to 0.1.9"
           },
           "1796783858673": {
             "value": "# Altare — What's Coming Next @everyone\n\nWe're expanding our free hosting infrastructure with new, powerful nodes across two US locations, India, and several more locations. **Get this announcement to 400 reactions, and we'll make it happen.**\n\nAs always, paid plan users will receive early access to all upcoming locations. Altare Plus is currently available for **$8/month**, and with a potential price increase coming soon, now is a great time to secure your plan.\n\nWe also have a special surprise planned for selected users who purchase Plus after this announcement.\n\n**Introducing Instances**\nWe're working on bringing virtual machine purchases and automated deployments directly to the Altare Console. Until then, you can purchase virtual machines by opening a Discord ticket <#1579225180784435220>, and our team will handle the deployment manually.\n\nThere's much more in the works. Thank you for being part of Altare's growth.\n\n**Get Plus:** https://console.altare.gg/\n\n@everyone\n![b4d649ee-d72f-4e2c-af22-f3f2d8b0e129.png](https://archive.org/download/summerhosts-attachments/ae2d35a5193b867742b9e81a7ad7ed89dfe5d078225eebac5a037bb7ad42bd6e.png)",
@@ -3312,7 +3496,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "Expansion plans and Instances teased"
           },
           "1796803292343": {
             "value": "Please monitor status.altare.gg and if you are on an overloaded node you can transfer to a less overloaded node.\n\nServer transfer fees will be set to 20 bolts from now on.",
@@ -3320,7 +3505,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Server transfer fees set to 20 bolts"
           },
           "1796803833632": {
             "value": "We are aware about the mobile verification bugs, in any case open a ticket, and we will grant you a temporary verification window while we fix the bug. <@&1574414849901989948>",
@@ -3328,7 +3514,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Mobile verification bug workaround via ticket"
           },
           "1796813220001": {
             "value": "**Scheduled Maintenance Notice**\n\nWe will soon be performing a scheduled RAM upgrade on the following nodes: <@&1574415055804436561>\n\n- nl-ams01.altare.global\n- sg-sgp05.altare.global\n- sg-sgp06.altare.global\n\n**Estimated Duration:** 3 Hours\n\nAll data will remain safe. Some services may experience temporary interruptions.\n\nNo need to panic or create support tickets. Kindly remain patient while we complete the maintenance.\n\nStatus updates: https://status.altare.gg/\n\nThank you for your cooperation!",
@@ -3336,7 +3523,8 @@
               "id": "1307986077658648577",
               "username": "secretog",
               "displayName": "SECRET"
-            }
+            },
+            "title": "Scheduled RAM upgrade maintenance on three nodes"
           },
           "1796820291024": {
             "value": "We are making several changes to our economy to make things easier and more rewarding for free users on Altare. These changes will be rolled out alongside our next major infrastructure upgrade, coming soon.\n\nThank you for your continued support and for being a part of our journey. We have a lot more in store for you!",
@@ -3344,7 +3532,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Economy changes promised with next upgrade"
           },
           "1796833320134": {
             "value": "# Altare — Dedicated Server Offer @everyone\n\nWe're offering a high-performance AMD EPYC bare-metal server at a special price.\n\n**Specifications**\n- CPU: AMD EPYC 4585PX\n- RAM: 128 GB\n- Storage: 2 × 960 GB NVMe SSD\n- Network: 1 Gbps uplink\n- Full dedicated hardware with root access\n\nIdeal for high-performance applications, virtualization, game hosting and CPU-intensive workloads.\n\nInterested? Open a ticket on our Discord server <#1579225180784435220> for pricing and deployment details.",
@@ -3352,7 +3541,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "Dedicated EPYC server offer"
           },
           "1796840716671": {
             "value": "## <:altare:1545819233437487184>  Mobile Verification is Now Live! (Android & iOS)\n\nOur new mobile verification system is officially live for both **iOS and Android**. Over the past few days, we've reviewed your bug reports, resolved reported issues, and improved the verification experience to make it as seamless as possible.\n\nIf you haven't linked your account yet, head over to [Mobile Verification](https://console.altare.gg/verify-phone) and complete the process. This helps us eliminate bots and alternate accounts while maintaining a fair platform for everyone.\n\n**A few important things to note:**\n\n- Both iOS and Android applications are safe to install. You are welcome to perform independent security checks if you have any concerns.\n- Android users must manually update their application one last time by clicking **Check for Updates**. Future updates will be handled automatically.\n- If you encounter any bugs or need assistance with verification, please raise a support ticket.\n\nThank you to everyone who reported bugs and helped us improve the verification system over the past few days. <@&1574414849901989948>",
@@ -3360,7 +3550,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Mobile verification live for Android and iOS"
           },
           "1796847673623": {
             "value": "If you are facing issues during mobile verification, please report in <#1575552496699572314> and we can assist quicker.",
@@ -3368,7 +3559,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Verification issues should be reported"
           },
           "1796902609448": {
             "value": "The latest version of the Altare app addresses the reported account linking issues. However, some users may encounter an “App is harmful” warning while installing the update.\n\nWe are aware of this issue and are actively working to resolve it within the next two hours. We recommend waiting for the updated release before proceeding with mobile verification.\n\nWe appreciate your patience and apologise for the inconvenience.",
@@ -3376,7 +3568,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "App update may show harmful warning"
           },
           "1796902809972": {
             "value": "**Please note:** Ensure that your mobile browser is not in desktop mode during verification, as this will cause the account linking process to fail. Always use the default mobile browser view to complete verification successfully.",
@@ -3384,7 +3577,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Desktop mode breaks mobile verification"
           },
           "1796935600362": {
             "value": "## Network Cleanup on Older Infra.\n\nHey Altare users,\n\nWe will soon be performing a network registry cleanup to remove outdated network records associated with our former infrastructure, which is no longer operational or part of Altare.\n\nDuring our review, we identified 234 leftover server-to-network links across 16 retired nodes, none of which have matching servers in the current Altare Console inventory.\n\n**Affected retired nodes:**\n```text\nau-bne01    de-fra02    id-jkt01\nkg-bsz01    kg-bsz02    mn-uln01\nse-kna01    se-kna02    th-bkk01\nth-bkk02    th-bkk03    th-bkk04\nth-bkk05    us-iad01    us-lax01\nus-lax02\n```\n\n**Important clarifications:**\n- This cleanup applies exclusively to outdated network records from our former infrastructure.\n- No active or running servers will be deleted as part of this cleanup.\n- All network records, private networks, devices and tunnels associated with our current infrastructure will remain unaffected.\n- No action is required from the majority of our users.\n\nIf you still see any of the listed node names associated with a network or tunnel you actively use, please [open a support ticket](https://console.altare.gg/support) with the affected resource details before the cleanup.\n\nThank you for your continued support!",
@@ -3392,7 +3586,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Network cleanup of retired nodes"
           },
           "1796935892537": {
             "value": "![Untitled-design--900---450_2.png](https://archive.org/download/summerhosts-attachments/7bf90644e0d3699b1d61caa0abe96e29c62950539fecdc36526bda740ae09157.png)",
@@ -3400,7 +3595,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Banner image posted"
           },
           "1796935901615": {
             "value": "## CPU Optimizer Update\n\nWe've improved our CPU load optimizer across all active nodes to respond more efficiently to sustained high CPU load, ensuring better performance and stability.\n\nDuring periods of heavy CPU pressure, free servers with consistently high CPU usage may be gracefully stopped to allow the node to recover. **Paid users are exempt from these automatic stops.**\n\nAs we expand our infrastructure and introduce additional capacity, we will gradually reduce the optimizer's sensitivity.\n\nThank you for your patience and continued support as we work towards a more stable and reliable Altare experience.",
@@ -3408,7 +3604,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "CPU optimizer update stops high CPU free servers"
           },
           "1796976348338": {
             "value": "![altare-sandboxes.mp4](https://archive.org/download/summerhosts-attachments/9f05519e4cf41075b93893f0e89a6f008a8f06f7be5a5ad9d441857c2cdbc7b9.mp4)",
@@ -3416,7 +3613,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Sandboxes video posted"
           },
           "1796977419647": {
             "value": "Thank you for 37,000 discord members! 🫶🏻<:altare:1545819233437487184>",
@@ -3424,7 +3622,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "37,000 Discord members"
           },
           "1797046061118": {
             "value": "Dallas, United States is now live @everyone\n\nOur new Dallas location is now available on the free plan. Players in North America get lower latency and faster performance, on AMD EPYC hardware with NVMe storage.\n\nTo create a server, open the console, select Create and choose Dallas, United States.\n\nEarly access to new locations\nAltare Plus members get access to new regions before everyone else. Tokyo, Hong Kong, China and more locations are coming soon.\n\n— The Altare Team",
@@ -3432,7 +3631,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "Dallas location live"
           },
           "1797062137760": {
             "value": "We have set the **Server Transfer** fees to **2** <:bolts:1572517317970235452> [For the next 24 hours!!]\nGo ahead, and transfer your server to a less crowded node, by checking at https://status.altare.gg",
@@ -3440,7 +3640,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Server transfer fee reduced to 2 bolts for 24 hours"
           },
           "1797077910615": {
             "value": "# <:altare:1545819233437487184> Launching Instances.\n\nWe're excited to announce the launch of **Altare Instances**, a modern approach to VPS hosting, built to be fast, easy to manage and give you greater control over your servers. Unlike traditional VPS hosting, Instances simplify the entire experience, from deployment to server management, directly within the Altare Console.\n\nInstances are the next level of Sandboxes, offering complete control over your own virtual private server at extremely affordable prices, without the usual sandbox restrictions.\n\n###  What do you get?\n- Full root access to your server.\n- Direct SSH access.\n- Your own public IP address.\n- Full control over your server, software and configurations.\n- Freedom to install packages and run your own services.\n- Easy server management directly from the Altare Console.\n\nHost your websites, databases, APIs, Docker containers, AI agents or pretty much **anything** else you want to build.\n\nOur goal is to make VPS hosting as affordable and accessible as possible without compromising on performance or flexibility.\n\n**Instances are officially available now!**\n\nGet your own VPS today at https://console.altare.gg/instances\n\n<a:red_gift:1433766250890395743> Launch Offer: Enjoy a **5% discount** on all new Instance creations as we celebrate the official launch of Altare Instances! Thank you for supporting us as we continue to expand our cloud infrastructure. @everyone\n![altare-instances-expanded-opening.mp4](https://archive.org/download/summerhosts-attachments/5a56634897292cd3e8ec92907aa41f9e6dd45e70c894883602b88d83a8b9e4f0.mp4)",
@@ -3448,7 +3649,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Altare Instances launched with 5% discount"
           },
           "1797143917547": {
             "value": "### https://tryaltare.ai/ is LIVE! <@&1574414849901989948> \n- We are going to add various new and powerful AI models in the upcoming few weeks.\n- This is your time to secure any AI plan, as the subscription price may change for new customers.\n\n<:AltareAI:1581560876274819194> *Altare AI, Intelligence on your terms!*",
@@ -3456,7 +3658,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Altare AI website live"
           },
           "1797153527593": {
             "value": "Android App: 403 Error bug has been patched.",
@@ -3464,7 +3667,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Android app 403 error fixed"
           },
           "1797197292565": {
             "value": "The **Skyport Operation Rejected** and **Delete Failed** issues on the console have been fixed.\n\nIf you encounter any other console issues, please <#1579225180784435220>. For any bugs, report them in <#1575552496699572314>",
@@ -3472,7 +3676,8 @@
               "id": "1307986077658648577",
               "username": "secretog",
               "displayName": "SECRET"
-            }
+            },
+            "title": "Skyport operation and delete errors fixed"
           },
           "1797271434924": {
             "value": "## Altare | Free Forever Node 🇺🇸 x <:altare:1545819233437487184> \n\n**Los Angeles, USA is now LIVE!** We've brought a massive amount of fresh compute capacity online, available to all free users. Head over to the Altare dashboard and start deploying your servers for free. Happy hosting! \n\n- **Want even more?** Upgrade to Altare+ for exclusive locations, premium nodes separate from our free infrastructure, no overcrowding, and a range of additional perks — all for just **$7.99 USD**. [Explore Altare+](https://console.altare.gg/billing/plan) <@&1574414849901989948>",
@@ -3480,7 +3685,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Los Angeles free nodes live"
           },
           "1797327309002": {
             "value": "Thank you for 38,000 discord members! 🫶🏻<:altare:1545819233437487184>",
@@ -3488,7 +3694,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "38,000 Discord members"
           },
           "1797328146414": {
             "value": "## **🇸🇬 Singapore Disk Update**\n\nUsers experiencing disk usage issues on sg-sgp01, sg-sgp02, and sg-sgp03 are requested to transfer their servers to other nodes with available capacity. You can check node availability at [status.altare.gg](https://status.altare.gg)\n\nIn the meantime, we may temporarily impose disk usage limits on these three nodes to maintain stability.\n\nThank you for your understanding! <@&1574414849901989948>",
@@ -3496,7 +3703,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Singapore disk usage issues on three nodes"
           },
           "1797392605999": {
             "value": "## Introducing GPU Sandboxes on Altare @everyone\n\nWe are expanding our infrastructure to introduce GPU-powered sandboxes, available exclusively to **Altare Max and higher-tier subscribers.**\n\nDesigned for AI workloads, machine learning, and compute-intensive applications, GPU sandboxes will unlock a new level of performance on Altare.\n\nSubscribe to or upgrade to **Altare Max** today to reserve your GPU sandbox ahead of the official launch.",
@@ -3504,7 +3712,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "GPU sandboxes announced for Max tier"
           },
           "1797419630549": {
             "value": "@everyone\n\nIt's been a bit of time, but as of today I am back as CEO of Altare\n\n- Altare 15 is in development\n\nI'm redesigning the entire brand and UI by hand. Alongside it, we'll deploy Heliactyl Next 22 (Buena Vista) to replace the current console. As we've launched more over the last few months, the console has become cluttered and hard to navigate. The new one brings much better navigation and a refreshed UI, which will be the biggest visual change\n\nA few months ago we planned Altare 15 for late December, and we're on track for this still. To clarify, no apps, bolts or any user data will be reset with the update\n\n- New locations \n\nPrague, CZ and Portland, US: new core regions, launching today\nLondon and Los Angeles: Instances on AMD Ryzen 9 5950X / 9950X, running on Altare-owned hardware (coming soon)\n\n- Instances are joining Altare Cloud\n\nWe believe we can compete with the largest hyperscalers. Edge Functions, U3/KV, Databases and Workstations are coming together as Altare Cloud, one ecosystem for all our production cloud products\nApps, Sandboxes and the rest of the platform will be under Altare Deploy\n\nTomorrow, Altare will be 2 years old. We really thank all of you for sticking with us since then",
@@ -3512,7 +3721,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Matt returns as CEO, Altare 15 and Heliactyl Next 22 planned"
           },
           "1797524402866": {
             "value": "**More Nodes. More Capacity.**\n\nWe've expanded our infrastructure with new nodes across all locations! Make the most of your available resources and start deploying your servers.\n\n<:bolts:1572517317970235452>  Running low on Bolts? You can always top up directly from your [console](https://console.altare.gg/billing/balance/buy).\n\nStay updated on our infrastructure: https://status.altare.gg/ <@&1574414849901989948>",
@@ -3520,7 +3730,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "New nodes added across locations"
           },
           "1797524498949": {
             "value": "Want even greater stability and performance? Unlock access to our exclusive nodes with a [premium subscription](https://console.altare.gg/billing/plan) starting at just **$7.99!**",
@@ -3528,7 +3739,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Premium subscription promotion"
           },
           "1797525369558": {
             "value": "This is peak.\n\n||https://freeimage.host/i/oAs2tft ||",
@@ -3536,7 +3748,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Peak image posted"
           },
           "1797527356965": {
             "value": "@everyone\n\nAs of today, Altare is two years old. Thank you all for supporting us all this time!\n\nTo celebrate, tomorrow I’m holding an event live from Canary Wharf in <#1583167593043468288>\n\nIt will be held on 18 Dec, 16:45 GMT (UK time) / 22:15 IST / 11:45 AM EST\n\nSeeing as we’ve reached stability across all our infrastructure, during the event I’ll be showing some early previews of Altare 15 and doing some big discounts for those whom have the funds to upgrade, though we know not everyone does so there will be plenty of giveaways and bolts being given away too\n\nWe’ll be shipping some Altare t-shirts, hoodies and hats to some people who participate tomorrow too\n\nIf anyone is from London and would like to meet me and <@998997092540366869> tomorrow for some bolts and free Altare AI, DM me. I will also try and acquire some Altare hats to give out before then",
@@ -3544,7 +3757,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Altare's second anniversary and event announced"
           },
           "1797581671708": {
             "value": "You can now purchase more app slots if you top-up bolts.",
@@ -3552,7 +3766,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "More app slots with bolt top-up"
           },
           "1797613090182": {
             "value": "**Altare Mobile App Update**\n\nWe've deployed an update to improve phone verification reliability. Logging out of the Console, session expiry, and temporary network issues will no longer unlink your phone. Verification remains valid for seven days and is automatically refreshed whenever you open Altare App, you do not need to re-link all over again.\n\nPlease [update Altare App](https://console.altare.gg/downloads/altare-verify.apk) over your existing installation and reopen the app. **Do not uninstall or clear app data**, as this may remove your existing verification key.\n\n**only for Android App users.",
@@ -3560,7 +3775,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Android app verification reliability update"
           },
           "1797614610522": {
             "value": "These AI companies are dropping new updates like bombs. So hard to keep a track of them.\nWhat's 2027 is even gonna look like 😉",
@@ -3568,7 +3784,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Comment on AI companies' updates"
           },
           "1797615182902": {
             "value": "Delayed due to me getting into London too late",
@@ -3576,7 +3793,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Event delayed due to London travel"
           },
           "1797620254194": {
             "value": "Enjoy the Larp. Post it on X for free views (copyright free)\n![VID_20261217_215035_164_bsl.mp4](https://archive.org/download/summerhosts-attachments/5c14676c3bdd88fdd7d56c39f770ab306ce6e19f2197cfd2e54635ab0770eeee.mp4)",
@@ -3584,7 +3802,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Promo video posted"
           },
           "1797621349228": {
             "value": "- If your server was stuck in a **\"Failed Installation\"** or **\"Server Deletion Failed\"** state, you can now retry deleting it directly from the Console. This should resolve the issue.",
@@ -3592,7 +3811,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Stuck server deletion can be retried from console"
           },
           "1797669970353": {
             "value": "nevermind we will do this later",
@@ -3600,7 +3820,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Event postponed"
           },
           "1797671038568": {
             "value": "### New Node: nl-ams05 is Live!\n\nOur latest addition to the Altare infrastructure features **1 TB of RAM, 13.5 TB of storage, and 160 CPU threads**, with the capacity to accommodate up to **1,200 simultaneously running servers**. Available to both free and paid users, this expansion brings greater capacity, performance, and stability to our platform. Thank you for your continued support as we scale Altare! <@&1574414849901989948> \n\n- Please transfer your server to nl-ams05 if it is on an overcrowded sgp node, for better performance.",
@@ -3608,7 +3829,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "New node nl-ams05 live"
           },
           "1797672394498": {
             "value": "### Fix Logs \n\n- **Singapore:** Server creation fixed across all Docker images, including Paper, Python, Node.js and Ubuntu.\n- **SGP05–08:** Docker networking improved, with successful installations verified on SGP07–08.\n- **SGP12:** Recovered from memory exhaustion with 108 GiB of available RAM. Two workloads successfully migrated to Amsterdam. New server creation remains disabled until we identify the underlying issue (eta 20 min).\n- **CPU Optimization:** Skyport-compatible optimizer deployed across all 30  nodes and verified.",
@@ -3616,7 +3838,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Singapore fixes and CPU optimizer rollout"
           },
           "1797673358897": {
             "value": "- Sgp11, 12 are back and stable again.",
@@ -3624,7 +3847,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "SGP11 and SGP12 stable again"
           },
           "1797674539188": {
             "value": "**We've expanded our Premium VPS Hosting pool!** <@&1574414849901989948> \n\n3 new machines are now available across 2 locations, with plans ranging from **8 GB to 64 GB RAM**.\n\n**Available plans:**\n- **8 GB RAM:** 2 vCPU, 80 GB NVMe | $14.99/month\n- **16 GB RAM:** 4 vCPU, 160 GB NVMe | $26.99/month\n- **32 GB RAM:** 8 vCPU, 320 GB NVMe | $46.99/month\n- **64 GB RAM:** 16 vCPU, 640 GB NVMe | $86.99/month\n\nGet your own VPS instance with a dedicated IP, full control, and an easy-to-use dashboard. Ideal for hosting applications, services, and project deployments. Explore [Instances](http://console.altare.gg/instances).",
@@ -3632,7 +3856,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Premium VPS pool expanded with new plans"
           },
           "1797700665558": {
             "value": "## New Location: Philadelphia, 🇺🇸 \n\nWe've deployed two new nodes in Philadelphia, expanding our free hosting infrastructure across North America under Free Tier. <@&1574414849901989948> \n\n**Combined Node Specifications**\n- 64 AMD EPYC vCPUs\n- 236 GB RAM\n- 1.25 TB Storage\n- Capacity for 360 server instances\n\nBoth nodes are fully operational and available to all users at no additional cost.\n### [Deploy your server on Altare](https://console.altare.gg/apps/new) <:altare:1545819233437487184>",
@@ -3640,7 +3865,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "New Philadelphia location live"
           },
           "1797700822814": {
             "value": "### Thank you for 39,000 discord members! 🫶🏻<:altare:1545819233437487184>",
@@ -3648,7 +3874,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "39,000 Discord members"
           },
           "1797713941536": {
             "value": "## Workstations | A New Way to Reserve <@&1574414849901989948> \n\nAltare Workstations are cloud-hosted Linux desktops accessible directly from your browser or via SSH, built for development, AI agents and everyday computing.\n\nWith 30 available seats, we're introducing rolling reservations:\n\n- **Free:** 24 hours\n- **Plus:** 7 days\n- **Business & Max:** Unlimited duration\n\nEach team can reserve one Workstation. Upon expiry, the seat passes to the next user on the waitlist, with an automatic backup available for download for 24 hours. You will receive an email once your seat is available, you can accept it and create your workstation.\n\nAll existing Workstations are being cleared with downloadable backups, and the waitlist has been reset.\n\nThese changes apply exclusively to Workstations. New seats will be introduced very soon.\n\n[Access Workstations](https://console.altare.gg/apps/new) · [Documentation](https://docs.altare.gg/workstations)",
@@ -3656,7 +3883,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Workstations reservation system launched"
           },
           "1797756249848": {
             "value": "Thank you for 40,000 Discord Members!",
@@ -3664,7 +3892,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "40,000 Discord members"
           },
           "1797777937115": {
             "value": "# Altare Staff Applications Are Open @everyone\n\nWe are looking for people to join the Altare team and help our customers.\n\n**Open roles**\n- **Support:** Answer tickets about servers, plans and accounts.\n- **Technical support:** Solve harder tickets like crashes, plugins and networking.\n- **Discord moderator:** Keep this server helpful and safe.\n- **Abuse review:** Check reports, suspensions and appeals.\n\n**Before you apply**\n- Have your Discord ID ready. The form shows you how to find it.\n- Use an email you check often. We send the result there.\n- Answer the example tickets in your own words.\n- No experience is fine, just be honest about it.\n\n**Apply here**\nhttps://forms.altare.global\n\nPlease send only one application. We read every one ourselves and will email you with the result.\n\nAltare will never ask you for a password or a payment to join the team.",
@@ -3672,7 +3901,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "Staff applications open"
           },
           "1797782585171": {
             "value": "Let's take a moment to celebrate that we've officially crossed **100,000 registered users on Altare!**\n\nWith over 6 years of experience in the cloud industry, we're building something different. A community where developers can experiment without worrying about costs, start for free, and have affordable options to turn their ideas into real businesses. VPS, Sandboxes, Workstations, Game Servers, Bots, APIs, U3, KV, all in one place.\n\nToday, we're also launching **Beta access to Argo**, our very own AI model engineered by Altare. With over 1.1 trillion parameters, Argo is built for complex coding and reasoning tasks, targeting performance comparable to Amazon's Ergo. It's available with any [Altare AI plan](https://tryaltare.ai).\n\nAs the year comes to an end, we want to thank every single one of you for being part of this journey. Next year is going to be even bigger, and our commitment to free forever hosting isn't changing.\n\nWe're just getting started. Welcome to the new era of cloud. <@&1574414849901989948> \n\nThanks again <:altare:1545819233437487184>\n![Untitled-design--copy_1.png](https://archive.org/download/summerhosts-attachments/c473ea396050e05f2f1785dfbbef23007e596fa747737b500cc72fb79e631015.png)",
@@ -3680,7 +3910,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "100,000 registered users and Argo beta"
           },
           "1797812350805": {
             "value": "🦊  *Kit is on its way...coming soon...*\n![Meet-Kit.mp4](https://archive.org/download/summerhosts-attachments/886c981d87835eee02346bde04f615c22d48e27b9e5268957a7635674cd125d1.mp4)",
@@ -3688,7 +3919,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Kit teaser video"
           },
           "1797816260360": {
             "value": "Kit has reached to your console, say hello. \nShe is very sweet <a:FoxDanceOrange:1557507491091185674>",
@@ -3696,7 +3928,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Kit arrives in console"
           },
           "1797817861891": {
             "value": "Thanks for 41,000 discord members 🫶🏻<:altare:1545819233437487184>",
@@ -3704,7 +3937,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "41,000 Discord members"
           },
           "1797851919239": {
             "value": "think it’s time we bring back arc instead of a fox",
@@ -3712,7 +3946,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Matt wants Arc back instead of fox"
           },
           "1797852556629": {
             "value": "no, kit is cute",
@@ -3720,7 +3955,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Kit is cute reply"
           },
           "1797852580889": {
             "value": "u can put arc's brain tho",
@@ -3728,7 +3964,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Put Arc's brain in Kit"
           },
           "1797852599743": {
             "value": "also we are looking for a new name for kit, suggest in <#1579230512302522389>",
@@ -3736,7 +3973,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Asking for new name for Kit"
           },
           "1797857899289": {
             "value": "**To clarify, this is NOT a paid position.**",
@@ -3744,7 +3982,8 @@
               "id": "1307986077658648577",
               "username": "secretog",
               "displayName": "SECRET"
-            }
+            },
+            "title": "Clarification that position is unpaid"
           },
           "1797873057159": {
             "value": "## <:kit:1584619093514911836> Thankyou for 42,000 discord members 🎊",
@@ -3752,7 +3991,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "42,000 Discord members"
           },
           "1797873078126": {
             "value": "New nodes coming soon. <a:orangeloading:1576556198100996166>",
@@ -3760,7 +4000,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "New nodes coming soon"
           },
           "1797874433468": {
             "value": "## <:kit:1584619093514911836> Paw Promise...\n![Kit-Paw-Promise.mp4](https://archive.org/download/summerhosts-attachments/d57b2899adb6ce7710f46160ca6d9a7e1f722263336c918cec1c805a9dd3eef6.mp4)",
@@ -3768,7 +4009,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Kit Paw Promise video"
           },
           "1797874883042": {
             "value": "i hope you all know i am boring and have a hatred towards foxes",
@@ -3776,7 +4018,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Matt hates foxes"
           },
           "1797874886032": {
             "value": "but you lot seem to like this fox",
@@ -3784,7 +4027,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Users seem to like the fox"
           },
           "1797874972555": {
             "value": "this is a disgrace",
@@ -3792,7 +4036,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Matt calls Kit a disgrace"
           },
           "1797874980383": {
             "value": "not industrial enough",
@@ -3800,7 +4045,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Kit not industrial enough"
           },
           "1797874985738": {
             "value": "not enough altare",
@@ -3808,7 +4054,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Kit not enough Altare"
           },
           "1797875015151": {
             "value": "React to this message if you like **KIT** <:kit:1584619093514911836>",
@@ -3816,7 +4063,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Poll: react if you like Kit"
           },
           "1797875172401": {
             "value": "react to this message if you like Arc <:altare:1545819233437487184>",
@@ -3824,7 +4072,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Poll: react if you like Arc"
           },
           "1797884403966": {
             "value": "Can we hang this virtual fox????",
@@ -3832,7 +4081,8 @@
               "id": "998997092540366869",
               "username": "jotherando",
               "displayName": "Jo"
-            }
+            },
+            "title": "Joke about hanging the virtual fox"
           },
           "1797951347354": {
             "value": "<:altare:1545819233437487184>  **Experiencing poor server performance, low disk pool or struggling to create servers despite having available resources?**\n\nUpgrade to **Altare Plus** and get access to:\n- Exclusive nodes across all existing locations.\n- Massive resource pools with significantly lower congestion.\n- Better CPU chips for enhanced performance.\n- Free migration of your existing servers to exclusive nodes.\n- More app slots to create new servers.\n\nUpgrade directly from the [Altare Console](https://console.altare.gg) and enjoy a smoother hosting experience while we continue working on optimizing our free resource pool. <@&1574414849901989948>",
@@ -3840,7 +4090,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Altare Plus promotion for better performance"
           },
           "1797951834059": {
             "value": "Im back yall",
@@ -3848,7 +4099,8 @@
               "id": "939585525713633281",
               "username": "fear_shawngng",
               "displayName": "Shawn速度"
-            }
+            },
+            "title": "Shawn says he is back"
           },
           "1798011172456": {
             "value": "# **Altare AI Just Got More Powerful. <:AltareAI:1581560876274819194> **\n\nWe're proud to announce our partnership with **Qronos**, bringing inference access to some of the world's most advanced AI models. This marks a major milestone for Altare AI, and we're only getting started.\n\n**Our NEW expanded model lineup includes:**\n\n- **OpenAI:** GPT-6 Sol, GPT-6 Luna, GPT-OSS 120B & 20B <:logo_openai:1571572515258630225> \n- **Anthropic:** Claude Opus 5, Sonnet 5.5 & Haiku 5.5 <:app_claudecode:1571572441569038529> \n- **DeepSeek:** V4 Pro, V4.1 Flash & V4.1 Flash Latest <:logo_deepseek:1571572501945909459> \n- **Zhipu:** GLM-5.3, GLM-5.3 Flash & GLM-4.7 Flash <:logo_zai:1571587594477903933> \n- **Others:** Kimi K3, Qwen 3.8, Gemma 4, Argo, FLUX.2, Whisper and more.\n\nExplore all 24 models: [tryaltare.ai](https://tryaltare.ai/models)\n\n**What should you do now?**\n\n- Secure an Altare AI subscription at current prices before the upcoming price increase.\n- Start with purchasing just $5 in API credits to experiment with these models and integrate them into your own applications.\n\nA huge thank you to [Qronos](https://qronos.me) for being part of this journey.\n\n**We're building something much bigger. Stay tuned.** <@&1574414849901989948>",
@@ -3856,7 +4108,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Altare AI partnership with Qronos and expanded models"
           },
           "1798018226272": {
             "value": "## <:altare:1545819233437487184>  Inactive free sandboxes will now be archived\n\nTo keep Altare fast and make room for people who are actively building, we're changing what happens to free sandboxes nobody is using.\n\n**How it works**\n1. A free sandbox that isn't being used is stopped, and you get a notification in the console.\n2. You have **8 hours** to start it again. Start it, and nothing else happens.\n3. If it stays off, we make a full backup, check it, and remove the sandbox.\n4. You get an email with your server's details and the exact time the backup will be deleted.\n5. You can download your files for **56 hours** from **Apps → Archived**. After that, the backup is permanently deleted and can't be recovered.\n\n**Who is not affected for any of the above checks?**\n• Teams on **Altare Plus or above**\n• Anyone who has ever bought bolts or a subscription\n• Game servers and other apps. This is only for free sandboxes.\n\n**Want your sandbox to be immune to this?** Upgrade to Altare Plus or above: https://console.altare.gg/billing/plan\n\n**Need to run an archived one again?** Create a new sandbox, upload your backup and unpack it with `tar -xzf`.\n\nPlease keep your own copy of anything important. Thanks for helping us keep Altare free and fast for everyone <@&1574415055804436561>",
@@ -3864,7 +4117,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Inactive free sandboxes will be archived"
           },
           "1798018339869": {
             "value": "If you are actively using your sandbox, you don't need to worry. This is just to erase off the ones who are taking over a shared compute pool without doing anything meaningful out of it.",
@@ -3872,7 +4126,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Active sandboxes are safe"
           },
           "1798031842400": {
             "value": "## We have fixed the issue affecting: New server creation\n\n\"The hosting panel could not confirm creation. Check Apps before retrying.\" has been **fixed**, we are sorry for the issue. You can go ahead and start creating new servers now. ✅",
@@ -3880,7 +4135,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "New server creation bug fixed"
           },
           "1798097505811": {
             "value": "## Various NEW Nodes are added to FREE pool <a:red_gift:1433766250890395743> \nMeanwhile, in the existing nodes\n-  Ram upgrades (+860 GiBs)\n- CPU upgrades (+950vCPUs)\n- Disk upgrades (+6.4TiBs)\nTo create overall more room for new servers.\n\n### Yet, the major Christmas gift awaits. *coming soon* <:santasnoo:1577406727278559344>",
@@ -3888,7 +4144,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "New free nodes and upgrades, Christmas gift teased"
           },
           "1798140785832": {
             "value": "# 🎄 Happy Holidays! @everyone \n\nMerry Christmas, everyone! Thank you for building with us this year. \n\nOur **Holiday Sale is live with 10% off all products!** <:bolts:1572517317970235452>  This is our last sale of the year, and this discount won't be back. If you've been thinking about switching to a paid plan for more resources and app slots, now's a good time. This sale also applies to [Altare AI](https://platform.tryaltare.ai) platform.\n\nKit has also picked **2,027 of our most active users** to receive **48 hours of Altare+ for free!** Check your inbox to see if you're one of the lucky ones. <a:red_gift:1433766250890395743> \n\n- [Visit the Console](https://console.altare.gg/)\nEnjoy the holidays, everyone!",
@@ -3896,7 +4153,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Holiday sale and free Altare+ for active users"
           },
           "1798143043243": {
             "value": "Please show us some love at <#1561786829571891300> if you have been liking our services so far. Happy holidays.",
@@ -3904,7 +4162,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Ask for reviews on channel"
           },
           "1798148341186": {
             "value": "Once your **48 hours of free Altare+** come to an end, you’ll have a **6-hour window** to upgrade to a paid Altare+ subscription at a **10% discount**.\n\n- During this period, all servers created during your trial will be stopped, and you’ll be able to download your backups.\n- If you miss the 6-hour window, your trial servers will be permanently deleted, and you’ll lose access to all Altare+ features.\n- The 10% discount is a one-time offer and will no longer be available once the window expires.\n\nThis is your opportunity to experience Altare+ for free, see the difference in performance and stability firsthand, and decide whether to upgrade to a paid subscription. Enjoy fewer interruptions, reduced server overload, no unnecessary shutdowns or hibernation, and so many more exclusive perks with **Altare+**.",
@@ -3912,7 +4171,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Altare+ trial upgrade window details"
           },
           "1798149001598": {
             "value": "Merry Christmas everyone",
@@ -3920,7 +4180,8 @@
               "id": "939585525713633281",
               "username": "fear_shawngng",
               "displayName": "Shawn速度"
-            }
+            },
+            "title": "Merry Christmas greeting"
           },
           "1798158990996": {
             "value": "Merry Christmas, here's our gift to you all: Meet Origin Argo, Relic's first AI model\n\nArgo is strongest at agentic performance, tool use, and computer use. It does well on long-running tasks with a 1M token context window, can delegate tasks to subagents running in parallel, and is trained to use computer interfaces reliably, especially when used in the Origin app\n\nWhile we don't have a table of benchmarks to share yet, Argo achieves 60.2% on Terminal-Bench 4.1 and matches or exceeds models like Kimi K3.1 Pro and Gemini Helium on most benchmarks (take this with a grain of salt, try it yourself), at a much smaller size. Argo is a compact 357B parameter model with 23B active. It performs at an average of 160 tok/s on NVIDIA GPUs\n\nFor the hardest and most difficult tasks, we also include an Ultra level of reasoning, which allows the model to run for days on end if needed, and it can use an unlimited number of subagents\n\n---\n\nIn the coming days, the Origin app will become a public beta and you'll all be able to try out our new app and model\n\nThere are several modes such as Origin Bots and many, many features within the app. It's forked from T3 Code with a custom harness and UI and top\nOrigin Argo is also excellent at UI and design work. We've trained it heavily on UI/UX and bundled it with a design skill that makes exceptional UI\n\nArgo built the new UI used in the Origin app, and it's also built the upcoming new UI for Altare and Patchwork, and also the entire Matador app (another upcoming platform)\n\nIf you'd like to see some previews of UI it's made, check https://discord.gg/4dAR66Tj57",
@@ -3928,7 +4189,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Origin Argo, Relic's first AI model announced"
           },
           "1798159069800": {
             "value": "@everyone (from our other company Relic ^)",
@@ -3936,7 +4198,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Origin Argo is from Relic"
           },
           "1798178547999": {
             "value": "Relic is Altare's AI research platform and we will also be distributing Origin Argo models on Altare AI platform.\n\nJoin Relic discord for further updates related to Origin app and our models",
@@ -3944,7 +4207,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Relic is Altare's AI research platform"
           },
           "1798195416541": {
             "value": "We are experiencing some difficulties in our Indian payment gateway (UPI). Till then we can support a P2P method, just <#1579225180784435220> and we will help you after that.",
@@ -3952,7 +4216,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Indian UPI payment issues, P2P support available"
           },
           "1798229338546": {
             "value": "We have **extended the sale** to 5% discount over all products until **New Year** <:xmas_a14:1192872864664277124>  <@&1574414849901989948>",
@@ -3960,7 +4225,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Sale extended to 5% until New Year"
           },
           "1798286194007": {
             "value": "# Whop Refund Update @everyone\n\nFollowing the recent payment issues we faced with Whop, many affected users have now successfully received their refunds, and Whop is continuing to process refunds.\n\nIf you have received your refund, you can now repurchase your subscriptions and resources directly through the Altare Console using our available payment methods.\n\nWe sincerely appreciate your patience and understanding throughout this situation. Thank you for continuing to support Altare! \n\n[Visit the Console](https://console.altare.gg)",
@@ -3968,7 +4234,8 @@
               "id": "1117030742338318346",
               "username": "gr.eeee",
               "displayName": "gr"
-            }
+            },
+            "title": "Whop refund update"
           },
           "1798311324425": {
             "value": "# Introducing Meks <:AltareAI:1581560876274819194> \n\nMeks are AI helpers for your team. Tell one what you need in plain words, and it gets on with it.\n\n<:bolts:1572517317970235452>  **Free for every team: Server keeper**\n- Watches your servers around the clock and tells you when one stops\n- Looks into why it stopped, and asks you before restarting anything\n- Answers questions like \"How were my servers this week?\"\n- 5 free jobs a day, and watching your servers never uses them up\n\n<:orange_tick:1576553618721603654> **Already on Plus, Business, Max or any AI plan? You get much more**\nYour plan already covers it. Create up to 10 Meks of your own next to Server keeper:\n- **For your servers:** Crash detective, Backup manager, Performance coach, Config helper\n- **For your community:** Discord announcer, Reply writer\n- **For everything else:** Website watcher, Price watcher, News reader, Release watcher\n- Or describe the job yourself and build one from scratch\n\nThey run on the AI usage included in your plan. You choose what each one can touch, and when it has to ask you first.\n\n**How to start**\n1. Open https://platform.tryaltare.ai/meks\n2. Verify your phone (for free usage) or purchase a plan\n3. Say hi to Server keeper, or press **New Mek** if you have a plan\n\nNo plan? API credit unlocks your own Meks too.\nTry it and tell us what you'd like a Mek to do next! @everyone",
@@ -3976,7 +4243,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Meks AI helpers launched"
           },
           "1798372529532": {
             "value": "15",
@@ -3984,7 +4252,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "15 tease"
           },
           "1798378972654": {
             "value": "# <:bolts:1572517317970235452>  Earn 500 Bolts for FREE\n\n@everyone our community is moving to **Matador**, and we're giving you **500 bolts** to come with us.\n\n## What is [Matador](https://matador.chat)?\nMatador is our own chat app, and our alternative to Discord. You get servers, channels, DMs, voice, video and screen sharing, and it's built to be light and fast.\n\n- **Everything is free.** There is no paid tier. Banners, profile gradients and 25 MB uploads come with every account.\n- **No ads and no tracking.**\n- **Quick to open.** It downloads about a quarter of what Discord does.\n- **More control.** See who read your message, view earlier versions of edited messages, and download your data any time.\n- **Works in any browser**, with apps for Windows, Mac and Linux, Android and iOS\n\n## What's changing?\nMatador is becoming the home of the Altare community. News and chat are moving there, and so are **all support tickets**.\n\n## How to get your 500 bolts\n1. Sign in at <https://console.altare.gg>\n2. Click **Link Matador** in the popup, or link it from your Account page\n3. Sign in to Matador, or create a free account\n4. Approve the link. You get your 500 bolts and join the Altare server automatically\n\n*One reward per person. Each Altare account and each Matador account can only be used once.*\n\n**Join the server:** https://matador.chat/i/altare\n**Get the app:** <https://matador.chat/download>\n\nSee you on Matador! <:altare:1545819233437487184>",
@@ -3992,7 +4261,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Community moving to Matador with 500 bolts reward"
           },
           "1798425480278": {
             "value": "apologies for the bugs with connecting",
@@ -4000,7 +4270,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Apologies for Matador connection bugs"
           },
           "1798425483528": {
             "value": "will be fixed",
@@ -4008,7 +4279,8 @@
               "id": "1049816501567373383",
               "username": "mattjzmes",
               "displayName": "matt james"
-            }
+            },
+            "title": "Matador bugs will be fixed"
           },
           "1798448141951": {
             "value": "**That app does not exist, or only its owner can add it.** has been FIXED!!\n\n- We are sorry for the outage, you can go ahead and link your **matador** accounts through the console to receive the the free bolts and access to economy features. <@&1574414849901989948>",
@@ -4016,7 +4288,8 @@
               "id": "836963172513480723",
               "username": "intolagent",
               "displayName": "Intol"
-            }
+            },
+            "title": "Matador account linking fixed"
           }
         }
       }
