@@ -1,7 +1,8 @@
+import type { Events } from "./events";
 import type { Link } from "./links";
 
 export type DiscordSocial = {
-  id: number;
+  id: string;
   usernames: string[];
   displayNames: string[];
 };
@@ -21,7 +22,8 @@ export interface PersonSocials {
 export interface Person {
   name: string;
   slug: string;
-  attributes: string[];
-  socials: PersonSocials;
-  shortDescription: string;
+  attributes?: string[];
+  socials?: PersonSocials;
+  shortDescription?: string;
+  events?: Events;
 }

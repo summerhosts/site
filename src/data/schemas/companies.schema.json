@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Companies",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "slug": {
+        "type": "string"
+      },
+      "shortDescription": {
+        "type": "string"
+      },
+      "description": {
+        "type": "string"
+      },
+      "bannerUrl": {
+        "type": "string"
+      },
+      "info": {
+        "$ref": "linksList.schema.json"
+      },
+      "events": {
+        "$ref": "events.schema.json"
+      },
+      "references": {
+        "$ref": "reference.schema.json"
+      }
+    },
+    "required": [
+      "name",
+      "slug"
+    ]
+  }
+}

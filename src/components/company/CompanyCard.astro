@@ -1,0 +1,45 @@
+---
+import type { Company } from "../../types/companies";
+
+interface Props {
+  company: Company;
+}
+
+const { company } = Astro.props;
+---
+
+<a class="company outline" href={`/companies/${company.slug}`}>
+  {company.bannerUrl && <img src={company.bannerUrl} alt={company.name} />}
+  <h1>{company.name}</h1>
+  {company.shortDescription && <p>{company.shortDescription}</p>}
+</a>
+
+<style>
+  .company {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    margin: 0;
+    padding: 1em;
+
+    transition: background-color 100ms;
+  }
+
+  .company:hover {
+    background-color: var(--tertiary-color);
+  }
+
+  .company img {
+    border-radius: 20px;
+    max-width: 100%;
+  }
+
+  .company p {
+    margin: 0;
+  }
+</style>

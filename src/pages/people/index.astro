@@ -1,7 +1,10 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import people from "../../data/people.json";
+import type { Person } from "../../types/people";
+import rPeople from "../../data/people.json";
 import PersonCard from "../../components/person/PersonCard.astro";
+
+const people = rPeople as unknown as Person[];
 ---
 
 <BaseLayout title="People | Summerhosts">
@@ -13,7 +16,7 @@ import PersonCard from "../../components/person/PersonCard.astro";
 <style>
   .people-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, 15em);
+    grid-template-columns: repeat(auto-fill, minmax(min(15em, 100%), 1fr));
     gap: 1em;
   }
 </style>

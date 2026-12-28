@@ -1,0 +1,60 @@
+---
+import type { Event } from "../../types/events";
+import type { ReferenceList } from "../../types/references";
+import { formatEventText } from "../../utils/formatEvent";
+import DateTime from "../DateTime.astro";
+import Author from "./EventAuthor.astro";
+
+interface Props {
+  event: Event;
+  timestamp: string;
+  references?: ReferenceList;
+}
+
+const { event, timestamp, references } = Astro.props;
+const html = formatEventText(event.value, references);
+---
+
+<article class="event">
+  {event.title && <h3>{event.title}</h3>}
+  <DateTime timestamp={timestamp} />
+  {
+    event.author ? (
+      <div class="event-body">
+        <div class="event-author">
+          <Author author={event.author} />
+        </div>
+        <div class="quote event-content">
+          <Fragment set:html={html} />
+        </div>
+      </div>
+    ) : (
+      <p class="event-content">
+        <Fragment set:html={html} />
+      </p>
+    )
+  }
+</article>
+
+<style>
+  .event {
+    margin-bottom: 1.5em;
+  }
+
+  .event h3 {
+    margin-bottom: 0.3em;
+  }
+
+  .event-body {
+    margin-top: 0.4em;
+  }
+
+  .event-author {
+    margin-bottom: 0.3em;
+  }
+
+  .event-content {
+    margin-top: 0.4em;
+    overflow-wrap: anywhere;
+  }
+</style>

@@ -1,22 +1,48 @@
 ---
+const pathname = Astro.url.pathname;
 
+const links = [
+  { href: "/hosts", label: "Hosts" },
+  { href: "/software", label: "Software" },
+  { href: "/companies", label: "Companies" },
+  { href: "/people", label: "People" },
+  { href: "/history", label: "History" },
+];
+
+function isActive(href: string): boolean {
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
 ---
 
 <nav class="outline">
   <a href="/" class="text-logo"><h1>Summerhosts</h1></a>
-  <a href="/hosts">Hosts</a>
-  <a href="/software">Software</a>
-  <a href="/people">People</a>
+  <div class="nav-links">
+    {
+      links.map((link) => (
+        <a href={link.href} class:list={{ active: isActive(link.href) }}>
+          {link.label}
+        </a>
+      ))
+    }
+  </div>
 </nav>
 
 <style>
   nav {
     display: flex;
+    flex-wrap: wrap;
     margin: 2em;
     gap: 1em;
     align-items: center;
 
     border-radius: 10px;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    align-items: center;
   }
 
   a {
@@ -33,7 +59,8 @@
     box-sizing: content-box;
   }
 
-  a:hover {
+  a:hover,
+  a.active {
     outline-color: var(--tertiary-color);
   }
 

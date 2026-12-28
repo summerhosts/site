@@ -1,17 +1,46 @@
 ---
-import type { Person } from "../../types/people";
+import type { PersonSocials } from "../../types/people";
 import PersonDiscord from "./sections/PersonDiscord.astro";
 import PersonWebpages from "./sections/PersonWebpages.astro";
 
 interface Props {
-  person: Person;
+  socials: PersonSocials;
 }
 
-const { socials } = Astro.props.person;
+const { socials } = Astro.props;
+
+const profileLinks = [
+  { label: "GitHub", url: socials.github },
+  { label: "YouTube", url: socials.youtube },
+  { label: "Instagram", url: socials.instagram },
+  { label: "TikTok", url: socials.tiktok },
+  { label: "X", url: socials.x },
+].filter((item): item is { label: string; url: string } => Boolean(item.url));
 ---
 
 <h2>Socials</h2>
 
-{socials.discord && <PersonDiscord discords={socials.discord} />}
+{
+  profileLinks.length > 0 && (
+    <>
+      <h3>Accounts</h3>
+      <ul>
+        {profileLinks.map((item) => (
+          <li>
+            <a href={item.url} target="_blank" rel="noopener noreferrer">
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )
+}
 
-{socials.webpages && <PersonWebpages webpages={socials.webpages} />}
+{socials.discord && socials.discord.length > 0 && (
+  <PersonDiscord discords={socials.discord} />
+)}
+
+{socials.webpages && Object.keys(socials.webpages).length > 0 && (
+  <PersonWebpages webpages={socials.webpages} />
+)}

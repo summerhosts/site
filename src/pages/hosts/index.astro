@@ -7,22 +7,15 @@ import rHosts from "../../data/hosts.json";
 const hosts = rHosts as unknown as (Host | Parent)[];
 ---
 
-<BaseLayout title="Hosts list | Summerhosts">
-  <div class="hosts-container">
+<BaseLayout title="Hosts | Summerhosts">
+  <div class="card-grid">
     {
       hosts.map((h) => {
-        if ("hosts" in h)
+        if ("hosts" in h) {
           return h.hosts.map((ch) => <HostCard parent={h} host={ch} />);
-        else return <HostCard host={h} />;
+        }
+        return <HostCard host={h} />;
       })
     }
   </div>
 </BaseLayout>
-
-<style>
-  .hosts-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, 20em);
-    gap: 1em;
-  }
-</style>

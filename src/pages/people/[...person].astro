@@ -1,10 +1,12 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import people from "../../data/people.json";
+import rPeople from "../../data/people.json";
 import type { Person } from "../../types/people";
 import PersonSocials from "../../components/person/PersonSocials.astro";
+import EventsList from "../../components/event/EventsList.astro";
 
 export function getStaticPaths() {
+  const people = rPeople as unknown as Person[];
   return people.map((p) => ({
     params: { person: p.slug },
     props: { person: p },
@@ -17,13 +19,16 @@ interface Props {
 
 const { person } = Astro.props;
 
-const hasSocials = Boolean(Array.from(Object.keys(person.socials)).length);
+const hasSocials = Boolean(
+  person.socials && Object.keys(person.socials).length > 0,
+);
 ---
 
 <BaseLayout title={`${person.name} | Summerhosts`}>
   <h1>{person.name}</h1>
+  {person.shortDescription && <p>{person.shortDescription}</p>}
   {
-    person.attributes.length && (
+    person.attributes && person.attributes.length > 0 && (
       <ul>
         {person.attributes.map((a) => (
           <li>{a}</li>
@@ -31,18 +36,10 @@ const hasSocials = Boolean(Array.from(Object.keys(person.socials)).length);
       </ul>
     )
   }
-  {hasSocials && <PersonSocials person={person} />}
+  {hasSocials && person.socials && <PersonSocials socials={person.socials} />}
+  {
+    person.events && Object.keys(person.events).length > 0 && (
+      <EventsList events={person.events} />
+    )
+  }
 </BaseLayout>
-
-<style>
-  .banner-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-
-  .banner {
-    max-height: 40vh;
-    max-width: 50vw;
-  }
-</style>

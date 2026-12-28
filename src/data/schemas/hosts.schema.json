@@ -20,35 +20,7 @@
             "$ref": "linksList.schema.json"
           },
           "events": {
-            "type": "object",
-            "additionalProperties": {
-              "type": "object",
-              "properties": {
-                "value": {
-                  "type": "string"
-                },
-                "title": {
-                  "type": "string"
-                },
-                "author": {
-                  "type": "object",
-                  "properties": {
-                    "id": {
-                      "type": "string"
-                    },
-                    "username": {
-                      "type": "string"
-                    },
-                    "displayName": {
-                      "type": "string"
-                    }
-                  }
-                }
-              },
-              "required": [
-                "value"
-              ]
-            }
+            "$ref": "events.schema.json"
           }
         },
         "required": [
@@ -66,9 +38,13 @@
           "slug": {
             "type": "string"
           },
+          "bannerUrl": {
+            "type": "string"
+          },
           "hosts": {
             "type": "array",
             "items": {
+              "type": "object",
               "properties": {
                 "name": {
                   "type": "string"
@@ -81,8 +57,16 @@
                 },
                 "info": {
                   "$ref": "linksList.schema.json"
+                },
+                "events": {
+                  "$ref": "events.schema.json"
                 }
-              }
+              },
+              "required": [
+                "name",
+                "slug",
+                "info"
+              ]
             }
           }
         },

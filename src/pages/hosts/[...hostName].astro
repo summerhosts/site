@@ -1,22 +1,25 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import Events from "../../components/host/HostEvents.astro";
+import EventsList from "../../components/event/EventsList.astro";
 import HostInfo from "../../components/host/HostInfo.astro";
 import type { Host, Parent } from "../../types/hosts";
-import hosts from "../../data/hosts.json";
+import rHosts from "../../data/hosts.json";
 
 export function getStaticPaths() {
-  const paths = [];
+  const hosts = rHosts as unknown as (Host | Parent)[];
+  const paths: { params: { hostName: string }; props: { host: Host; parent?: Parent } }[] = [];
 
-  for (const host of hosts) {
-    if (host.hosts) {
-      host.hosts.forEach((h) =>
+  for (const entry of hosts) {
+    if ("hosts" in entry) {
+      for (const h of entry.hosts) {
         paths.push({
-          params: { hostName: `${host.slug}/${h.slug}` },
-          props: { host: h, parent: host },
-        }),
-      );
-    } else paths.push({ params: { hostName: host.slug }, props: { host } });
+          params: { hostName: `${entry.slug}/${h.slug}` },
+          props: { host: h, parent: entry },
+        });
+      }
+    } else {
+      paths.push({ params: { hostName: entry.slug }, props: { host: entry } });
+    }
   }
 
   return paths;
@@ -28,7 +31,8 @@ interface Props {
 }
 
 const { host, parent } = Astro.props;
-const { name, info, bannerUrl } = host;
+const { name, info, events } = host;
+const bannerUrl = host.bannerUrl ?? parent?.bannerUrl;
 
 const fullName = parent ? [parent.name, name].join(" ") : host.name;
 ---
@@ -37,14 +41,13 @@ const fullName = parent ? [parent.name, name].join(" ") : host.name;
   {
     bannerUrl ? (
       <div class="banner-container">
-        <img class="banner" src={bannerUrl} />
+        <img class="banner" src={bannerUrl} alt={fullName} />
       </div>
-    ) : (
-      <h1>{fullName}</h1>
-    )
+    ) : null
   }
+  <h1>{fullName}</h1>
   <HostInfo info={info} />
-  {host.events && <Events events={host.events} />}
+  {events && Object.keys(events).length > 0 && <EventsList events={events} />}
 </BaseLayout>
 
 <style>
@@ -56,6 +59,7 @@ const fullName = parent ? [parent.name, name].join(" ") : host.name;
 
   .banner {
     max-height: 40vh;
-    max-width: 50vw;
+    max-width: min(50vw, 100%);
+    border-radius: 20px;
   }
 </style>

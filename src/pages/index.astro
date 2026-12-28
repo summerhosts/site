@@ -1,8 +1,143 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const sections = [
+  { href: "/hosts", title: "Hosts", description: "Archived summer hosts and their events." },
+  { href: "/software", title: "Software", description: "Panels, daemons, dashboards and related projects." },
+  { href: "/companies", title: "Companies", description: "Companies and groups connected to these hosts." },
+  { href: "/people", title: "People", description: "People involved, aliases and Discord IDs." },
+  { href: "/history", title: "History", description: "Graph showing how the hosts connect to each other." },
+  {
+    href: "https://summerhosts.github.io/archives/",
+    title: "Archives",
+    description: "Discord messages and attachments straight out of Discord.",
+    external: true,
+  },
+];
 ---
 
-<BaseLayout><h1>Welcome!</h1></BaseLayout>
+<BaseLayout title="Summerhosts" description="The history of ephemeral hosting services.">
+  <h2>What is this</h2>
+  <p>
+    This is a website that aims to document the history of summer hosts, more
+    specifically the ones created by <a href="/people/matthew-james">Matt James</a>.
+  </p>
+
+  <h2>What are they</h2>
+  <p>
+    Summer hosts are companies that provide hosting services that only last a few
+    weeks or months. Most of the time the services they offer are free and they
+    have a currency obtained through afking (you leave a page open in your
+    browser and gain x coins per minute).
+  </p>
+
+  <h2>Sections</h2>
+  <div class="card-grid">
+    {
+      sections.map((section) => (
+        <a
+          class="nav-card outline"
+          href={section.href}
+          target={section.external ? "_blank" : undefined}
+          rel={section.external ? "noopener noreferrer" : undefined}
+        >
+          <h3>{section.title}</h3>
+          <span>{section.description}</span>
+        </a>
+      ))
+    }
+  </div>
+
+  <h2>History</h2>
+  <p>
+    Check the <a href="/history">history page</a> for a graph of how the hosts
+    connect. Some of the nodes in the graph are links so click around.
+  </p>
+  <p>
+    There is also the{" "}
+    <a
+      href="https://summerhosts.github.io/archives/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      archives
+    </a>{" "}
+    which has messages and attachments pulled directly from Discord.
+  </p>
+
+  <h2>Similar websites</h2>
+  <ul>
+    <li>
+      <a href="https://summerhosts.lol/" target="_blank" rel="noopener noreferrer">
+        summerhosts.lol
+      </a>{" "}
+      [ hosted on{" "}
+      <a href="https://summerhosts.pages.dev/" target="_blank" rel="noopener noreferrer">
+        cloudflare pages
+      </a>{" "}
+      ]
+    </li>
+    <li>
+      <a
+        href="https://www.listofsha.me/hosting-vps/summerhost-en"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        listofsha.me
+      </a>
+    </li>
+  </ul>
+
+  <h2>Useful tools</h2>
+  <ul>
+    <li>
+      <a href="https://snowsta.mp/" target="_blank" rel="noopener noreferrer">
+        Snowstamp
+      </a>: gets the timestamp of when a message was sent from its ID.
+    </li>
+    <li>
+      <a href="https://web.archive.org/" target="_blank" rel="noopener noreferrer">
+        Wayback Machine
+      </a>: check old snapshots of dead pages. If something is still online and
+      not archived, save it{" "}
+      <a href="https://web.archive.org/save" target="_blank" rel="noopener noreferrer">
+        here
+      </a>{" "}
+      or on{" "}
+      <a href="https://archive.ph/" target="_blank" rel="noopener noreferrer">
+        archive.today
+      </a>.
+    </li>
+    <li>
+      <a href="https://archive.vn/" target="_blank" rel="noopener noreferrer">
+        archive.today
+      </a>: aka archive.ph / archive.vn, an alternative to the Wayback Machine.
+    </li>
+  </ul>
+</BaseLayout>
+
+<style>
+  h2 {
+    margin-top: 1.5em;
+  }
+
+  .nav-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    gap: 0.4em;
+
+    padding: 1em;
+
+    transition: background-color 100ms;
+  }
+
+  .nav-card:hover {
+    background-color: var(--tertiary-color);
+  }
+
+  .nav-card h3 {
+    margin: 0;
+    color: var(--primary-color);
+  }
+</style>

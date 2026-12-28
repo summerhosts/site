@@ -1,17 +1,14 @@
 ---
 import type { Events } from "../../types/events";
-import Event from "./HostEvent.astro";
+import type { ReferenceList } from "../../types/references";
+import EventsList from "../event/EventsList.astro";
 
 interface Props {
   events: Events;
+  references?: ReferenceList;
 }
 
-const { events } = Astro.props;
+const { events, references } = Astro.props;
 ---
 
-<h2>Events</h2>
-{
-  Object.entries(events).map(([timestamp, event]) => (
-    <Event event={event} timestamp={timestamp} />
-  ))
-}
+<EventsList events={events} references={references} />

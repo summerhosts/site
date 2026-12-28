@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Hosts",
+  "title": "Software",
   "type": "array",
   "items": {
     "type": "object",
@@ -31,6 +31,9 @@
       },
       "links": {
         "$ref": "linksList.schema.json"
+      },
+      "events": {
+        "$ref": "events.schema.json"
       }
     },
     "required": [

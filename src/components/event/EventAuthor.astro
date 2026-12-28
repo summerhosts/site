@@ -9,14 +9,22 @@ interface Props {
 const { author } = Astro.props;
 
 const authorSlug = people.find((p) =>
-  p.socials.discord.find((d) => d.id == author.id),
+  p.socials?.discord?.some((d) => String(d.id) === String(author.id)),
 )?.slug;
 ---
 
 <i>
-  <a href={authorSlug}>
-    {author.displayName}, {author.displayName}, <span class="short-code">
-      {author.id}
-    </span>
-  </a>
+  {
+    authorSlug ? (
+      <a href={`/people/${authorSlug}`}>
+        {author.displayName}, {author.username},{" "}
+        <span class="short-code">{author.id}</span>
+      </a>
+    ) : (
+      <span>
+        {author.displayName}, {author.username},{" "}
+        <span class="short-code">{author.id}</span>
+      </span>
+    )
+  }
 </i>

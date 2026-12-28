@@ -1,4 +1,6 @@
 {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Events",
   "type": "object",
   "additionalProperties": {
     "type": "object",
@@ -9,8 +11,24 @@
       "title": {
         "type": "string"
       },
-      "timestamp": {
-        "type": "number"
+      "author": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "username": {
+            "type": "string"
+          },
+          "displayName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "username",
+          "displayName"
+        ]
       }
     },
     "required": [

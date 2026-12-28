@@ -1,0 +1,60 @@
+---
+import type { Link } from "../types/links";
+
+interface Props {
+  links: { [key: string]: Link };
+}
+
+const { links } = Astro.props;
+
+function isExternal(url: string): boolean {
+  return /^https?:\/\//.test(url);
+}
+---
+
+<ul>
+  {
+    Object.entries(links).map(([label, entry]) => {
+      if (Array.isArray(entry.value)) {
+        return (
+          <li>
+            {label} [
+            {entry.value.map((v, i) => (
+              <>
+                {i > 0 && ", "}
+                <a
+                  href={v.value}
+                  target={isExternal(v.value) ? "_blank" : undefined}
+                  rel={isExternal(v.value) ? "noopener noreferrer" : undefined}
+                >
+                  {v.name}
+                </a>
+              </>
+            ))}
+            ]
+          </li>
+        );
+      }
+
+      if (entry.link) {
+        return (
+          <li>
+            <a
+              href={entry.value}
+              target={isExternal(entry.value) ? "_blank" : undefined}
+              rel={isExternal(entry.value) ? "noopener noreferrer" : undefined}
+            >
+              {label}
+            </a>
+          </li>
+        );
+      }
+
+      return (
+        <li>
+          {label}: {entry.value}
+        </li>
+      );
+    })
+  }
+</ul>

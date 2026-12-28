@@ -5,34 +5,45 @@ interface Props {
 
 const { timestamp: rawTimestamp } = Astro.props;
 const timestamp =
-  typeof rawTimestamp == "string" ? parseInt(rawTimestamp) : rawTimestamp;
+  typeof rawTimestamp === "string" ? parseInt(rawTimestamp, 10) : rawTimestamp;
 const time = new Date(timestamp).toLocaleString();
 ---
 
-<div>
-  <span id="time">{time}</span>
+<span
+  class="datetime"
+  data-timestamp={String(rawTimestamp)}
+  data-formatted={time}
+>
+  <span class="time">{time}</span>
+</span>
 
-  <script define:vars={{ rawTimestamp, time }}>
-    const normalText = time;
-    const timestampText = rawTimestamp;
-    const parentElement = document.currentScript?.parentElement;
+<script>
+  for (const el of document.querySelectorAll<HTMLElement>(".datetime")) {
+    const timeEl = el.querySelector<HTMLElement>(".time");
+    if (!timeEl) continue;
 
-    if (parentElement) {
-      parentElement.addEventListener("mouseenter", (e) => {
-        parentElement.childNodes[0].innerText = timestampText;
-        parentElement.childNodes[0].classList.add("short-code");
-      });
+    const rawTimestamp = el.dataset.timestamp ?? "";
+    const parsed = Number.parseInt(rawTimestamp, 10);
+    const localText = Number.isNaN(parsed)
+      ? el.dataset.formatted ?? rawTimestamp
+      : new Date(parsed).toLocaleString();
 
-      parentElement.addEventListener("mouseleave", (e) => {
-        parentElement.childNodes[0].innerText = normalText;
-        parentElement.childNodes[0].classList.remove("short-code");
-      });
-    }
-  </script>
-</div>
+    timeEl.textContent = localText;
+
+    el.addEventListener("mouseenter", () => {
+      timeEl.textContent = rawTimestamp;
+      timeEl.classList.add("short-code");
+    });
+
+    el.addEventListener("mouseleave", () => {
+      timeEl.textContent = localText;
+      timeEl.classList.remove("short-code");
+    });
+  }
+</script>
 
 <style>
-  div {
+  .datetime {
     cursor: pointer;
     display: inline-block;
   }

@@ -11,10 +11,10 @@ const { software } = Astro.props;
 <a class="software outline" href={`/software/${software.slug}`}>
   {
     software.bannerUrl ? (
-      <img src={software.bannerUrl} />
+      <img src={software.bannerUrl} alt={software.name} />
     ) : (
       <>
-        {software.iconUrl && <img src={software.iconUrl} />}
+        {software.iconUrl && <img src={software.iconUrl} alt={software.name} />}
         <h1>{software.name}</h1>
       </>
     )
@@ -28,11 +28,12 @@ const { software } = Astro.props;
     text-decoration: none;
 
     align-items: center;
+    justify-content: center;
 
     margin: 0;
     padding: 1em;
 
-    transition: background-color, 100ms;
+    transition: background-color 100ms;
   }
 
   .software:hover {

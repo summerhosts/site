@@ -1,0 +1,278 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const hostsGraph = `flowchart TD;
+  CRIT[criticnode.com];
+  THAL[thala];
+  PU[pulsar];
+  HALN[halexnodes.net];
+  LA[lantern.pw];
+  A[artix.cloud];
+  ZTX[ztx.gd];
+  ZEN[zenhosting.org];
+  BE[betterhost.pro];
+  FR[frac.gg];
+  SY[synthoptic.io];
+  PL[plutonodes.net];
+  PLC[plutonodes.com];
+  CO[containeris.wtf];
+  NE[netherite.io];
+  Z2[ZTX];
+
+  D(died);
+
+  PY[pylexnodes.net];
+  click PY href "/hosts/pylexnodes.net";
+
+  BAK[baklava.cloud];
+  click BAK href "/hosts/baklava.cloud";
+
+  HAL[halex.gg];
+  click HAL href "/hosts/halex.gg";
+
+  H14[halex.gg 14];
+  click H14 href "/hosts/halex.gg#halex-14";
+
+  H15[halex.gg 15];
+  click H15 href "/hosts/halex.gg#halex-15";
+
+  PO[polarisnode.com];
+  click PO href "/hosts/polarisnode.com";
+
+  XEE["xeh.sh (ether)"];
+  click XEE href "/hosts/xeh.sh";
+
+  XEB["xeh.sh (scammed buyers own this)"];
+  click XEB href "/hosts/nexiocloud";
+
+  GR[gridway.io];
+  click GR href "/hosts/gridway.io";
+
+  VE[versevm.pro];
+
+  TE[tegra.gg];
+  click TE href "/hosts/tegra.gg";
+
+  OSH["octant.sh"];
+  click OSH href "/hosts/octant.gg";
+
+  OGG["octant.gg"];
+  click OGG href "/hosts/octant.gg";
+
+  N["nexiocloud"];
+  click N href "/hosts/nexiocloud";
+
+  NO[northvm];
+  click NO href "/hosts/northvm.net";
+
+  MA["mantle.lat"];
+  click MA href "/hosts/mantle.lat";
+
+  SRZ["sryzen.cloud"];
+  click SRZ href "/hosts/sryzen.cloud";
+
+  ALT["altare.pro"];
+  click ALT href "/hosts/altare/1";
+
+  ALT3["Altare 3 (altare.cv)"];
+  click ALT3 href "/hosts/altare/3";
+
+  ALT6["Altare 6 (altr.cc)"];
+  click ALT6 href "/hosts/altare/6";
+
+  ALT7["Altare 7 (altr.cc)"];
+  click ALT7 href "/hosts/altare/7";
+
+  ALT8["Altare 8 (altr.cc)"];
+  click ALT8 href "/hosts/altare/8";
+
+  ASC["Ascendant"];
+  click ASC href "/hosts/ascendant";
+
+  ALT10["Altare 10 (altare.sh)"];
+  click ALT10 href "/hosts/altare/10";
+
+  ALT11["Altare 11 (altare.gg)"];
+
+  ALT12["Altare 12 (altare.gg)"];
+
+  ALT13["Altare 13 (not released)"];
+
+  NA1["NA1 (na1.host)"];
+  click NA1 href "/hosts/na1.host";
+
+  AZT["Aztec (aztec.host)"];
+  click AZT href "/hosts/syntexhosting";
+
+  SYN["SyntexHosting (syntexhosting.com)"];
+  click SYN href "/hosts/syntexhosting";
+
+  SYNO["SyntexOrigins"];
+  click SYNO href "/hosts/syntexhosting";
+
+  HALN --> BAK;
+  BAK --> PY;
+  PY --> CRIT;
+  CRIT --> THAL;
+  THAL --> PU;
+  PU --> LA;
+  LA --> A;
+  A --> PO;
+
+  H14 --> FO;
+  FO[foxnodes.net] -->|Acquired by ZTX, originally owned by FoxCloud LLC| H15;
+  H14 --> GR;
+
+  GR -->|Rebranded| VE;
+  H15 --> VE;
+
+  H15 --> FLUX[fluxnodes.net];
+  FLUX --> ZTX;
+
+  ZTX --> PA[paladinsrv.com];
+
+  PA --> HAL;
+  HAL -->|Halex's node got terminated| ZEN;
+
+  ZTX -->|Oliver bought it| BL[blare.host];
+  BL -->|Matt bought it back from oliver| Z2;
+  Z2 --> LU;
+  LU[lunx.host] -->|'he just gave it back' to Matt| TE;
+  TE --> X1[xeh.sh];
+  X1 --> NO;
+  X1 --> PL;
+  PL -->|Dennis, AKA previews, kept this host running. It started with the original plutonodes the 1st of may 2022| PLC;
+  PLC --> CO;
+  PL --> FR;
+  FR --> SY;
+  SY -->|Sold to Landon West| BE;
+  SY --> XEE;
+  XEE -->|Buyers were scammed by ether, allegedly| XEB;
+
+  XEB --> N;
+  XEE --> OSH;
+  OSH -->|Octant was handed over to Sabrina Goom who kept it running| ALT;
+  OSH -->|The domain was changed because Sam hijacked it| OGG;
+  ALT -->|Sryzen was active before mantle got even started| SRZ;
+  SRZ -->|Ether resigned from sryzen because their ideas didnt align| MA;
+  MA -->|Mantle never launched| ALT3;
+  ALT3 -->|They decided to change the domain for Altare v6| ALT6;
+  ALT6 --> ALT7;
+  ALT7 --> ALT8;
+  ALT8 --> ASC;
+  ASC --> D;
+  ALT8 --> NA1;
+  NA1 --> ALT10;
+  ALT10 --> AZT;
+  AZT -->|Rebranded| SYN;
+  ALT10 --> ALT11;
+  ALT11 --> ALT12;
+  ALT12 --> ALT13;
+  SYN --> SYNO;
+
+  NE --> D;
+  ZEN --> D;`;
+---
+
+<BaseLayout title="History | Summerhosts" description="An overview on the history of summer hosts.">
+  <h1>History</h1>
+  <div class="quote">Some of the text in this graph is a link.</div>
+
+  <h2>Hosts</h2>
+  <div class="graph-container outline">
+    <pre class="mermaid">{hostsGraph}</pre>
+  </div>
+</BaseLayout>
+
+<script>
+  import mermaid from "mermaid";
+
+  const rootStyles = getComputedStyle(document.documentElement);
+  const readVar = (name: string) => rootStyles.getPropertyValue(name).trim();
+
+  const primary = readVar("--primary-color");
+  const secondary = readVar("--secondary-color");
+  const tertiary = readVar("--tertiary-color");
+  const background = readVar("--background-color");
+
+  mermaid.initialize({
+    startOnLoad: false,
+    securityLevel: "loose",
+    theme: "base",
+    themeVariables: {
+      fontFamily: "sans-serif",
+      background,
+      primaryColor: background,
+      primaryBorderColor: tertiary,
+      primaryTextColor: primary,
+      secondaryColor: background,
+      secondaryBorderColor: tertiary,
+      secondaryTextColor: primary,
+      tertiaryColor: background,
+      tertiaryBorderColor: tertiary,
+      tertiaryTextColor: primary,
+      lineColor: secondary,
+      textColor: primary,
+      edgeLabelBackground: background,
+      nodeBorder: tertiary,
+      mainBkg: background,
+      clusterBkg: background,
+      clusterBorder: tertiary,
+    },
+  });
+
+  await mermaid.run({
+    querySelector: ".mermaid",
+  });
+</script>
+
+<style>
+  .graph-container {
+    margin-top: 1em;
+    padding: 1em;
+    overflow-x: auto;
+    background-color: color-mix(in srgb, var(--primary-color) 3%, var(--background-color));
+  }
+
+  .mermaid {
+    margin: 0;
+    text-align: center;
+  }
+
+  :global(.mermaid svg) {
+    max-width: 100%;
+    height: auto;
+  }
+
+  :global(.mermaid .node rect),
+  :global(.mermaid .node polygon),
+  :global(.mermaid .node circle),
+  :global(.mermaid .node ellipse) {
+    fill: var(--background-color);
+    stroke: var(--tertiary-color);
+  }
+
+  :global(.mermaid .nodeLabel) {
+    color: var(--primary-color);
+  }
+
+  :global(.mermaid .edgeLabel) {
+    color: var(--secondary-color);
+    background-color: var(--background-color);
+  }
+
+  :global(.mermaid .edgePath .path) {
+    stroke: var(--secondary-color);
+  }
+
+  :global(.mermaid .arrowheadPath) {
+    fill: var(--secondary-color);
+  }
+
+  :global(.mermaid a:hover .node rect),
+  :global(.mermaid a:hover .node polygon),
+  :global(.mermaid a:hover .node circle),
+  :global(.mermaid a:hover .node ellipse) {
+    fill: var(--tertiary-color);
+  }
+</style>

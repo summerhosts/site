@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CompanyCard from "../../components/company/CompanyCard.astro";
+import type { Company } from "../../types/companies";
+import rCompanies from "../../data/companies.json";
+
+const companies = rCompanies as Company[];
+---
+
+<BaseLayout title="Companies | Summerhosts">
+  {
+    companies.length > 0 ? (
+      <div class="card-grid">
+        {companies.map((c) => (
+          <CompanyCard company={c} />
+        ))}
+      </div>
+    ) : (
+      <p>No companies added yet.</p>
+    )
+  }
+</BaseLayout>

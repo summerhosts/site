@@ -1,0 +1,26 @@
+---
+import type { Events } from "../../types/events";
+import type { ReferenceList } from "../../types/references";
+import EventItem from "./EventItem.astro";
+
+interface Props {
+  events: Events;
+  references?: ReferenceList;
+}
+
+const { events, references } = Astro.props;
+
+const sortedEvents = Object.entries(events).sort(([a], [b]) => {
+  const numA = Number.parseInt(a, 10);
+  const numB = Number.parseInt(b, 10);
+  if (Number.isNaN(numA) || Number.isNaN(numB)) return a.localeCompare(b);
+  return numA - numB;
+});
+---
+
+<h2>Events</h2>
+{
+  sortedEvents.map(([timestamp, event]) => (
+    <EventItem event={event} timestamp={timestamp} references={references} />
+  ))
+}

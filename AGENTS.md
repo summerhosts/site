@@ -8,6 +8,14 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Site Guidelines
+
+- Keep the current minimal look and casual, direct copy style. No em dashes, no marketing or filler text, no emojis, and no extra visual fluff.
+- Use only the CSS variables defined in `src/styles/global.css` (`--primary-color`, `--secondary-color`, `--tertiary-color`, `--background-color`) and `color-mix(...)` derivatives so the palette stays changeable in one place. Runtime libraries like Mermaid should read those computed variables from `:root` instead of hardcoding hex colors.
+- Store Discord snowflake IDs as strings in JSON data, TypeScript types, and JSON schemas to avoid JS number precision loss.
+- Reuse shared components (`LinksList`, `EventsList`, `EventItem`, `DateTime`) and keep `src/data/schemas/` in sync with `src/types/`.
+- Commit changes when done.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build

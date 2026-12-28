@@ -1,0 +1,74 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import LinksList from "../../components/LinksList.astro";
+import EventsList from "../../components/event/EventsList.astro";
+import type { Company } from "../../types/companies";
+import { applyReferences } from "../../utils/references";
+import rCompanies from "../../data/companies.json";
+
+export function getStaticPaths() {
+  const companies = rCompanies as Company[];
+  return companies.map((company) => ({
+    params: { company: company.slug },
+    props: { company },
+  }));
+}
+
+interface Props {
+  company: Company;
+}
+
+const { company } = Astro.props;
+const { name, bannerUrl, shortDescription, description, info, events, references } =
+  company;
+const linkedDescription = description
+  ? applyReferences(description, references)
+  : undefined;
+---
+
+<BaseLayout title={`${name} | Summerhosts`}>
+  {
+    bannerUrl && (
+      <div class="banner-container">
+        <img class="banner" src={bannerUrl} alt={name} />
+      </div>
+    )
+  }
+  <h1>{name}</h1>
+  {shortDescription && !description && <p>{shortDescription}</p>}
+  {
+    linkedDescription && (
+      <>
+        <h2>Description</h2>
+        <p><Fragment set:html={linkedDescription} /></p>
+      </>
+    )
+  }
+  {
+    info && Object.keys(info).length > 0 && (
+      <>
+        <h2>Info</h2>
+        <LinksList links={info} />
+      </>
+    )
+  }
+  {
+    events && Object.keys(events).length > 0 && (
+      <EventsList events={events} references={references} />
+    )
+  }
+</BaseLayout>
+
+<style>
+  .banner-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .banner {
+    max-height: 40vh;
+    max-width: min(50vw, 100%);
+    border-radius: 20px;
+  }
+</style>
