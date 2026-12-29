@@ -7,7 +7,10 @@ import PersonCard from "../../components/person/PersonCard.astro";
 const people = rPeople as unknown as Person[];
 ---
 
-<BaseLayout title="People | Summerhosts">
+<BaseLayout
+  title="People | Summerhosts"
+  description="People involved, aliases and Discord IDs."
+>
   <div class="people-container">
     {people.map((p) => <PersonCard person={p} />)}
   </div>

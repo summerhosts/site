@@ -61,7 +61,11 @@ if (person.events && Object.keys(person.events).length > 0) {
 }
 ---
 
-<BaseLayout title={`${person.name} | Summerhosts`} outline={outline}>
+<BaseLayout
+  title={`${person.name} | Summerhosts`}
+  description={person.shortDescription ?? `Profile, socials, and events for ${person.name}.`}
+  outline={outline}
+>
   <h1>{person.name}</h1>
   {person.shortDescription && <p>{person.shortDescription}</p>}
   {

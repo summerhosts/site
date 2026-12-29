@@ -2,19 +2,36 @@
 import Navbar from "../components/Navbar.astro";
 import PageOutline from "../components/PageOutline.astro";
 import type { OutlineItem } from "../utils/outline";
+import { toMetaDescription } from "../utils/meta";
 import "../styles/global.css";
 
 interface Props {
   title?: string;
   description?: string;
+  image?: string;
+  imageAlt?: string;
   outline?: OutlineItem[];
 }
 
+const DEFAULT_DESCRIPTION = "The history of ephemeral hosting services.";
+const DEFAULT_IMAGE = "/og.png";
+
 const {
   title = "Summerhosts",
-  description = "The history of ephemeral hosting services.",
+  description,
+  image,
+  imageAlt,
   outline = [],
 } = Astro.props;
+
+const metaDescription = description
+  ? toMetaDescription(description) || DEFAULT_DESCRIPTION
+  : DEFAULT_DESCRIPTION;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(Astro.url.pathname, siteBase).toString();
+const isDefaultImage = !image;
+const ogImageUrl = new URL(image ?? DEFAULT_IMAGE, siteBase).toString();
+const ogImageAlt = imageAlt ?? title;
 
 const totalOutlineItems = outline.reduce(
   (count, item) => count + 1 + (item.children?.length ?? 0),
@@ -28,7 +45,30 @@ const showOutline = totalOutlineItems >= 2;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
+    <meta name="theme-color" content="#5bc0be" />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Summerhosts" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    {
+      isDefaultImage && (
+        <>
+          <meta property="og:image:type" content="image/png" />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+        </>
+      )
+    }
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="generator" content={Astro.generator} />

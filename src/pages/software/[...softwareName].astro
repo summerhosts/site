@@ -47,7 +47,13 @@ if (events && Object.keys(events).length > 0) {
 }
 ---
 
-<BaseLayout title={`${name} | Summerhosts`} outline={outline}>
+<BaseLayout
+  title={`${name} | Summerhosts`}
+  description={description}
+  image={bannerUrl ?? iconUrl}
+  imageAlt={name}
+  outline={outline}
+>
   {
     bannerUrl ? (
       <div class="banner-container">

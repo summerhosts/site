@@ -7,7 +7,10 @@ import SoftwareCard from "../../components/software/SoftwareCard.astro";
 const software = rSoftware as Software[];
 ---
 
-<BaseLayout title="Software | Summerhosts">
+<BaseLayout
+  title="Software | Summerhosts"
+  description="Panels, daemons, dashboards and related projects."
+>
   <div class="card-grid">
     {software.map((s) => <SoftwareCard software={s} />)}
   </div>

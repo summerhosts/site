@@ -7,7 +7,10 @@ import rCompanies from "../../data/companies.json";
 const companies = rCompanies as Company[];
 ---
 
-<BaseLayout title="Companies | Summerhosts">
+<BaseLayout
+  title="Companies | Summerhosts"
+  description="Companies and groups connected to these hosts."
+>
   {
     companies.length > 0 ? (
       <div class="card-grid">
