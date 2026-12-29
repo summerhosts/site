@@ -79,7 +79,7 @@
   {
     "name": "Crucible",
     "slug": "crucible",
-    "description": "A webserver and reverse proxy used by Altare.",
+    "description": "High-performance web server and reverse proxy developed for Altare, designed to front Heliactyl Next and integrate with the Flux security WAF.",
     "versions": [
       "Crucible 15 [Altare 8]",
       "Crucible 16 [Altare 10]",
@@ -89,6 +89,14 @@
       "GitHub": {
         "value": "https://github.com/altaresoftware/crucible",
         "link": true
+      }
+    },
+    "references": {
+      "Flux": {
+        "pageURL": "/software/flux"
+      },
+      "Heliactyl Next": {
+        "pageURL": "/software/heliactyl"
       }
     }
   },
@@ -397,7 +405,7 @@
   {
     "name": "Prism",
     "slug": "prism",
-    "description": "A dashboard just like Heliactyl.",
+    "description": "An open source dashboard sister project to Heliactyl, designed to run alongside Argon and the Krypton daemon.",
     "versions": [
       "Prism 0.4.0",
       "Prism 0.5.0"
@@ -411,6 +419,12 @@
     "references": {
       "Heliactyl": {
         "pageURL": "/software/heliactyl"
+      },
+      "Argon": {
+        "pageURL": "/software/argon"
+      },
+      "Cryogenic": {
+        "pageURL": "/software/cryogenic"
       }
     }
   },
@@ -491,28 +505,62 @@
   {
     "name": "Tecton",
     "slug": "tecton",
-    "description": "Captcha/antibot system",
+    "description": "Custom CAPTCHA and antibot verification system built for Altare alongside Flux and Crucible to protect registration and panel access.",
     "bannerUrl": "https://summerhosts.github.io/media/altare/tecton/tecton.png",
     "versions": [
       "Tecton 16 [Altare 10]"
-    ]
+    ],
+    "references": {
+      "Flux": {
+        "pageURL": "/software/flux"
+      },
+      "Crucible": {
+        "pageURL": "/software/crucible"
+      },
+      "Heliactyl Next": {
+        "pageURL": "/software/heliactyl"
+      }
+    }
   },
   {
     "name": "Terra",
     "slug": "terra",
-    "description": "An RDP daemon.",
+    "description": "Custom daemon developed for Altare to manage virtual machines and RDP (remote desktop) environments running Linux, macOS, and Windows with coin-based billing.",
+    "bannerUrl": "https://summerhosts.github.io/media/altare/1/RDPs_VMs_support.png",
     "versions": [
       "terra@beta:4.1.4-orion",
       "Terra 16 [Altare 10]",
       "Terra 17 (Puerto Vista) [Altare 11]"
-    ]
+    ],
+    "references": {
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Altare 10": {
+        "pageURL": "/hosts/altare/10"
+      },
+      "Altare 11": {
+        "pageURL": "/hosts/altare/11"
+      }
+    }
   },
   {
     "name": "Watchtower",
     "slug": "watchtower",
-    "description": "Latest version: `watchtower@stable:2.0.1`",
+    "description": "Node load balancing and performance monitoring software developed by Matthew James to maintain server speeds under heavy load alongside Krypton and Argon.",
     "versions": [
       "watchtower@stable:2.0.1"
-    ]
+    ],
+    "references": {
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Cryogenic": {
+        "pageURL": "/software/cryogenic"
+      },
+      "Argon": {
+        "pageURL": "/software/argon"
+      }
+    }
   }
 ]

@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 const hostsGraph = `flowchart TD;
   CRIT[criticnode.com];
+  click CRIT href "/hosts/criticnode.com";
   THAL[thala];
   PU[pulsar];
   HALN[halexnodes.net];
@@ -45,6 +46,9 @@ const hostsGraph = `flowchart TD;
   XEB["xeh.sh (scammed buyers own this)"];
   click XEB href "/hosts/nexiocloud";
 
+  FO[foxnodes.net];
+  click FO href "/hosts/foxnodes.net";
+
   GR[gridway.io];
   click GR href "/hosts/gridway.io";
 
@@ -71,8 +75,11 @@ const hostsGraph = `flowchart TD;
   SRZ["sryzen.cloud"];
   click SRZ href "/hosts/sryzen.cloud";
 
-  ALT["altare.pro"];
+  ALT["Altare 1 (altare.pro)"];
   click ALT href "/hosts/altare/1";
+
+  ALT2["Altare 2"];
+  click ALT2 href "/hosts/altare/2";
 
   ALT3["Altare 3 (altare.cv)"];
   click ALT3 href "/hosts/altare/3";
@@ -126,7 +133,7 @@ const hostsGraph = `flowchart TD;
   A --> PO;
 
   H14 --> FO;
-  FO[foxnodes.net] -->|Acquired by ZTX, originally owned by FoxCloud LLC| H15;
+  FO -->|Acquired by ZTX, originally owned by FoxCloud LLC| H15;
   H14 --> GR;
 
   GR -->|Rebranded| VE;
@@ -145,6 +152,7 @@ const hostsGraph = `flowchart TD;
   Z2 --> LU;
   LU[lunx.host] -->|'he just gave it back' to Matt| TE;
   TE --> X1[xeh.sh];
+  click X1 href "/hosts/xeh.sh";
   X1 --> NO;
   X1 --> PL;
   PL -->|Dennis, AKA previews, kept this host running. It started with the original plutonodes the 1st of may 2022| PLC;
@@ -159,6 +167,8 @@ const hostsGraph = `flowchart TD;
   XEE --> OSH;
   OSH -->|Octant was handed over to Sabrina Goom who kept it running| ALT;
   OSH -->|The domain was changed because Sam hijacked it| OGG;
+  ALT -->|Handed over to Samuel with Shadow's Dash| ALT2;
+  ALT2 --> D;
   ALT -->|Sryzen was active before mantle got even started| SRZ;
   SRZ -->|Ether resigned from sryzen because their ideas didnt align| MA;
   MA -->|Mantle never launched| ALT3;
