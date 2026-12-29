@@ -14,20 +14,29 @@ interface Props {
 
 const { event, timestamp, references, id } = Astro.props;
 
-const isSummary = Boolean(event.summary) || Boolean(event.quote && event.value);
+const isSummary =
+  event.summary !== false &&
+  (Boolean(event.summary) || Boolean(event.quote && event.value));
 const authorLabel = event.authorLabel ?? "Announced by";
 
-const summaryText =
-  typeof event.summary === "string"
+const summaryText = !isSummary
+  ? null
+  : typeof event.summary === "string"
     ? event.summary
-    : isSummary
-      ? event.value
-      : null;
+    : event.value || null;
 
 const quoteText =
-  event.quote ?? (!isSummary && event.author ? event.value : null);
+  event.quote ??
+  (isSummary
+    ? typeof event.summary === "string" && event.value
+      ? event.value
+      : null
+    : event.author && event.value
+      ? event.value
+      : null);
 
-const plainText = !isSummary && !event.author ? event.value : null;
+const plainText =
+  !isSummary && !event.author && !event.quote ? (event.value ?? null) : null;
 
 const summaryHtml = summaryText ? formatEventText(summaryText, references) : null;
 const quoteHtml = quoteText ? formatEventText(quoteText, references) : null;
@@ -56,19 +65,25 @@ const plainHtml = plainText ? formatEventText(plainText, references) : null;
           </div>
         )}
       </div>
-    ) : event.author ? (
+    ) : event.author || quoteHtml ? (
       <div class="event-body">
-        <div class="event-author">
-          <Author author={event.author} />
-        </div>
-        <div class="quote event-content">
-          <Fragment set:html={quoteHtml} />
-        </div>
+        {event.author && (
+          <div class="event-author">
+            <Author author={event.author} />
+          </div>
+        )}
+        {quoteHtml && (
+          <div class="quote event-content">
+            <Fragment set:html={quoteHtml} />
+          </div>
+        )}
       </div>
     ) : (
-      <div class="event-content">
-        <Fragment set:html={plainHtml} />
-      </div>
+      plainHtml && (
+        <div class="event-content">
+          <Fragment set:html={plainHtml} />
+        </div>
+      )
     )
   }
 </article>

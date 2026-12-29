@@ -4,7 +4,7 @@ export type EventAuthor = {
   displayName: string;
 };
 export type Event = {
-  value: string;
+  value?: string;
   title?: string;
   author?: EventAuthor;
   authorLabel?: string;

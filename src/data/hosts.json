@@ -618,7 +618,9 @@
             }
           },
           "1764470983400": {
-            "value": "ok I am your interm CEO\n\nhopefully not forever\n\nFraser briefly stepped in as interim CEO while the team managed community disputes.",
+            "value": "Fraser briefly stepped in as interim CEO while the team managed community disputes.",
+            "quote": "ok I am your interm CEO\n\nhopefully not forever",
+            "authorLabel": "Posted by",
             "title": "Interim management transition",
             "author": {
               "id": "875373207895572530",
@@ -636,7 +638,8 @@
             }
           },
           "1764697684308": {
-            "value": "Sabrina, Josheo, Lirn, Bleed & Fraser resigned\n\n**Altare Technologies Limited - Official Announcement**\n\nHello @everyone ,\n\nWe have an important update regarding the future of Altare Technologies Limited.\n\n**Acquisition News**\nAltare Technologies Limited has been acquired by Ascendant Inc for £1.5 Million GBP. This marks a significant milestone, and we want to ensure our community is kept informed throughout the transition.\n\n**Credit Holders**\nIf you previously purchased credits from Altare, you will receive the same amount of credits on Ascendant when it launches.\nThis applies only to users who bought credits. No further exchanges or transfers will be made beyond this group.\n\n**Server Boosters**\nIf you boosted the Altare Discord server, credits cannot be transferred. However, if you switch your boost to the Ascendant Discord at launch, you will be eligible to receive rewards according to Ascendant’s reward system.\n\n**Sponsored Servers**\nIf you currently have a sponsored server from Altare, please open a ticket once Ascendant launches for reevaluation of your sponsorship status.\n\n**Service Continuity**\nDuring the merger process, all Altare services will remain fully functional. You may continue to use our services as normal while the transition is underway.\n\n**Additional Updates**\nMore information will be released in upcoming announcements. Altare 9 has been pushed back indefinitely as part of the restructuring.\n\nThank you for your continued support and understanding during this transition.",
+            "value": "Sabrina, Josheo, Lirn, Bleed & Fraser resigned.",
+            "quote": "**Altare Technologies Limited - Official Announcement**\n\nHello @everyone ,\n\nWe have an important update regarding the future of Altare Technologies Limited.\n\n**Acquisition News**\nAltare Technologies Limited has been acquired by Ascendant Inc for £1.5 Million GBP. This marks a significant milestone, and we want to ensure our community is kept informed throughout the transition.\n\n**Credit Holders**\nIf you previously purchased credits from Altare, you will receive the same amount of credits on Ascendant when it launches.\nThis applies only to users who bought credits. No further exchanges or transfers will be made beyond this group.\n\n**Server Boosters**\nIf you boosted the Altare Discord server, credits cannot be transferred. However, if you switch your boost to the Ascendant Discord at launch, you will be eligible to receive rewards according to Ascendant’s reward system.\n\n**Sponsored Servers**\nIf you currently have a sponsored server from Altare, please open a ticket once Ascendant launches for reevaluation of your sponsorship status.\n\n**Service Continuity**\nDuring the merger process, all Altare services will remain fully functional. You may continue to use our services as normal while the transition is underway.\n\n**Additional Updates**\nMore information will be released in upcoming announcements. Altare 9 has been pushed back indefinitely as part of the restructuring.\n\nThank you for your continued support and understanding during this transition.",
             "author": {
               "id": "875373207895572530",
               "username": "valex.cloud",
@@ -2593,7 +2596,8 @@
         "title": "NA1 launch"
       },
       "1770598927107": {
-        "value": "After updates to NA1's site, a desktop app was released.\n\n@everyone\n\n**Introducing the NA1 desktop app**\n\nWe've made a really nice desktop app for NA1. It feels a lot more native, has tabs, a more desktop-suited layout and it's generally quite nice to use.\n\nDownload it via:\nhttps://github.com/altaresoftware/na1-apps/releases/tag/1\n\nUnder Assets find the version suited to your operating system.\n`.exe` for Windows x86/arm64\n`.dmg` for macOS\n`.AppImage` for any Linux distro\n\nWe'll give the first 100 people to give the app a go a free 1250 coins. You can DM me with a screenshot of you having it open to claim it\n\nThe code for the app is fully open source, just look inside desktop/ of that repo\n![messages/attachment_1470223203753398355.png](https://archive.org/download/summerhosts-attachments/5a41bc1d0cd579950d0edde4096c31e859f14c7491794da36904b453707a3287.png)\n\nMobile app is coming next",
+        "value": "After updates to NA1's site, a desktop app was released.",
+        "quote": "@everyone\n\n**Introducing the NA1 desktop app**\n\nWe've made a really nice desktop app for NA1. It feels a lot more native, has tabs, a more desktop-suited layout and it's generally quite nice to use.\n\nDownload it via:\nhttps://github.com/altaresoftware/na1-apps/releases/tag/1\n\nUnder Assets find the version suited to your operating system.\n`.exe` for Windows x86/arm64\n`.dmg` for macOS\n`.AppImage` for any Linux distro\n\nWe'll give the first 100 people to give the app a go a free 1250 coins. You can DM me with a screenshot of you having it open to claim it\n\nThe code for the app is fully open source, just look inside desktop/ of that repo\n![messages/attachment_1470223203753398355.png](https://archive.org/download/summerhosts-attachments/5a41bc1d0cd579950d0edde4096c31e859f14c7491794da36904b453707a3287.png)\n\nMobile app is coming next",
         "title": "Desktop app released",
         "author": {
           "id": "1049816501567373383",
