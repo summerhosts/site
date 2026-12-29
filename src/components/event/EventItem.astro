@@ -13,25 +13,61 @@ interface Props {
 }
 
 const { event, timestamp, references, id } = Astro.props;
-const html = formatEventText(event.value, references);
+
+const isSummary = Boolean(event.summary) || Boolean(event.quote && event.value);
+const authorLabel = event.authorLabel ?? "Announced by";
+
+const summaryText =
+  typeof event.summary === "string"
+    ? event.summary
+    : isSummary
+      ? event.value
+      : null;
+
+const quoteText =
+  event.quote ?? (!isSummary && event.author ? event.value : null);
+
+const plainText = !isSummary && !event.author ? event.value : null;
+
+const summaryHtml = summaryText ? formatEventText(summaryText, references) : null;
+const quoteHtml = quoteText ? formatEventText(quoteText, references) : null;
+const plainHtml = plainText ? formatEventText(plainText, references) : null;
 ---
 
 <article class="event">
   {event.title && <h3 id={id}>{event.title}</h3>}
   <DateTime timestamp={timestamp} />
   {
-    event.author ? (
+    isSummary ? (
+      <div class="event-body event-summary">
+        {summaryHtml && (
+          <div class="event-content">
+            <Fragment set:html={summaryHtml} />
+          </div>
+        )}
+        {event.author && (
+          <div class="event-attribution">
+            {authorLabel} <Author author={event.author} />
+          </div>
+        )}
+        {quoteHtml && (
+          <div class="quote event-content">
+            <Fragment set:html={quoteHtml} />
+          </div>
+        )}
+      </div>
+    ) : event.author ? (
       <div class="event-body">
         <div class="event-author">
           <Author author={event.author} />
         </div>
         <div class="quote event-content">
-          <Fragment set:html={html} />
+          <Fragment set:html={quoteHtml} />
         </div>
       </div>
     ) : (
       <div class="event-content">
-        <Fragment set:html={html} />
+        <Fragment set:html={plainHtml} />
       </div>
     )
   }
@@ -52,6 +88,12 @@ const html = formatEventText(event.value, references);
 
   .event-author {
     margin-bottom: 0.3em;
+  }
+
+  .event-attribution {
+    margin-top: 0.4em;
+    font-size: 0.9em;
+    color: var(--secondary-color);
   }
 
   .event-content {

@@ -139,6 +139,7 @@
       },
       "1796619619692": {
         "title": "Matt moves from Altare to Relic Cloud",
+        "summary": true,
         "value": "Matt resigned as CEO of Altare to move to Relic, announcing Relic Cloud with a Rust software stack, the Gravity container engine and daemon, U3 and key-value databases, and Origin Argo.",
         "author": {
           "id": "1049816501567373383",
