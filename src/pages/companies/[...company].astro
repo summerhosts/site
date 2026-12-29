@@ -4,6 +4,7 @@ import LinksList from "../../components/LinksList.astro";
 import EventsList from "../../components/event/EventsList.astro";
 import type { Company } from "../../types/companies";
 import { formatEventText } from "../../utils/formatEvent";
+import { getEventOutlineItems, type OutlineItem } from "../../utils/outline";
 import rCompanies from "../../data/companies.json";
 
 export function getStaticPaths() {
@@ -24,9 +25,24 @@ const { name, bannerUrl, shortDescription, description, info, events, references
 const linkedDescription = description
   ? formatEventText(description, references)
   : undefined;
+
+const outline: OutlineItem[] = [];
+if (linkedDescription) {
+  outline.push({ id: "description", label: "Description" });
+}
+if (info && Object.keys(info).length > 0) {
+  outline.push({ id: "info", label: "Info" });
+}
+if (events && Object.keys(events).length > 0) {
+  outline.push({
+    id: "events",
+    label: "Events",
+    children: getEventOutlineItems(events),
+  });
+}
 ---
 
-<BaseLayout title={`${name} | Summerhosts`}>
+<BaseLayout title={`${name} | Summerhosts`} outline={outline}>
   {
     bannerUrl && (
       <div class="banner-container">
@@ -39,7 +55,7 @@ const linkedDescription = description
   {
     linkedDescription && (
       <>
-        <h2>Description</h2>
+        <h2 id="description">Description</h2>
         <p><Fragment set:html={linkedDescription} /></p>
       </>
     )
@@ -47,7 +63,7 @@ const linkedDescription = description
   {
     info && Object.keys(info).length > 0 && (
       <>
-        <h2>Info</h2>
+        <h2 id="info">Info</h2>
         <LinksList links={info} />
       </>
     )

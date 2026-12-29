@@ -4,6 +4,7 @@ import EventsList from "../../components/event/EventsList.astro";
 import HostInfo from "../../components/host/HostInfo.astro";
 import type { Host, Parent } from "../../types/hosts";
 import { formatEventText } from "../../utils/formatEvent";
+import { getEventOutlineItems, type OutlineItem } from "../../utils/outline";
 import rHosts from "../../data/hosts.json";
 
 export function getStaticPaths() {
@@ -39,9 +40,21 @@ const linkedDescription = description
   : undefined;
 
 const fullName = parent ? [parent.name, name].join(" ") : host.name;
+
+const outline: OutlineItem[] = [];
+if (Object.keys(info).length > 0) {
+  outline.push({ id: "info", label: "Info" });
+}
+if (events && Object.keys(events).length > 0) {
+  outline.push({
+    id: "events",
+    label: "Events",
+    children: getEventOutlineItems(events),
+  });
+}
 ---
 
-<BaseLayout title={`${fullName} | Summerhosts`}>
+<BaseLayout title={`${fullName} | Summerhosts`} outline={outline}>
   {
     bannerUrl ? (
       <div class="banner-container">

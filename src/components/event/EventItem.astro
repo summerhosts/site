@@ -9,14 +9,15 @@ interface Props {
   event: Event;
   timestamp: string;
   references?: ReferenceList;
+  id?: string;
 }
 
-const { event, timestamp, references } = Astro.props;
+const { event, timestamp, references, id } = Astro.props;
 const html = formatEventText(event.value, references);
 ---
 
 <article class="event">
-  {event.title && <h3>{event.title}</h3>}
+  {event.title && <h3 id={id}>{event.title}</h3>}
   <DateTime timestamp={timestamp} />
   {
     event.author ? (

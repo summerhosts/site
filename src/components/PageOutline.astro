@@ -1,0 +1,458 @@
+---
+import type { OutlineItem } from "../utils/outline";
+
+interface Props {
+  items: OutlineItem[];
+}
+
+const { items } = Astro.props;
+
+const totalItems = items.reduce(
+  (count, item) => count + 1 + (item.children?.length ?? 0),
+  0,
+);
+const showFilter = totalItems > 6;
+---
+
+{
+  items.length > 0 && (
+    <aside class="page-outline outline" id="page-outline" aria-label="On this page">
+      <div class="outline-header">
+        <span class="outline-title">On this page</span>
+        <button
+          type="button"
+          class="outline-toggle"
+          id="outline-toggle"
+          aria-expanded="false"
+          aria-controls="outline-body"
+        >
+          <span class="toggle-indicator" aria-hidden="true">+</span>
+          <span>On this page</span>
+        </button>
+      </div>
+
+      <div class="outline-body" id="outline-body">
+        {showFilter && (
+          <div class="outline-filter-wrap">
+            <input
+              type="search"
+              class="outline-filter"
+              id="outline-filter"
+              placeholder="Filter (/)"
+              aria-label="Filter headings and event titles"
+              autocomplete="off"
+            />
+          </div>
+        )}
+
+        <nav class="outline-nav" aria-label="Page sections">
+          <ul class="outline-list">
+            {items.map((item) => (
+              <li
+                class="outline-group"
+                data-outline-group
+                data-label={item.label.toLowerCase()}
+              >
+                <a
+                  href={`#${item.id}`}
+                  class="outline-link section-link"
+                  data-outline-link
+                  data-target={item.id}
+                >
+                  {item.label}
+                </a>
+                {item.children && item.children.length > 0 && (
+                  <ul class="outline-sublist">
+                    {item.children.map((child) => (
+                      <li
+                        data-outline-child
+                        data-label={child.label.toLowerCase()}
+                      >
+                        <a
+                          href={`#${child.id}`}
+                          class="outline-link child-link"
+                          data-outline-link
+                          data-target={child.id}
+                        >
+                          {child.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </li>
+            ))}
+          </ul>
+          <p class="outline-empty" id="outline-empty" hidden>
+            No matching titles.
+          </p>
+        </nav>
+      </div>
+    </aside>
+  )
+}
+
+<script>
+  const outline = document.getElementById("page-outline");
+  const toggleBtn = document.getElementById("outline-toggle");
+  const filterInput = document.getElementById("outline-filter");
+  const emptyState = document.getElementById("outline-empty");
+
+  if (outline instanceof HTMLElement) {
+    const mobileQuery = window.matchMedia("(max-width: 960px)");
+
+    if (toggleBtn instanceof HTMLButtonElement) {
+      const indicator = toggleBtn.querySelector(".toggle-indicator");
+      const setMobileOpen = (open: boolean) => {
+        outline.classList.toggle("is-open", open);
+        toggleBtn.setAttribute("aria-expanded", String(open));
+        if (indicator) indicator.textContent = open ? "-" : "+";
+      };
+
+      toggleBtn.addEventListener("click", () => {
+        setMobileOpen(!outline.classList.contains("is-open"));
+      });
+
+      outline.addEventListener("click", (event) => {
+        if (
+          mobileQuery.matches &&
+          event.target instanceof HTMLElement &&
+          event.target.closest("[data-outline-link]")
+        ) {
+          setMobileOpen(false);
+        }
+      });
+    }
+
+    const groups = Array.from(
+      outline.querySelectorAll<HTMLLIElement>("[data-outline-group]"),
+    );
+
+    if (filterInput instanceof HTMLInputElement) {
+      const applyFilter = () => {
+        const query = filterInput.value.trim().toLowerCase();
+        let visibleLinks = 0;
+
+        for (const group of groups) {
+          const sectionLabel = group.dataset.label ?? "";
+          const sectionMatches = query === "" || sectionLabel.includes(query);
+          const children = Array.from(
+            group.querySelectorAll<HTMLLIElement>("[data-outline-child]"),
+          );
+
+          let visibleChildren = 0;
+          for (const child of children) {
+            const childLabel = child.dataset.label ?? "";
+            const match =
+              query === "" || sectionMatches || childLabel.includes(query);
+            child.hidden = !match;
+            if (match) {
+              visibleChildren += 1;
+              visibleLinks += 1;
+            }
+          }
+
+          const showGroup = sectionMatches || visibleChildren > 0;
+          group.hidden = !showGroup;
+          if (sectionMatches) visibleLinks += 1;
+        }
+
+        if (emptyState) {
+          emptyState.hidden = visibleLinks > 0;
+        }
+      };
+
+      filterInput.addEventListener("input", applyFilter);
+
+      filterInput.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          if (filterInput.value !== "") {
+            filterInput.value = "";
+            applyFilter();
+          } else {
+            filterInput.blur();
+          }
+        } else if (event.key === "Enter") {
+          const firstLink = outline.querySelector<HTMLAnchorElement>(
+            "[data-outline-group]:not([hidden]) [data-outline-link]:not([hidden])",
+          );
+          if (firstLink) {
+            firstLink.click();
+          }
+        }
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (
+          event.key === "/" &&
+          !event.ctrlKey &&
+          !event.metaKey &&
+          !event.altKey
+        ) {
+          const target = event.target;
+          const isEditable =
+            target instanceof HTMLElement &&
+            (target.tagName === "INPUT" ||
+              target.tagName === "TEXTAREA" ||
+              target.tagName === "SELECT" ||
+              target.isContentEditable);
+          if (!isEditable) {
+            event.preventDefault();
+            if (mobileQuery.matches && !outline.classList.contains("is-open")) {
+              toggleBtn?.click();
+            }
+            filterInput.focus();
+            filterInput.select();
+          }
+        }
+      });
+    }
+
+    const links = Array.from(
+      outline.querySelectorAll<HTMLAnchorElement>("[data-outline-link]"),
+    );
+    const targets = links
+      .map((link) => {
+        const id = link.dataset.target;
+        const heading = id ? document.getElementById(id) : null;
+        return heading ? { link, heading } : null;
+      })
+      .filter(
+        (entry): entry is { link: HTMLAnchorElement; heading: HTMLElement } =>
+          entry !== null,
+      );
+
+    const outlineNav = outline.querySelector<HTMLElement>(".outline-nav");
+    let activeId = "";
+
+    const updateActive = () => {
+      if (targets.length === 0) return;
+
+      const offset = 96;
+      let current = targets[0];
+
+      for (const entry of targets) {
+        if (entry.heading.getBoundingClientRect().top <= offset) {
+          current = entry;
+        } else {
+          break;
+        }
+      }
+
+      const nextId = current.heading.id;
+      if (nextId === activeId) return;
+      activeId = nextId;
+
+      for (const { link, heading } of targets) {
+        link.classList.toggle("active", heading.id === activeId);
+      }
+
+      if (outlineNav && !mobileQuery.matches) {
+        const navRect = outlineNav.getBoundingClientRect();
+        const linkRect = current.link.getBoundingClientRect();
+        if (linkRect.top < navRect.top || linkRect.bottom > navRect.bottom) {
+          outlineNav.scrollTop +=
+            linkRect.top - navRect.top - navRect.height / 2 + linkRect.height / 2;
+        }
+      }
+    };
+
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        updateActive();
+      });
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("hashchange", updateActive);
+    updateActive();
+  }
+</script>
+
+<style>
+  [hidden] {
+    display: none !important;
+  }
+
+  .page-outline {
+    width: 17em;
+    flex-shrink: 0;
+    position: sticky;
+    top: 2em;
+    max-height: calc(100vh - 4em);
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background-color);
+  }
+
+  .outline-header {
+    border-bottom: 2px solid var(--tertiary-color);
+  }
+
+  .outline-title {
+    display: block;
+    padding: 0.65em 0.8em;
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 0.85em;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .outline-toggle {
+    display: none;
+    width: 100%;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.65em 0.8em;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    color: var(--primary-color);
+    font: inherit;
+    font-weight: 700;
+    font-size: 0.85em;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 100ms;
+  }
+
+  .outline-toggle:hover {
+    background-color: var(--tertiary-color);
+  }
+
+  .toggle-indicator {
+    font-family: monospace;
+    color: var(--secondary-color);
+  }
+
+  .outline-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .outline-filter-wrap {
+    border-bottom: 1px solid var(--tertiary-color);
+  }
+
+  .outline-filter {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.55em 0.8em;
+    border: none;
+    border-radius: 0;
+    background-color: color-mix(
+      in srgb,
+      var(--primary-color) 4%,
+      var(--background-color)
+    );
+    color: var(--primary-color);
+    font: inherit;
+    font-size: 0.88em;
+    outline: none;
+  }
+
+  .outline-filter::placeholder {
+    color: color-mix(in srgb, var(--secondary-color) 70%, transparent);
+  }
+
+  .outline-filter:focus {
+    background-color: color-mix(
+      in srgb,
+      var(--primary-color) 8%,
+      var(--background-color)
+    );
+  }
+
+  .outline-nav {
+    overflow-y: auto;
+    padding: 0.35em 0;
+    scrollbar-color: var(--tertiary-color) var(--background-color);
+    scrollbar-width: thin;
+  }
+
+  .outline-list,
+  .outline-sublist {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .outline-link {
+    display: block;
+    padding: 0.32em 0.8em;
+    text-decoration: none;
+    border-left: 2px solid transparent;
+    transition:
+      background-color 100ms,
+      color 100ms,
+      border-left-color 100ms;
+  }
+
+  .section-link {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 0.92em;
+  }
+
+  .child-link {
+    padding-left: 1.5em;
+    color: var(--secondary-color);
+    font-size: 0.88em;
+  }
+
+  .outline-link:hover {
+    background-color: var(--tertiary-color);
+    color: var(--primary-color);
+    border-left-color: var(--secondary-color);
+  }
+
+  .outline-link.active {
+    background-color: var(--tertiary-color);
+    color: var(--primary-color);
+    border-left-color: var(--primary-color);
+  }
+
+  .outline-empty {
+    margin: 0;
+    padding: 0.8em;
+    font-size: 0.88em;
+    color: var(--secondary-color);
+  }
+
+  @media (max-width: 960px) {
+    .page-outline {
+      width: 100%;
+      position: static;
+      max-height: none;
+    }
+
+    .outline-title {
+      display: none;
+    }
+
+    .outline-toggle {
+      display: flex;
+    }
+
+    .outline-body {
+      display: none;
+      max-height: 55vh;
+    }
+
+    .page-outline.is-open .outline-body {
+      display: flex;
+    }
+
+    .page-outline:not(.is-open) .outline-header {
+      border-bottom: none;
+    }
+  }
+</style>

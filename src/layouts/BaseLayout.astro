@@ -1,17 +1,26 @@
 ---
 import Navbar from "../components/Navbar.astro";
-import PageBrowser from "../components/PageBrowser.astro";
+import PageOutline from "../components/PageOutline.astro";
+import type { OutlineItem } from "../utils/outline";
 import "../styles/global.css";
 
 interface Props {
   title?: string;
   description?: string;
+  outline?: OutlineItem[];
 }
 
 const {
   title = "Summerhosts",
   description = "The history of ephemeral hosting services.",
+  outline = [],
 } = Astro.props;
+
+const totalOutlineItems = outline.reduce(
+  (count, item) => count + 1 + (item.children?.length ?? 0),
+  0,
+);
+const showOutline = totalOutlineItems >= 2;
 ---
 
 <!doctype html>
@@ -25,22 +34,23 @@ const {
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
     <slot name="head" />
-    <script is:inline>
-      try {
-        if (localStorage.getItem("summerhosts-browser-open") === "false") {
-          document.documentElement.dataset.browser = "closed";
-        }
-      } catch {}
-    </script>
   </head>
   <body>
     <Navbar />
-    <div class="page-layout">
-      <PageBrowser pathname={Astro.url.pathname} />
-      <main>
-        <slot />
-      </main>
-    </div>
+    {
+      showOutline ? (
+        <div class="page-layout">
+          <main>
+            <slot />
+          </main>
+          <PageOutline items={outline} />
+        </div>
+      ) : (
+        <main>
+          <slot />
+        </main>
+      )
+    }
   </body>
 </html>
 
@@ -57,6 +67,10 @@ const {
     color: var(--secondary-color);
   }
 
+  main {
+    margin: 2em;
+  }
+
   .page-layout {
     display: flex;
     align-items: flex-start;
@@ -64,18 +78,19 @@ const {
     margin: 2em;
   }
 
-  main {
+  .page-layout > main {
+    margin: 0;
     flex: 1;
     min-width: 0;
   }
 
-  @media (max-width: 900px) {
+  @media (max-width: 960px) {
     .page-layout {
-      flex-direction: column;
+      flex-direction: column-reverse;
       gap: 1.5em;
     }
 
-    main {
+    .page-layout > main {
       width: 100%;
     }
   }

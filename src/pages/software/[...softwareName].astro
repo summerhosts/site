@@ -5,6 +5,7 @@ import type { Software } from "../../types/software";
 import SoftwareInfo from "../../components/software/SoftwareInfo.astro";
 import LinksList from "../../components/LinksList.astro";
 import EventsList from "../../components/event/EventsList.astro";
+import { getEventOutlineItems, type OutlineItem } from "../../utils/outline";
 
 export function getStaticPaths() {
   const softwareList = rSoftwareList as Software[];
@@ -29,9 +30,24 @@ const {
   events,
   references,
 } = software;
+
+const outline: OutlineItem[] = [{ id: "description", label: "Description" }];
+if (versions && versions.length > 0) {
+  outline.push({ id: "versions", label: "Versions" });
+}
+if (links && Object.keys(links).length > 0) {
+  outline.push({ id: "links", label: "Links" });
+}
+if (events && Object.keys(events).length > 0) {
+  outline.push({
+    id: "events",
+    label: "Events",
+    children: getEventOutlineItems(events),
+  });
+}
 ---
 
-<BaseLayout title={`${name} | Summerhosts`}>
+<BaseLayout title={`${name} | Summerhosts`} outline={outline}>
   {
     bannerUrl ? (
       <div class="banner-container">
@@ -49,7 +65,7 @@ const {
   {
     versions && versions.length > 0 && (
       <>
-        <h2>Versions</h2>
+        <h2 id="versions">Versions</h2>
         <ul>
           {versions.map((v) => (
             <li>{v}</li>
@@ -62,7 +78,7 @@ const {
   {
     links && Object.keys(links).length > 0 && (
       <>
-        <h2>Links</h2>
+        <h2 id="links">Links</h2>
         <LinksList links={links} />
       </>
     )

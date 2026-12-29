@@ -18,12 +18,12 @@ const profileLinks = [
 ].filter((item): item is { label: string; url: string } => Boolean(item.url));
 ---
 
-<h2>Socials</h2>
+<h2 id="socials">Socials</h2>
 
 {
   profileLinks.length > 0 && (
     <>
-      <h3>Accounts</h3>
+      <h3 id="accounts">Accounts</h3>
       <ul>
         {profileLinks.map((item) => (
           <li>

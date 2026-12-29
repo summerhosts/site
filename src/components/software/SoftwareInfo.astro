@@ -11,5 +11,5 @@ const { description, references } = Astro.props;
 const linkedDescription = formatEventText(description, references);
 ---
 
-<h2>Description</h2>
+<h2 id="description">Description</h2>
 <p><Fragment set:html={linkedDescription} /></p>
