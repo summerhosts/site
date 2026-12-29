@@ -72,3 +72,40 @@ h3[id] {
   display: block;
   margin: 0.5em 0;
 }
+
+.mention {
+  background-color: color-mix(in srgb, var(--primary-color) 12%, var(--background-color));
+  padding: 1px 3px;
+  border-radius: 4px;
+}
+
+span.mention {
+  color: var(--primary-color);
+}
+
+.event-heading {
+  color: var(--primary-color);
+  margin: 0.6em 0 0.25em;
+  font-size: 1em;
+}
+
+.event-heading-1 {
+  font-size: 1.15em;
+}
+
+.event-heading-2 {
+  font-size: 1.08em;
+}
+
+.event-content > .event-heading:first-child {
+  margin-top: 0;
+}
+
+.event-list {
+  margin: 0.4em 0;
+  padding-left: 1.5em;
+}
+
+.event-list .event-list {
+  margin: 0.15em 0;
+}
