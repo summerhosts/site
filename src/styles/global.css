@@ -36,8 +36,20 @@ h3[id] {
   border-radius: 5px;
 }
 
+.code-block {
+  background-color: color-mix(in srgb, var(--primary-color) 8%, var(--background-color));
+  border: 1px solid var(--tertiary-color);
+  font-family: monospace;
+  padding: 0.7em;
+  margin: 0.5em 0;
+  overflow-x: auto;
+  white-space: pre;
+}
+
 .quote {
   display: inline-block;
+  max-width: 100%;
+  box-sizing: border-box;
 
   border-style: solid;
   border-color: transparent;

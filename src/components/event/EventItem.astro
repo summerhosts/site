@@ -30,9 +30,9 @@ const html = formatEventText(event.value, references);
         </div>
       </div>
     ) : (
-      <p class="event-content">
+      <div class="event-content">
         <Fragment set:html={html} />
-      </p>
+      </div>
     )
   }
 </article>

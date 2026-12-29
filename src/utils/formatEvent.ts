@@ -2,7 +2,7 @@ import type { ReferenceList } from "../types/references";
 import { applyReferences, escapeHtml } from "./references";
 
 const TOKEN_PATTERN =
-  /`([^`]+)`|!\[([^\]]*)\]\(((?:https?:\/\/|\/)[^\s)]+)\)|\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)|(https?:\/\/[^\s<>()]+)/g;
+  /```(?:([a-zA-Z0-9_+-]+)[ \t]*\n|\n)?([\s\S]*?)```|``([^`]+)``|`([^`]+)`|!\[([^\]]*)\]\(((?:https?:\/\/|\/)[^\s)]+)\)|\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)|(https?:\/\/[^\s<>()]+)/g;
 
 function renderLink(href: string, label: string): string {
   const isExternal = /^https?:\/\//.test(href);
@@ -20,18 +20,51 @@ export function formatEventText(
   text: string,
   references?: ReferenceList,
 ): string {
+  const normalized = text.replaceAll("\r\n", "\n");
   let result = "";
   let lastIndex = 0;
+  let prevWasBlock = false;
 
-  for (const match of text.matchAll(TOKEN_PATTERN)) {
+  const appendPlain = (segment: string, beforeBlock = false) => {
+    let chunk = segment;
+    if (prevWasBlock && chunk.startsWith("\n")) {
+      chunk = chunk.slice(1);
+    }
+    if (beforeBlock && chunk.endsWith("\n")) {
+      chunk = chunk.slice(0, -1);
+    }
+    if (chunk) {
+      result += applyReferences(chunk, references).replaceAll("\n", "<br />");
+    }
+  };
+
+  for (const match of normalized.matchAll(TOKEN_PATTERN)) {
     const index = match.index ?? 0;
+    const [
+      full,
+      blockLang,
+      blockCode,
+      doubleCodeText,
+      codeText,
+      imgAlt,
+      imgUrl,
+      mdLabel,
+      mdUrl,
+      rawUrl,
+    ] = match;
+    const isBlock = blockCode !== undefined;
+
     if (index > lastIndex) {
-      result += applyReferences(text.slice(lastIndex, index), references);
+      appendPlain(normalized.slice(lastIndex, index), isBlock);
     }
 
-    const [, codeText, imgAlt, imgUrl, mdLabel, mdUrl, rawUrl] = match;
-
-    if (codeText !== undefined) {
+    if (blockCode !== undefined) {
+      const langAttr = blockLang ? ` data-lang="${escapeHtml(blockLang)}"` : "";
+      const code = blockCode.replace(/\n$/, "");
+      result += `<pre class="code-block"${langAttr}><code>${escapeHtml(code)}</code></pre>`;
+    } else if (doubleCodeText !== undefined) {
+      result += `<span class="short-code">${escapeHtml(doubleCodeText)}</span>`;
+    } else if (codeText !== undefined) {
       result += `<span class="short-code">${escapeHtml(codeText)}</span>`;
     } else if (imgUrl !== undefined) {
       result += renderImage(imgUrl, imgAlt ?? "");
@@ -47,12 +80,13 @@ export function formatEventText(
       result += renderLink(cleanUrl, cleanUrl) + escapeHtml(trailing);
     }
 
-    lastIndex = index + match[0].length;
+    prevWasBlock = isBlock;
+    lastIndex = index + full.length;
   }
 
-  if (lastIndex < text.length) {
-    result += applyReferences(text.slice(lastIndex), references);
+  if (lastIndex < normalized.length) {
+    appendPlain(normalized.slice(lastIndex));
   }
 
-  return result.replaceAll("\r\n", "\n").replaceAll("\n", "<br />");
+  return result;
 }
