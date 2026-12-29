@@ -25,7 +25,57 @@ function isActive(href: string): boolean {
       ))
     }
   </div>
+  <button
+    type="button"
+    class="pages-toggle"
+    id="pages-toggle"
+    aria-controls="page-browser"
+    aria-expanded="true"
+  >
+    Pages
+  </button>
 </nav>
+
+<script>
+  const toggleBtn = document.getElementById("pages-toggle");
+  const mediaQuery = window.matchMedia("(max-width: 900px)");
+
+  function syncToggleState() {
+    if (!(toggleBtn instanceof HTMLButtonElement)) return;
+    const isMobile = mediaQuery.matches;
+    const isOpen = isMobile
+      ? document.documentElement.dataset.browserMobile === "open"
+      : document.documentElement.dataset.browser !== "closed";
+    toggleBtn.setAttribute("aria-expanded", String(isOpen));
+    toggleBtn.classList.toggle("active", isOpen);
+  }
+
+  if (toggleBtn instanceof HTMLButtonElement) {
+    syncToggleState();
+    mediaQuery.addEventListener("change", syncToggleState);
+
+    toggleBtn.addEventListener("click", () => {
+      if (mediaQuery.matches) {
+        const isOpen = document.documentElement.dataset.browserMobile === "open";
+        if (isOpen) {
+          delete document.documentElement.dataset.browserMobile;
+        } else {
+          document.documentElement.dataset.browserMobile = "open";
+        }
+      } else {
+        const isClosed = document.documentElement.dataset.browser === "closed";
+        if (isClosed) {
+          delete document.documentElement.dataset.browser;
+          localStorage.setItem("summerhosts-browser-open", "true");
+        } else {
+          document.documentElement.dataset.browser = "closed";
+          localStorage.setItem("summerhosts-browser-open", "false");
+        }
+      }
+      syncToggleState();
+    });
+  }
+</script>
 
 <style>
   nav {
@@ -43,10 +93,16 @@ function isActive(href: string): boolean {
     align-items: center;
   }
 
-  a {
+  a,
+  .pages-toggle {
     text-decoration: none;
     color: var(--primary-color);
     padding: 0.5em;
+    font: inherit;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
 
     border-bottom: 2px solid transparent;
     transition: border-bottom-color 200ms;
@@ -54,12 +110,19 @@ function isActive(href: string): boolean {
     box-sizing: content-box;
   }
 
-  a:hover {
+  a:hover,
+  .pages-toggle:hover {
     border-bottom-color: var(--secondary-color);
   }
 
-  a.active {
+  a.active,
+  .pages-toggle.active {
     border-bottom-color: var(--primary-color);
+  }
+
+  .pages-toggle {
+    margin-left: auto;
+    margin-right: 0.5em;
   }
 
   .text-logo h1 {

@@ -1,5 +1,6 @@
 ---
 import Navbar from "../components/Navbar.astro";
+import PageBrowser from "../components/PageBrowser.astro";
 import "../styles/global.css";
 
 interface Props {
@@ -23,12 +24,23 @@ const {
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
+    <slot name="head" />
+    <script is:inline>
+      try {
+        if (localStorage.getItem("summerhosts-browser-open") === "false") {
+          document.documentElement.dataset.browser = "closed";
+        }
+      } catch {}
+    </script>
   </head>
   <body>
     <Navbar />
-    <main>
-      <slot />
-    </main>
+    <div class="page-layout">
+      <PageBrowser pathname={Astro.url.pathname} />
+      <main>
+        <slot />
+      </main>
+    </div>
   </body>
 </html>
 
@@ -45,7 +57,26 @@ const {
     color: var(--secondary-color);
   }
 
-  main {
+  .page-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 2em;
     margin: 2em;
+  }
+
+  main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  @media (max-width: 900px) {
+    .page-layout {
+      flex-direction: column;
+      gap: 1.5em;
+    }
+
+    main {
+      width: 100%;
+    }
   }
 </style>
