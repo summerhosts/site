@@ -73,7 +73,7 @@
   {
     "name": "Chelsea",
     "slug": "chelsea",
-    "shortDescription": "Ether's ex-girlfriend.",
+    "shortDescription": "Ether's ex-girlfriend, born in 2007 in Germany.",
     "attributes": [
       "Born in 2007 in Germany",
       "Ether's ex-girlfriend"
@@ -225,7 +225,7 @@
   {
     "name": "Matthew James",
     "slug": "matthew-james",
-    "shortDescription": "Founder and developer of the majority of summer hosts, panels, and daemons.",
+    "shortDescription": "Founder and developer of the majority of summer hosts, panels, and daemons. Also known as Ether, ethzr, and many other aliases.",
     "attributes": [
       "Owner of the majority of the hosts mentioned here",
       "Lives in Nottingham, UK",
@@ -237,7 +237,8 @@
       "Previous owner of Octant",
       "Developer of Skyport, Argon, Heliactyl, Palladium, Radar, Watchtower, Cryogenic and Terra",
       "Other names: atqr1 (telegram), halex (npm), badsk, mark brown, atqr, am5z, ampere, ararat, King Tino, eth, Matt James Garcia Iwayan Taglinao the Third, Etherealized, Inter, plex, layerxbt, layer",
-      "Previously worked for local UK companies, Altare, and Wispbyte (under its former name)"
+      "Previously worked for local UK companies, Altare, and Wispbyte (under its former name)",
+      "Founder and lead developer of Altare hosting platform"
     ],
     "socials": {
       "discord": [
