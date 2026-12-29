@@ -124,6 +124,29 @@
     }
   },
   {
+    "name": "Intol",
+    "slug": "intol",
+    "shortDescription": "Altare operator and co-leader after Matt James stepped down in December 2026.",
+    "attributes": [
+      "Nickname: Chirag",
+      "Co-leader of Altare 14 alongside Yash",
+      "Mentioned in Foundry's announcement"
+    ],
+    "socials": {
+      "discord": [
+        {
+          "id": "836963172513480723",
+          "usernames": [
+            "intolagent"
+          ],
+          "displayNames": [
+            "Intol"
+          ]
+        }
+      ]
+    }
+  },
+  {
     "name": "Landon West",
     "slug": "landon-west",
     "shortDescription": "A dude who got scammed out of $120.",
@@ -210,6 +233,7 @@
       "Had a place in Nottingham (presumably his mom's place) where some nodes for XEH were located (they got bricked by a data breach, then revived for Altare 1)",
       "Travels by train regularly",
       "Owns SRYDEN and ZTL",
+      "Owner of Relic",
       "Previous owner of Octant",
       "Developer of Skyport, Argon, Heliactyl, Palladium, Radar, Watchtower, Cryogenic and Terra",
       "Other names: atqr1 (telegram), halex (npm), badsk, mark brown, atqr, am5z, ampere, ararat, King Tino, eth, Matt James Garcia Iwayan Taglinao the Third, Etherealized, Inter, plex, layerxbt, layer",
@@ -281,6 +305,7 @@
             "arsxnxc",
             "ethxzr",
             "ethpr",
+            "ethwr",
             "mattjzmes"
           ],
           "displayNames": [
@@ -495,5 +520,28 @@
       "Helped with Altare 10",
       "From the Netherlands"
     ]
+  },
+  {
+    "name": "Yash",
+    "slug": "yash",
+    "shortDescription": "Sryzen staff member and co-leader of Altare 14.",
+    "attributes": [
+      "Handled paid users at Sryzen",
+      "Co-leader of Altare 14 alongside Intol"
+    ],
+    "socials": {
+      "discord": [
+        {
+          "id": "1117030742338318346",
+          "usernames": [
+            "gr.eeee"
+          ],
+          "displayNames": [
+            "gr",
+            "Yash"
+          ]
+        }
+      ]
+    }
   }
 ]

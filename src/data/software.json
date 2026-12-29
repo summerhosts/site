@@ -148,6 +148,19 @@
     }
   },
   {
+    "name": "Gravity",
+    "slug": "gravity",
+    "description": "Container engine and daemon written in Rust for Relic Cloud, replacing earlier container stacks with claimed up to 60% better performance.",
+    "references": {
+      "Relic": {
+        "pageURL": "/companies/relic"
+      },
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
+      }
+    }
+  },
+  {
     "name": "Halogen",
     "slug": "halogen",
     "description": "Halogen is a replacement for the Pterodactyl panel written in Rust that works with their existing Cryogenic daemon.",
@@ -190,6 +203,7 @@
       "Heliactyl Next 16.3.1 (New Palo Alto) [Altare 10]",
       "Heliactyl Next 17 (Sierra Vista) (rewrite) [Altare 11]",
       "Heliactyl Next 18 [Altare 12]",
+      "Heliactyl Next 21.2.385 [Altare 14]",
       "Heliactyl Next 22 (Buena Vista) [Altare 15]"
     ],
     "links": {
@@ -301,6 +315,15 @@
       "1743454314848": {
         "title": "Heliactyl Next 9 (Namek)",
         "value": "Going into production the night of this timestamp."
+      },
+      "1796709424457": {
+        "title": "Heliactyl Next 21.2.385 announced as final version",
+        "value": "Announced in the Relic Discord that Heliactyl Next 21.2.385 would be the final version of Heliactyl Next and would be open sourced with Altare-specific features stripped out. Eight days later, Heliactyl Next 22 (Buena Vista) was announced for Altare 15.",
+        "author": {
+          "id": "1049816501567373383",
+          "username": "mattjzmes",
+          "displayName": "matt james"
+        }
       }
     },
     "references": {
@@ -316,6 +339,15 @@
       "Altare 7": {
         "pageURL": "/hosts/altare/7"
       },
+      "Altare 14": {
+        "pageURL": "/hosts/altare/14"
+      },
+      "Altare 15": {
+        "pageURL": "/hosts/altare/14"
+      },
+      "Relic": {
+        "pageURL": "/companies/relic"
+      },
       "Gridway": {
         "pageURL": "/hosts/gridway.io"
       },
@@ -330,6 +362,19 @@
       },
       "Octant": {
         "pageURL": "/hosts/octant.gg"
+      }
+    }
+  },
+  {
+    "name": "Origin",
+    "slug": "origin",
+    "description": "Agentic coding app by Relic forked from T3 Code with a custom harness and UI (including Origin Bots mode), built around Relic's Origin Argo model.",
+    "references": {
+      "Relic": {
+        "pageURL": "/companies/relic"
+      },
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
       }
     }
   },

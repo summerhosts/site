@@ -3115,6 +3115,26 @@
             },
             "title": "Matador account linking fixed"
           }
+        },
+        "references": {
+          "Relic Inc": {
+            "pageURL": "/companies/relic"
+          },
+          "Relic": {
+            "pageURL": "/companies/relic"
+          },
+          "Gravity": {
+            "pageURL": "/software/gravity"
+          },
+          "Origin": {
+            "pageURL": "/software/origin"
+          },
+          "Heliactyl Next": {
+            "pageURL": "/software/heliactyl"
+          },
+          "Skyport": {
+            "pageURL": "/software/skyport"
+          }
         }
       }
     ]
@@ -3828,6 +3848,9 @@
       },
       "Ether": {
         "pageURL": "/people/matthew-james"
+      },
+      "Yash": {
+        "pageURL": "/people/yash"
       }
     }
   },

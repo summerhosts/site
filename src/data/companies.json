@@ -19,6 +19,11 @@
         "title": "Announcement",
         "value": "Announced in the Sryzen Discord server:\n@everyone Things have been a little delayed recently as I have a job now and not as much time. Regardless, development is progressing\nTo help speed things up, we have formed Foundry, the company that will develop Heliactyl, Radar, Skyport and so on. It's made of me and Achul, and some people from Altare and Sryzen's core team, I will also see if Intol would like to help us over there\nI believe that at least for now, this will act as the company in between Sryzen and Altare and so that our software can be unified better\nIf you would like to have a look: https://discord.gg/SBzm6b89zF\nWhat we're also working on is Skyport 2, a completely rewritten version of Skyport/Argon that will truly be a competitor to Pterodactyl and it has a daemon built in Rust and lots of nice upcoming features"
       }
+    },
+    "references": {
+      "Intol": {
+        "pageURL": "/people/intol"
+      }
     }
   },
   {
@@ -113,6 +118,74 @@
       },
       "XEH": {
         "pageURL": "/hosts/xeh.sh"
+      }
+    }
+  },
+  {
+    "name": "Relic",
+    "slug": "relic",
+    "shortDescription": "AI lab and cloud company founded by Matthew James, operating Altare 14.",
+    "description": "Relic Inc is an AI research lab and cloud company founded by Matthew James. It operates Altare 14 (`altare.gg`) and builds the Origin app, the Origin Argo AI model, and Relic Cloud.",
+    "info": {
+      "Discord": {
+        "value": "https://discord.gg/Rk8z5tmphP",
+        "link": true
+      }
+    },
+    "events": {
+      "1794037331453": {
+        "title": "Discord server created",
+        "value": "The Relic Discord server was created on this day."
+      },
+      "1796619619692": {
+        "title": "Matt moves from Altare to Relic Cloud",
+        "value": "Matt resigned as CEO of Altare to move to Relic, announcing Relic Cloud with a Rust software stack, the Gravity container engine and daemon, U3 and key-value databases, and Origin Argo.",
+        "author": {
+          "id": "1049816501567373383",
+          "username": "mattjzmes",
+          "displayName": "matt james"
+        }
+      },
+      "1796709424457": {
+        "title": "Heliactyl Next 21.2.385 announced as final version",
+        "value": "Heliactyl Next 21.2.385 will serve as the final version of Heliactyl Next\n\nI believe we will make it open source at some point in the next few days for anyone who would like to use it, it will be the complete version that Altare runs, with some Altare specific features stripped out (ex. databases and AI)",
+        "author": {
+          "id": "1049816501567373383",
+          "username": "mattjzmes",
+          "displayName": "matt james"
+        }
+      },
+      "1798158024255": {
+        "title": "Origin Argo, Origin app, and UI previews",
+        "value": "Merry Christmas, here's our gift to you all: Meet Origin Argo, Relic's first AI model\n\nArgo is strongest at agentic performance, tool use, and computer use. It does well on long-running tasks with a 1M token context window, can delegate tasks to subagents running in parallel, and is trained to use computer interfaces reliably, especially when used in the Origin app\n\nWhile we don't have a table of benchmarks to share yet, Argo achieves 60.2% on Terminal-Bench 4.1 and matches or exceeds models like Kimi K3.1 Pro and Gemini Helium on most benchmarks (take this with a grain of salt, try it yourself), at a much smaller size. Argo is a compact 357B parameter model with 23B active. It performs at an average of 160 tok/s on NVIDIA GPUs\n\nFor the hardest and most difficult tasks, we also include an Ultra level of reasoning, which allows the model to run for days on end if needed, and it can use an unlimited number of subagents\n\nIn the coming days, the Origin app will become a public beta and you'll all be able to try out our new app and model\n\nThere are several modes such as Origin Bots and many, many features within the app. It's forked from T3 Code with a custom harness and UI and top\n\nOrigin Argo is also excellent at UI and design work. We've trained it heavily on UI/UX and bundled it with a design skill that makes exceptional UI\n\nArgo built the new UI used in the Origin app, and it's also built the upcoming new UI for Altare and Patchwork, and also the entire Matador app (another upcoming platform). Here's some examples from the Matador app (https://discord.gg/4dAR66Tj57):\n![Matador UI preview](https://archive.org/download/summerhosts-attachments/9ec49f1cb0772fe9cdd675d4d57b91c3659cc10192fc20ef2946469f3e485d4b.png)\n\nThe upcoming Relic website was also designed in one go by Origin Argo:\n![Relic website preview](https://archive.org/download/summerhosts-attachments/4e9d2885b7995a74c619bc2375b9ce93e2278263c2d43128a07432447f0a2f77.png)",
+        "author": {
+          "id": "1049816501567373383",
+          "username": "mattjzmes",
+          "displayName": "matt james"
+        }
+      }
+    },
+    "references": {
+      "Matthew James": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Matt": {
+        "pageURL": "/people/matthew-james"
+      },
+      "Altare 14": {
+        "pageURL": "/hosts/altare/14"
+      },
+      "Altare": {
+        "pageURL": "/hosts/altare/14"
+      },
+      "Heliactyl Next": {
+        "pageURL": "/software/heliactyl"
+      },
+      "Gravity": {
+        "pageURL": "/software/gravity"
+      },
+      "Origin": {
+        "pageURL": "/software/origin"
       }
     }
   },
